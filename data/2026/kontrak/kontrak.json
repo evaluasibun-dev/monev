@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-11-30T16:17:00+07:00",
+ "data_per": "2026-11-30T16:19:00+07:00",
  "hari_ini": "2026-11-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25885,11 +25885,11 @@
   {
    "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 302,556 Ha (Tahap 4) ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -25904,7 +25904,7 @@
    "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -25937,11 +25937,11 @@
   {
    "no": "EP-01M89CE1FG8E9TWNVMTPD7J2G8",
    "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Situbondo 2 Provinsi Jawa Timur seluas 50 Ha TA. 2026",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Situbondo",
@@ -25956,8 +25956,8 @@
    "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26041,11 +26041,11 @@
   {
    "no": "EP-01M8H1XBYHGP8VZXWEMXH6046A",
    "uraian": "Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 357,693 Ha (Tahap 7) ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26060,8 +26060,8 @@
    "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26093,11 +26093,11 @@
   {
    "no": "EP-01M8JPH7HFKJ3JPG3AG0Z73N8V",
    "uraian": "Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 491,673 Ha (Tahap 9) ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26112,18 +26112,18 @@
    "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
    "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 467 Ha (Tahap 5) ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26138,7 +26138,7 @@
    "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -39148,19 +39148,7 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M89CC4SH2NHKW6T9ZK5564H6",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M89CE1FG8E9TWNVMTPD7J2G8",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -39173,24 +39161,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M896Y0G1CPDVPJBW9PVR38B3",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8H1XBYHGP8VZXWEMXH6046A",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8JPH7HFKJ3JPG3AG0Z73N8V",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -39287,7 +39257,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5888",
    "tl": "Isi nama kegiatan"
   },
   {
@@ -39299,7 +39269,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5888",
    "tl": "Isi nama kegiatan"
   },
   {
