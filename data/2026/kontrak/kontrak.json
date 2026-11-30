@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-11-30T16:27:00+07:00",
+ "data_per": "2026-11-30T16:37:00+07:00",
  "hari_ini": "2026-11-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -34546,8 +34546,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Produksi Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.521822.01805EC.5890RAG",
    "komoditas": "Kopi Robusta",
    "provinsi": "",
    "kab": "",
@@ -34562,7 +34562,7 @@
    "sisa_hari": 23,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -34598,7 +34598,7 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "Kelapa",
    "provinsi": "SULAWESI TENGGARA",
@@ -34614,7 +34614,7 @@
    "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -39010,12 +39010,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "B-10798/PL.020/E7/11/2026",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8DVT948Y9VGWKQC4X9SPP5W",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -39209,7 +39203,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8G29695HJ4NCT016V9P4BYP",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
