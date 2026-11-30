@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-11-30T18:29:00+07:00",
+ "data_per": "2026-11-30T18:37:00+07:00",
  "hari_ini": "2026-11-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25707,7 +25707,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
    "kode_keg": "5888",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -25785,7 +25785,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Pasuruan",
@@ -25801,7 +25801,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25837,7 +25837,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Produksi Benih",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890RAG",
    "komoditas": "Kelapa Genjah Khusus",
    "provinsi": "LAMPUNG",
    "kab": "Lampung Timur",
@@ -25853,7 +25853,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25863,7 +25863,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA TENGAH",
    "kab": "Pati",
@@ -25879,7 +25879,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25915,7 +25915,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Situbondo",
@@ -25931,7 +25931,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25967,7 +25967,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Bongkar Ratoon",
    "kode_keg": "5888",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Tebu",
    "provinsi": "JAWA TENGAH",
    "kab": "Karanganyar",
@@ -25983,7 +25983,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -39082,43 +39082,7 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M86DEQ4MV0CTWJEBKETR00CA",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M88F48C57H1MDPXZBES9B5TA",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M88KCPDE5ND860P5S31P4HJ2",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8BV8YQXNY1RPYD7V9J91F9R",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M86T9HW9AC3GHR8AJSKWKJDB",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M89CC4SH2NHKW6T9ZK5564H6",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8DZTPYWSHSCH5GQ7T7DG6AS",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
