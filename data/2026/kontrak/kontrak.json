@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-11-30T10:09:00+07:00",
+ "data_per": "2026-11-30T10:17:00+07:00",
  "hari_ini": "2026-11-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25625,10 +25625,10 @@
   {
    "no": "EP-01M86DEQ4MV0CTWJEBKETR00CA",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Perluasan Tanaman Tebu Kabupaten Boalemo Tahap 1 Seluas 50 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
-   "kode_keg": "",
+   "kode_keg": "5888",
    "kro": "",
    "komoditas": "",
    "provinsi": "",
@@ -25644,7 +25644,7 @@
    "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
