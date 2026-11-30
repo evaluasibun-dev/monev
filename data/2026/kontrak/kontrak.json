@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-11-30T18:37:00+07:00",
+ "data_per": "2026-11-30T18:40:00+07:00",
  "hari_ini": "2026-11-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25551,7 +25551,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Produksi Benih",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890RAG",
    "komoditas": "Kelapa Genjah Khusus",
    "provinsi": "JAWA TENGAH",
    "kab": "Karanganyar",
@@ -25567,7 +25567,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25603,7 +25603,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521211.01805EC.5890RAG",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -25619,7 +25619,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25655,7 +25655,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521211.01805EC.5890RAG",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -25671,7 +25671,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -39058,25 +39058,7 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8ATNCSXZX0A1MQTVJMM2WQV",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M7YSP070VYSH97KR4A53TSAW",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M837H6RA6D71P85XKFFV39K1",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M85J9D6C02ZBBMK7V0ETRF9B",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
