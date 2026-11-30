@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-11-30T16:37:00+07:00",
+ "data_per": "2026-11-30T18:29:00+07:00",
  "hari_ini": "2026-11-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25629,7 +25629,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk NPK",
    "kode_keg": "5888",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Karet",
    "provinsi": "ACEH",
    "kab": "Aceh Tamiang",
@@ -25645,7 +25645,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25733,7 +25733,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
    "kode_keg": "5888",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Tebu",
    "provinsi": "GORONTALO",
    "kab": "Gorontalo",
@@ -25749,7 +25749,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -39076,12 +39076,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M83DW2SXXFP27AVJK61F15VR",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M85J9D6C02ZBBMK7V0ETRF9B",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -39089,12 +39083,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M86DEQ4MV0CTWJEBKETR00CA",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M86EFBN9JGTW5XWVF5FV02HR",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
