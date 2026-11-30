@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-11-30T10:17:00+07:00",
+ "data_per": "2026-11-30T16:17:00+07:00",
  "hari_ini": "2026-11-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-11-30T10:04:00+07:00",
-   "unduh": "2026-11-30T09:54:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-11-30 09-54.xlsx",
-   "validasi": "PERINGATAN",
-   "baru": 7,
-   "berubah": 21,
+   "waktu": "2026-11-30T16:13:00+07:00",
+   "unduh": "2026-11-30T15:41:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-11-30 15-41.xlsx",
+   "validasi": "LOLOS",
+   "baru": 20,
+   "berubah": 56,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-11-30T10:04:00+07:00",
-   "unduh": "2026-11-30T09:54:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-11-30 09-54.xlsx",
-   "validasi": "PERINGATAN",
-   "baru": 7,
-   "berubah": 21,
+   "waktu": "2026-11-30T16:13:00+07:00",
+   "unduh": "2026-11-30T15:41:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-11-30 15-41.xlsx",
+   "validasi": "LOLOS",
+   "baru": 20,
+   "berubah": 56,
    "hilang": 0
   }
  },
@@ -1304,8 +1304,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -2292,8 +2292,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -3280,8 +3280,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-14",
-   "sisa_hari": 14,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -3956,8 +3956,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -4710,8 +4710,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -5100,8 +5100,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -8188,14 +8188,14 @@
    "provinsi": "Sumatera Utara",
    "kab": "Tapanuli Utara",
    "nilai": 7220000000,
-   "bayar": 0,
-   "sisa": 7220000000,
+   "bayar": 7220000000,
+   "sisa": 0,
    "volume": 1900000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 31,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -8214,14 +8214,14 @@
    "provinsi": "Sumatera Utara",
    "kab": "Simalungun",
    "nilai": 6460000000,
-   "bayar": 0,
-   "sisa": 6460000000,
+   "bayar": 6460000000,
+   "sisa": 0,
    "volume": 1700000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 31,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -8948,8 +8948,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -9104,8 +9104,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -9312,8 +9312,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -9546,8 +9546,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -9598,8 +9598,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-15",
-   "sisa_hari": 15,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -11932,8 +11932,8 @@
    "provinsi": "Jawa Barat",
    "kab": "Subang",
    "nilai": 4407148800,
-   "bayar": 0,
-   "sisa": 4407148800,
+   "bayar": 1322144640,
+   "sisa": 3085004160,
    "volume": 456,
    "satuan": "Ha",
    "status": "BELUM SELESAI",
@@ -14376,11 +14376,11 @@
    "provinsi": "Lampung",
    "kab": "Lampung Tengah",
    "nilai": 3895200000,
-   "bayar": 0,
-   "sisa": 3895200000,
+   "bayar": 1168560000,
+   "sisa": 2726640000,
    "volume": 400,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 31,
@@ -14402,11 +14402,11 @@
    "provinsi": "Lampung",
    "kab": "Tulang Bawang Barat",
    "nilai": 2142360000,
-   "bayar": 0,
-   "sisa": 2142360000,
+   "bayar": 642708000,
+   "sisa": 1499652000,
    "volume": 220,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 31,
@@ -14434,8 +14434,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -14460,8 +14460,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -14564,8 +14564,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -14616,8 +14616,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -14668,8 +14668,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15058,8 +15058,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15396,8 +15396,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15448,8 +15448,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15656,8 +15656,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15760,8 +15760,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -16930,8 +16930,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": 0,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -25155,6 +25155,58 @@
    "baru": false
   },
   {
+   "no": "EP-01M7MEDR6MV7VDPRPTEK29Y984",
+   "uraian": "Pengadaan Pengadaan Pupuk Organik Perluasan Tanaman Kelapa Genjah Kab. Buleleng 250 ha",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Pupuk Organik",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kelapa Genjah",
+   "provinsi": "BALI",
+   "kab": "Buleleng",
+   "nilai": 176767500,
+   "bayar": 0,
+   "sisa": 176767500,
+   "volume": 250,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M7N4YQ9BSFDMM3RGJYBCFX08",
+   "uraian": "Pengadaan Pupuk Organik Kegiatan Peremajaan Tanaman Karet Kabupaten Aceh Timur",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Pupuk Organik",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Karet",
+   "provinsi": "ACEH",
+   "kab": "Aceh Timur",
+   "nilai": 359249280,
+   "bayar": 0,
+   "sisa": 359249280,
+   "volume": null,
+   "satuan": "",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
    "no": "EP-01M7VZA4EHB3JMP77RRGTCC9MX",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Bongkar Ratoon Kabupaten Kediri Tahap 23 62,22 Ha",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
@@ -25623,6 +25675,32 @@
    "baru": true
   },
   {
+   "no": "EP-01M86BN9YSHHVRER2045WP2MNA",
+   "uraian": "Pengadaan Pupuk NPK Kegiatan Perluasan dan Peremajaan Tanaman Karet Kabupaten Aceh Timur",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Pupuk NPK",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Karet",
+   "provinsi": "ACEH",
+   "kab": "Aceh Timur",
+   "nilai": 666415231,
+   "bayar": 0,
+   "sisa": 666415231,
+   "volume": null,
+   "satuan": "",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
    "no": "EP-01M86DEQ4MV0CTWJEBKETR00CA",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Perluasan Tanaman Tebu Kabupaten Boalemo Tahap 1 Seluas 50 Ha",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
@@ -25672,6 +25750,32 @@
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M86PFP6DW0M7S6A9PBKFEE34",
+   "uraian": "Pengadaan Pengadaan Pupuk Organik Perluasan Tanaman Kelapa Dalam Kab. Ngada 3.300 Ha",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Pupuk Organik",
+   "kode_keg": "1777",
+   "kro": "238830.139.526115.01805EC.1777RAI",
+   "komoditas": "Kelapa Dalam",
+   "provinsi": "NUSA TENGGARA TIMUR",
+   "kab": "Ngada",
+   "nilai": 3193430971,
+   "bayar": 0,
+   "sisa": 3193430971,
+   "volume": 3300,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -25779,6 +25883,32 @@
    "baru": true
   },
   {
+   "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
+   "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 302,556 Ha (Tahap 4) ABT",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kopi Arabika",
+   "provinsi": "ACEH",
+   "kab": "Bener Meriah",
+   "nilai": 1779123072,
+   "bayar": 0,
+   "sisa": 1779123072,
+   "volume": 302.556,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
    "no": "EP-01M89CC4SH2NHKW6T9ZK5564H6",
    "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Situbondo 1 Provinsi Jawa Timur seluas 100 Ha TA. 2026",
    "unit": "Direktorat Perbenihan Perkebunan",
@@ -25805,6 +25935,32 @@
    "baru": true
   },
   {
+   "no": "EP-01M89CE1FG8E9TWNVMTPD7J2G8",
+   "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Situbondo 2 Provinsi Jawa Timur seluas 50 Ha TA. 2026",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengembangan Setara KBD",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Tebu",
+   "provinsi": "JAWA TIMUR",
+   "kab": "Situbondo",
+   "nilai": 2750000000,
+   "bayar": 0,
+   "sisa": 2750000000,
+   "volume": 50,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
    "no": "EP-01M8DZTPYWSHSCH5GQ7T7DG6AS",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Bongkar Ratoon Tanaman Tebu Kabupaten Karanganyar Tahap 8 Seluas 39.5 Ha",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
@@ -25827,6 +25983,214 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M896WZSMQR29HMD35X7DTWYF",
+   "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Indramayu dan Majalengka Provinsi Jawa Barat seluas 100 Ha TA. 2026",
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengembangan Setara KBD",
+   "kode_keg": "5890",
+   "kro": "238830.139.521822.01805EC.5890RBK",
+   "komoditas": "Tebu",
+   "provinsi": "JAWA BARAT",
+   "kab": "Indramayu, Majalengka",
+   "nilai": 5810000960,
+   "bayar": 0,
+   "sisa": 5810000960,
+   "volume": 100,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
+   "baru": true
+  },
+  {
+   "no": "EP-01M896Y0G1CPDVPJBW9PVR38B3",
+   "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Majalengka Provinsi Jawa Barat seluas 20 Ha TA. 2026",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengembangan Setara KBD",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Tebu",
+   "provinsi": "JAWA BARAT",
+   "kab": "Majalengka",
+   "nilai": 1162000000,
+   "bayar": 0,
+   "sisa": 1162000000,
+   "volume": 20,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8H1XBYHGP8VZXWEMXH6046A",
+   "uraian": "Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 357,693 Ha (Tahap 7) ABT",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Pupuk Organik",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kopi Arabika",
+   "provinsi": "ACEH",
+   "kab": "Bener Meriah",
+   "nilai": 2470081446,
+   "bayar": 0,
+   "sisa": 2470081446,
+   "volume": 357.693,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8H3CAAGZPNFBY85HH29FCD6",
+   "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 491,673 Ha (Tahap 8) ABT",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
+   "komoditas": "Kopi Arabika",
+   "provinsi": "ACEH",
+   "kab": "Bener Meriah",
+   "nilai": 2901023119,
+   "bayar": 0,
+   "sisa": 2901023119,
+   "volume": 491.673,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8JPH7HFKJ3JPG3AG0Z73N8V",
+   "uraian": "Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 491,673 Ha (Tahap 9) ABT",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Pupuk Organik",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kopi Arabika",
+   "provinsi": "ACEH",
+   "kab": "Bener Meriah",
+   "nilai": 2659549982,
+   "bayar": 0,
+   "sisa": 2659549982,
+   "volume": 491.673,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
+   "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 467 Ha (Tahap 5) ABT",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kopi Arabika",
+   "provinsi": "ACEH",
+   "kab": "Bener Meriah",
+   "nilai": 2856055250,
+   "bayar": 0,
+   "sisa": 2856055250,
+   "volume": 467,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8FY02R90FD3PYD886VCDGNP",
+   "uraian": "Pengadaan Pupuk Organik Kegiatan Intensifikasi Tanaman Kopi Robusta di Kabupaten Aceh Tengah 25 Ha",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Pupuk Organik",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kopi Robusta",
+   "provinsi": "ACEH",
+   "kab": "Aceh Tengah",
+   "nilai": 120957394,
+   "bayar": 0,
+   "sisa": 120957394,
+   "volume": 25,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8NB61TVGF2P760BFDD039NQ",
+   "uraian": "Benih Kakao Siap Tanam untuk Kegiatan Perluasan Tanaman Kakao Kabupaten Aceh Tamiang 30 Ha (Tahap 2) ABT",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kakao",
+   "provinsi": "ACEH",
+   "kab": "Aceh Tamiang",
+   "nilai": 356000000,
+   "bayar": 0,
+   "sisa": 356000000,
+   "volume": 30,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -34125,6 +34489,162 @@
    "baru": false
   },
   {
+   "no": "EP-01M883RZF4D0J5VRJ4X3JEKMCK",
+   "uraian": "Pengadaan Listrik, Genset, dan Alat Pertanian Kecil Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Muna Barat",
+   "nilai": 178559991,
+   "bayar": 0,
+   "sisa": 178559991,
+   "volume": 18,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M884D8FS3X9ZDTTA1WEWTJCZ",
+   "uraian": "Pengadaan Gerobak dan Pompa Air Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Muna Barat",
+   "nilai": 176409990,
+   "bayar": 0,
+   "sisa": 176409990,
+   "volume": 18,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "B-10798/PL.020/E7/11/2026",
+   "uraian": "Pengadaan Benih Kopi Produksi Benih Kopi Sebanyak 1 Paket Tahun Anggaran 2026 Berupa Benih Kopi (butiran), 160.000 butir, Benih kopiarabika komasti, Gayo 2 dan benih kopi robusta (butiran)",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "Produksi Benih",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kopi Robusta",
+   "provinsi": "",
+   "kab": "",
+   "nilai": 120000000,
+   "bayar": 0,
+   "sisa": 120000000,
+   "volume": 160000,
+   "satuan": "Butir",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-23",
+   "sisa_hari": 23,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8DVT948Y9VGWKQC4X9SPP5W",
+   "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Muna Barat(18 Ha) untuk pemerintah daerah Kabupaten Muna Barat",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Muna Barat",
+   "nilai": 164999998,
+   "bayar": 0,
+   "sisa": 164999998,
+   "volume": 18,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8G29695HJ4NCT016V9P4BYP",
+   "uraian": "Pengadaan Pompa Air Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Muna Barat",
+   "nilai": 133999999,
+   "bayar": 0,
+   "sisa": 133999999,
+   "volume": 18,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M8GS2JK7MBV34B1GF407KMZG",
+   "uraian": "Pengadaan Produksi Benih Kakao Siap Salur Kabupaten Mamuju 4 (60 Ha), sejumlah 60.000 batang.",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "Produksi Benih",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kakao",
+   "provinsi": "SULAWESI BARAT",
+   "kab": "Mamuju",
+   "nilai": 737699274,
+   "bayar": 0,
+   "sisa": 737699274,
+   "volume": 60000,
+   "satuan": "Batang",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 31,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
    "no": "EP-01KG76JJ28H818F767JA60GMC3",
    "uraian": "Pengadaan Benih Pala Unggul Lokal di Provinsi Sulawesi Utara Kabupaten Minahasa Utara",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
@@ -34526,14 +35046,14 @@
    "provinsi": "Maluku Utara",
    "kab": "Pulau Morotai",
    "nilai": 507150000,
-   "bayar": 152145000,
-   "sisa": 355005000,
+   "bayar": 507150000,
+   "sisa": 0,
    "volume": 30000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 31,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -34604,14 +35124,14 @@
    "provinsi": "Maluku Utara",
    "kab": "Halmahera Utara",
    "nilai": 508260000,
-   "bayar": 152478000,
-   "sisa": 355782000,
+   "bayar": 508260000,
+   "sisa": 0,
    "volume": 30000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 31,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -35566,14 +36086,14 @@
    "provinsi": "Maluku Utara",
    "kab": "Halmahera Utara",
    "nilai": 424425761,
-   "bayar": 0,
-   "sisa": 424425761,
+   "bayar": 424425761,
+   "sisa": 0,
    "volume": 200,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 31,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -35592,14 +36112,14 @@
    "provinsi": "Maluku Utara",
    "kab": "Halmahera Barat",
    "nilai": 424425761,
-   "bayar": 0,
-   "sisa": 424425761,
+   "bayar": 424425761,
+   "sisa": 0,
    "volume": 200,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 31,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -37182,19 +37702,79 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "B-10385/PL.020/E7/11/2026",
+   "no": "EP-01M883RZF4D0J5VRJ4X3JEKMCK",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01M7VPTTH02E7S30KCJC47YZM1",
+   "no": "EP-01M884D8FS3X9ZDTTA1WEWTJCZ",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "B-10798/PL.020/E7/11/2026",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8DVT948Y9VGWKQC4X9SPP5W",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8G29695HJ4NCT016V9P4BYP",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KFYWTKFN3S0VP2JPE8JDRASF",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG220G053GDPZ79K9SVM4ZPF",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG2CHW7BRDGQDZ11QVNQJM2N",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KFWQWRKM3WGW0MNM7BEX9TG9",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
   {
    "k": "02. NRK belum terdaftar",
    "no": "EP-01KG71E086NKCG8BRMHFWFDEBC",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KGE6K58KKZZ5MSE02XMVCMFV",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KGKV7014DV87XNWKAFGTH8AP",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG3YWN5MNKRM0C8PA7RPAY64",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -37206,7 +37786,73 @@
   },
   {
    "k": "02. NRK belum terdaftar",
+   "no": "EP-01KH07FZ9C1RF0XW4EQ80GPGB5",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
    "no": "EP-01KGKT7FX1Y8CFA6TZXRCBMZJE",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KHQ50CSSNCW0BVVVMN8GAB34",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KN43B81VA32ZBA6K6QWVME4D",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KNK1B7V271S2Z6FV4C8R06ZJ",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KN63Y7E1W5XMQ89KNFZBHYM8",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KNP0NHFGZPABNX6HTCV0E41T",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KP2C51602XYHCGWNQBN4HPXW",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KNNKA0MRZ7MFVFWZRB1G6DGH",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KNNMBQTEHP28V6SRY1T83G8T",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KNP033GK1R1XDKWMT5ZZPD79",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KNRFC8PZBK66CHFK2DXYC8JH",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -37218,7 +37864,61 @@
   },
   {
    "k": "02. NRK belum terdaftar",
+   "no": "EP-01KQ7K7XPHCYEM28P8W703FSFM",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KQC2DH0MQVGKCNRDHDB8ENAD",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KQC2EZE2VNPJFWWDG06VYPDB",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KSQH2E5SZ93M7H3ENP1GSE92",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KSRXJ8PC37D1MCZZ4SNHB0H1",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KSRY3BGK3JM82WZN3F046MK1",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
    "no": "EP-01KSS7ZW8127KSVRMBDTTKB1BN",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KS81S5VYTGDAHW4XA4JT90Q2",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KSQFA74YTB002073PASXPNJ5",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KSSHQR2RH2MP4KF2FC4PAAJ9",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -37236,7 +37936,31 @@
   },
   {
    "k": "02. NRK belum terdaftar",
+   "no": "EP-01KTC5KEPY5HGSP66K87AJ9JRF",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KTC7ACBBACRPAXQK0893N2NS",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KT0TT8GPTW0952GKRQT2WX6V",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
    "no": "EP-01KT8XVJVACSP38W15QH34R6PZ",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KVF2PHDG1AAJV7XY7B3T8893",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -37296,6 +38020,18 @@
   },
   {
    "k": "02. NRK belum terdaftar",
+   "no": "EP-01M7MEDR6MV7VDPRPTEK29Y984",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M7N4YQ9BSFDMM3RGJYBCFX08",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
    "no": "EP-01M7MKN6HR5GMB47GY3J932HEP",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
@@ -37308,25 +38044,13 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01M7YSP070VYSH97KR4A53TSAW",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M837H6RA6D71P85XKFFV39K1",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
    "no": "EP-01M83DW2SXXFP27AVJK61F15VR",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01M85J9D6C02ZBBMK7V0ETRF9B",
+   "no": "EP-01M86BN9YSHHVRER2045WP2MNA",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
@@ -37344,7 +38068,7 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01M88F48C57H1MDPXZBES9B5TA",
+   "no": "EP-01M86PFP6DW0M7S6A9PBKFEE34",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
@@ -37362,19 +38086,49 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01M86T9HW9AC3GHR8AJSKWKJDB",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M89CC4SH2NHKW6T9ZK5564H6",
+   "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
   {
    "k": "02. NRK belum terdaftar",
    "no": "EP-01M8DZTPYWSHSCH5GQ7T7DG6AS",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8H1XBYHGP8VZXWEMXH6046A",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8H3CAAGZPNFBY85HH29FCD6",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8JPH7HFKJ3JPG3AG0Z73N8V",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8FY02R90FD3PYD886VCDGNP",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8NB61TVGF2P760BFDD039NQ",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
@@ -38154,6 +38908,18 @@
   },
   {
    "k": "03. Melewati tanggal selesai",
+   "no": "EP-01KSRVD4CZDA16PJEHTWZRTE3B",
+   "d": "BELUM SELESAI TERLAMBAT TERMIN",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
+  },
+  {
+   "k": "03. Melewati tanggal selesai",
+   "no": "EP-01KSRW74EP9E6WYJZXVM1KNSR0",
+   "d": "BELUM SELESAI TERLAMBAT TERMIN",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
+  },
+  {
+   "k": "03. Melewati tanggal selesai",
    "no": "EP-01KSQFA74YTB002073PASXPNJ5",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
@@ -38232,6 +38998,42 @@
   },
   {
    "k": "06. KRO kosong",
+   "no": "EP-01M883RZF4D0J5VRJ4X3JEKMCK",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M884D8FS3X9ZDTTA1WEWTJCZ",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "B-10798/PL.020/E7/11/2026",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8DVT948Y9VGWKQC4X9SPP5W",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8G29695HJ4NCT016V9P4BYP",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8GS2JK7MBV34B1GF407KMZG",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
    "no": "EP-01M5VA771WHA51N81T7GND9QMA",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -38245,6 +39047,18 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M63EW826HDE0J8DG2ZJT4AMH",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M7MEDR6MV7VDPRPTEK29Y984",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M7N4YQ9BSFDMM3RGJYBCFX08",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -38292,6 +39106,12 @@
   },
   {
    "k": "06. KRO kosong",
+   "no": "EP-01M86BN9YSHHVRER2045WP2MNA",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
    "no": "EP-01M86DEQ4MV0CTWJEBKETR00CA",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -38328,13 +39148,61 @@
   },
   {
    "k": "06. KRO kosong",
+   "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
    "no": "EP-01M89CC4SH2NHKW6T9ZK5564H6",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
   {
    "k": "06. KRO kosong",
+   "no": "EP-01M89CE1FG8E9TWNVMTPD7J2G8",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
    "no": "EP-01M8DZTPYWSHSCH5GQ7T7DG6AS",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M896Y0G1CPDVPJBW9PVR38B3",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8H1XBYHGP8VZXWEMXH6046A",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8JPH7HFKJ3JPG3AG0Z73N8V",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8FY02R90FD3PYD886VCDGNP",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8NB61TVGF2P760BFDD039NQ",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -38388,8 +39256,56 @@
   },
   {
    "k": "08. Kegiatan kosong",
+   "no": "EP-01M883RZF4D0J5VRJ4X3JEKMCK",
+   "d": "Kode keg: -",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M884D8FS3X9ZDTTA1WEWTJCZ",
+   "d": "Kode keg: -",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M8DVT948Y9VGWKQC4X9SPP5W",
+   "d": "Kode keg: -",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M8G29695HJ4NCT016V9P4BYP",
+   "d": "Kode keg: -",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
    "no": "EP-01M6ZS5CN0ZCETR4V36VBAHN69",
    "d": "Kode keg: 1779",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
+   "d": "Kode keg: -",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M8H3CAAGZPNFBY85HH29FCD6",
+   "d": "Kode keg: 5888",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
+   "d": "Kode keg: -",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M8NB61TVGF2P760BFDD039NQ",
+   "d": "Kode keg: -",
    "tl": "Isi nama kegiatan"
   },
   {
@@ -39234,6 +40150,12 @@
   },
   {
    "k": "09. Volume/satuan kosong (akun bantuan)",
+   "no": "EP-01M7N4YQ9BSFDMM3RGJYBCFX08",
+   "d": "Akun 526115 | kosong: Volume, Satuan",
+   "tl": "Lengkapi volume & satuan dari kontrak/BAST"
+  },
+  {
+   "k": "09. Volume/satuan kosong (akun bantuan)",
    "no": "EP-01M7ZGYVN7XQJA132PH6SZ079K",
    "d": "Akun 521822 | kosong: Volume, Satuan",
    "tl": "Lengkapi volume & satuan dari kontrak/BAST"
@@ -39260,6 +40182,18 @@
    "k": "09. Volume/satuan kosong (akun bantuan)",
    "no": "EP-01M7YSP070VYSH97KR4A53TSAW",
    "d": "Akun 521822 | kosong: Volume, Satuan",
+   "tl": "Lengkapi volume & satuan dari kontrak/BAST"
+  },
+  {
+   "k": "09. Volume/satuan kosong (akun bantuan)",
+   "no": "EP-01M86BN9YSHHVRER2045WP2MNA",
+   "d": "Akun 526115 | kosong: Volume, Satuan",
+   "tl": "Lengkapi volume & satuan dari kontrak/BAST"
+  },
+  {
+   "k": "09. Volume/satuan kosong (akun bantuan)",
+   "no": "EP-01M86DEQ4MV0CTWJEBKETR00CA",
+   "d": "Akun 526115 | kosong: Volume, Satuan",
    "tl": "Lengkapi volume & satuan dari kontrak/BAST"
   },
   {
@@ -39415,6 +40349,12 @@
   {
    "k": "10. Lokasi/komoditas kosong (akun bantuan)",
    "no": "B-10385/PL.020/E7/11/2026",
+   "d": "Kosong: Provinsi, Kab/Kota",
+   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
+  },
+  {
+   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
+   "no": "B-10798/PL.020/E7/11/2026",
    "d": "Kosong: Provinsi, Kab/Kota",
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
@@ -40031,6 +40971,12 @@
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
   {
+   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
+   "no": "EP-01M86DEQ4MV0CTWJEBKETR00CA",
+   "d": "Kosong: Komoditas, Provinsi, Kab/Kota",
+   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
+  },
+  {
    "k": "11. Nama wilayah tidak cocok MASTER_LOKUS",
    "no": "EP-01KW8JP757GXXQ7AV44TB2DTKC",
    "d": "Kab/Kota Indramayu bukan di Jawa Timur",
@@ -40057,49 +41003,49 @@
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQVQ4ZHK0C097AJX225FFXMH",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQ77BME89P3B6KPKSPXTA5CC",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQC1BK8PEQSE7S1964V7XCZX",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQYA5DNQEH3JA1YR77P5F24B",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQYB5TMW7QDP6XCZQ5XZFQ28",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (17 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (18 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
@@ -40555,13 +41501,13 @@
      "temuan": 497
     },
     {
-     "n": 1426,
-     "nilai": 4075193675968,
-     "bayar": 1017405613742,
-     "sisa": 3057788062226,
-     "selesai": 332,
-     "terlambat": 142,
-     "temuan": 494
+     "n": 1446,
+     "nilai": 4103965999425,
+     "bayar": 1035778664904,
+     "sisa": 3068187334521,
+     "selesai": 338,
+     "terlambat": 144,
+     "temuan": 568
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -41431,13 +42377,13 @@
      "temuan": 95
     },
     {
-     "n": 440,
-     "nilai": 696446892965,
-     "bayar": 103495845717,
-     "sisa": 592951047248,
+     "n": 443,
+     "nilai": 698062375265,
+     "bayar": 106629258357,
+     "sisa": 591433116908,
      "selesai": 59,
-     "terlambat": 26,
-     "temuan": 95
+     "terlambat": 28,
+     "temuan": 136
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -41869,13 +42815,13 @@
      "temuan": 250
     },
     {
-     "n": 417,
-     "nilai": 2345105733992,
-     "bayar": 621245664849,
-     "sisa": 1723860069143,
-     "selesai": 87,
+     "n": 421,
+     "nilai": 2358359691992,
+     "bayar": 634925664849,
+     "sisa": 1723434027143,
+     "selesai": 89,
      "terlambat": 66,
-     "temuan": 233
+     "temuan": 235
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
@@ -42040,13 +42986,13 @@
     },
     null,
     {
-     "n": 7,
-     "nilai": 14869440300,
+     "n": 14,
+     "nilai": 27260654205,
      "bayar": 0,
-     "sisa": 14869440300,
+     "sisa": 27260654205,
      "selesai": 0,
      "terlambat": 0,
-     "temuan": 14
+     "temuan": 31
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan": [
@@ -42478,13 +43424,13 @@
      "temuan": 77
     },
     {
-     "n": 268,
-     "nilai": 541838892659,
+     "n": 274,
+     "nilai": 543350561911,
      "bayar": 134967614919,
-     "sisa": 406871277740,
+     "sisa": 408382946992,
      "selesai": 62,
      "terlambat": 21,
-     "temuan": 77
+     "temuan": 91
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon": [
@@ -42699,9 +43645,9 @@
     {
      "n": 102,
      "nilai": 194726032188,
-     "bayar": 54163652932,
-     "sisa": 140562379256,
-     "selesai": 35,
+     "bayar": 55723291454,
+     "sisa": 139002740734,
+     "selesai": 39,
      "terlambat": 4,
      "temuan": 10
     }
