@@ -32289,19 +32289,19 @@
     "KODE_SATKER": "238830",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 5,
-    "nilai_kontrak": 5369220000,
+    "jml_kontrak": 2,
+    "nilai_kontrak": 3474000000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 5369220000
+    "sisa_kontrak": 3474000000
    },
    {
     "KODE_SATKER": "238830",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RAG",
-    "jml_kontrak": 353,
-    "nilai_kontrak": 2104307360584,
+    "jml_kontrak": 356,
+    "nilai_kontrak": 2106202580584,
     "realisasi_kontrak": 586116260904,
-    "sisa_kontrak": 1518191099680
+    "sisa_kontrak": 1520086319680
    },
    {
     "KODE_SATKER": "238830",
