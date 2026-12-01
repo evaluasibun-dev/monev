@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T16:49:00+07:00",
+ "data_per": "2026-12-01T16:57:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -20767,7 +20767,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
    "kode_keg": "5888",
-   "kro": "#N/A",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Tebu",
    "provinsi": "Jawa Tengah",
    "kab": "Blora",
@@ -20782,8 +20782,8 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -26227,7 +26227,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
    "kode_keg": "5888",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26243,7 +26243,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27189,7 +27189,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
    "kode_keg": "1777",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.1777RAI",
    "komoditas": "Kelapa Genjah",
    "provinsi": "JAWA TENGAH",
    "kab": "Karanganyar",
@@ -27205,7 +27205,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27215,7 +27215,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
    "kode_keg": "1777",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.1777RAI",
    "komoditas": "Kelapa Genjah",
    "provinsi": "JAWA TIMUR",
    "kab": "Bangkalan",
@@ -27231,7 +27231,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27319,7 +27319,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Sewa Kendaraan",
    "kode_keg": "1780",
-   "kro": "",
+   "kro": "238830.139.522141.01805WA.1780",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -27335,7 +27335,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -35846,8 +35846,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Pengadaan Pupuk NPK",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.521822.01805EC.5890",
    "komoditas": "Kopi",
    "provinsi": "",
    "kab": "",
@@ -35862,7 +35862,7 @@
    "sisa_hari": 22,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40820,12 +40820,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8NQ79KG7NEM203R4Y08R0B7",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8NZKBCACADNR7P5BFAFQ5KF",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40839,12 +40833,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M5VA771WHA51N81T7GND9QMA",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M5Y8CSKEYVR2STMQF5CKG805",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -40875,12 +40863,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M88KCPDE5ND860P5S31P4HJ2",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8GW2BMGAERQJT67671BYRJF",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -40976,25 +40958,7 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8NTX58H63VFD40SGGAWKQKN",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8NV38KM3TJK4S4T99XD4QQQ",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8NXNXPJZQRRVT3TGST395K7",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8R0Q6541NM3B8QA916MQG7J",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
