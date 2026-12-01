@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T17:09:00+07:00",
+ "data_per": "2026-12-01T17:17:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26539,7 +26539,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521211.01805EC.5890",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -26555,7 +26555,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26955,7 +26955,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Bojonegoro",
@@ -26971,7 +26971,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26981,7 +26981,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Ngawi",
@@ -26997,7 +26997,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -35873,7 +35873,7 @@
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Produksi Benih",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "567338.098.521822.01805EC.5890RAG",
    "komoditas": "Kakao",
    "provinsi": "SULAWESI TENGAH",
    "kab": "Toli Toli",
@@ -35889,7 +35889,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -35899,7 +35899,7 @@
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Produksi Benih",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "567338.098.521822.01805EC.5890RAG",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -40814,18 +40814,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8NZKBCACADNR7P5BFAFQ5KF",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M5VA771WHA51N81T7GND9QMA",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40861,27 +40849,15 @@
    "tl": "Isi KRO lengkap dari SAKTI"
   },
   {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8B37XDMAF0F0W93SCMWR18T",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8GDQYKAADQVPCQQ9P8DQSCZ",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8GE0YZ3NY7C52A66K8HK9A3",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
+   "tl": "Periksa kembali KRO / akun kontrak"
+  },
+  {
+   "k": "07. Akun di KRO ≠ KODE COA",
+   "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
+   "d": "KRO: 567338.098.521822.01805EC.5890RAG | COA: -",
    "tl": "Periksa kembali KRO / akun kontrak"
   },
   {
@@ -41188,6 +41164,12 @@
    "k": "09. Volume/satuan kosong (akun bantuan)",
    "no": "EP-01M8NQ79KG7NEM203R4Y08R0B7",
    "d": "Akun 521822 | kosong: Volume, Satuan",
+   "tl": "Lengkapi volume & satuan dari kontrak/BAST"
+  },
+  {
+   "k": "09. Volume/satuan kosong (akun bantuan)",
+   "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
+   "d": "Akun - | kosong: Volume, Satuan",
    "tl": "Lengkapi volume & satuan dari kontrak/BAST"
   },
   {
@@ -42082,6 +42064,12 @@
    "k": "10. Lokasi/komoditas kosong (akun bantuan)",
    "no": "EP-01M8NQ79KG7NEM203R4Y08R0B7",
    "d": "Kosong: Provinsi, Kab/Kota",
+   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
+  },
+  {
+   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
+   "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
+   "d": "Kosong: Komoditas, Provinsi, Kab/Kota",
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
   {
