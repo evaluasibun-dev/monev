@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T16:59:00+07:00",
+ "data_per": "2026-12-01T17:07:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26409,7 +26409,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Kediri",
@@ -26425,7 +26425,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26435,7 +26435,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Kediri",
@@ -26451,7 +26451,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26461,7 +26461,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Kediri",
@@ -26477,7 +26477,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26487,7 +26487,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Blitar",
@@ -26503,7 +26503,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26513,7 +26513,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Blitar",
@@ -26529,7 +26529,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27085,7 +27085,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Kediri",
@@ -27101,7 +27101,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27293,15 +27293,15 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
    "kode_keg": "5888",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "",
-   "provinsi": "",
-   "kab": "",
+   "provinsi": "Jawa Timur",
+   "kab": "Blitar",
    "nilai": 2461049700,
    "bayar": 0,
    "sisa": 2461049700,
-   "volume": null,
-   "satuan": "",
+   "volume": 249.65,
+   "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
    "tgl_selesai": "2026-12-31",
@@ -40862,36 +40862,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M888ZCE2VJVAMAP938KZQ82A",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M88NK9SBR35X9GZCYDZSHMFF",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M88NMA8DMMJ0H8T4SGQ92T16",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M88V3KVJAG31GP424W4WK9GH",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M88V50P96NHPPTZDBH3HYS3R",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8B37XDMAF0F0W93SCMWR18T",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40940,19 +40910,7 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8N4N9KGE68JRHMKM74Z45WP",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8NBNAPT7NEPHNRQPQ2F6TKB",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8NXNXPJZQRRVT3TGST395K7",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -40966,6 +40924,12 @@
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "4333/PL.030/E.4/09/2026",
    "d": "KRO: 238830.139.526112.01805EC.1777RAI | COA: 526112,526115",
+   "tl": "Periksa kembali KRO / akun kontrak"
+  },
+  {
+   "k": "07. Akun di KRO ≠ KODE COA",
+   "no": "EP-01M8NXNXPJZQRRVT3TGST395K7",
+   "d": "KRO: 238830.139.526115.01805EC.5888RAI | COA: -",
    "tl": "Periksa kembali KRO / akun kontrak"
   },
   {
@@ -42783,6 +42747,12 @@
   {
    "k": "10. Lokasi/komoditas kosong (akun bantuan)",
    "no": "EP-01M8FY590FPPBXYMESNSY62PZR",
+   "d": "Kosong: Komoditas",
+   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
+  },
+  {
+   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
+   "no": "EP-01M8NXNXPJZQRRVT3TGST395K7",
    "d": "Kosong: Komoditas",
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
