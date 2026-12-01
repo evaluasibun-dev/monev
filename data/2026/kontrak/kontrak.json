@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T16:47:00+07:00",
+ "data_per": "2026-12-01T16:49:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -35716,8 +35716,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.521211.01805EC.5890",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -35732,7 +35732,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -35924,8 +35924,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.521211.01805EC.5890",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -35940,7 +35940,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40820,12 +40820,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8BK0CZ9M982Y73549JCM3S8",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8NQ79KG7NEM203R4Y08R0B7",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40839,12 +40833,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8N1CK0FBH6Z2KS3WWBMQRJ7",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -41079,7 +41067,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8BK0CZ9M982Y73549JCM3S8",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
@@ -41097,7 +41085,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8N1CK0FBH6Z2KS3WWBMQRJ7",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
