@@ -32378,19 +32378,19 @@
     "KODE_SATKER": "567338",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 5,
-    "nilai_kontrak": 7156293150,
+    "jml_kontrak": 3,
+    "nilai_kontrak": 389793150,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 7156293150
+    "sisa_kontrak": 389793150
    },
    {
     "KODE_SATKER": "567338",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RAG",
-    "jml_kontrak": 192,
-    "nilai_kontrak": 471195196544,
+    "jml_kontrak": 194,
+    "nilai_kontrak": 477961696544,
     "realisasi_kontrak": 126986559187,
-    "sisa_kontrak": 344208637357
+    "sisa_kontrak": 350975137357
    },
    {
     "KODE_SATKER": "567338",
