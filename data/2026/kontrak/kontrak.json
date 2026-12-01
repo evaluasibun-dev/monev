@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T16:57:00+07:00",
+ "data_per": "2026-12-01T16:59:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -35638,8 +35638,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "1780",
+   "kro": "567338.098.523121.01805WA.1780",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -35654,7 +35654,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40814,12 +40814,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M7P9XH1X6N7JKDNYBZXW55BW",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8NZKBCACADNR7P5BFAFQ5KF",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -41013,7 +41007,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M7P9XH1X6N7JKDNYBZXW55BW",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 1780",
    "tl": "Isi nama kegiatan"
   },
   {
