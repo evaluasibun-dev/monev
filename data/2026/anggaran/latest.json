@@ -32148,10 +32148,10 @@
    {
     "KDKEG": "",
     "NAMA_KEGIATAN": "Bongkar Ratoon",
-    "jml_kontrak": 5,
-    "nilai_kontrak": 691299150,
+    "jml_kontrak": 3,
+    "nilai_kontrak": 364465200,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 691299150
+    "sisa_kontrak": 364465200
    },
    {
     "KDKEG": "1777",
@@ -32196,10 +32196,10 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 726,
-    "nilai_kontrak": 3199196564882,
+    "jml_kontrak": 728,
+    "nilai_kontrak": 3199523398832,
     "realisasi_kontrak": 851593404373,
-    "sisa_kontrak": 2347603160509
+    "sisa_kontrak": 2347929994459
    }
   ],
   "by_seg5": [
@@ -32207,19 +32207,19 @@
     "KODE_SATKER": "238830",
     "KDKEG": "1777",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 114498121,
+    "jml_kontrak": 1,
+    "nilai_kontrak": 55011001,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 114498121
+    "sisa_kontrak": 55011001
    },
    {
     "KODE_SATKER": "238830",
     "KDKEG": "1777",
     "KDKRO_SUFFIX": "RAI",
-    "jml_kontrak": 89,
-    "nilai_kontrak": 89697560859,
+    "jml_kontrak": 90,
+    "nilai_kontrak": 89757047979,
     "realisasi_kontrak": 34706064759,
-    "sisa_kontrak": 54991496100
+    "sisa_kontrak": 55050983220
    },
    {
     "KODE_SATKER": "238830",
@@ -32387,10 +32387,10 @@
     "KODE_SATKER": "567338",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 6766500000,
+    "jml_kontrak": 4,
+    "nilai_kontrak": 7093333950,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 6766500000
+    "sisa_kontrak": 7093333950
    },
    {
     "KODE_SATKER": "567338",
@@ -32423,10 +32423,10 @@
     "KODE_SATKER": "567338",
     "KDKEG": "",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 4,
-    "nilai_kontrak": 448523250,
+    "jml_kontrak": 2,
+    "nilai_kontrak": 121689300,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 448523250
+    "sisa_kontrak": 121689300
    },
    {
     "KODE_SATKER": "567408",
@@ -32677,10 +32677,10 @@
      "blokir": 14191000000,
      "real": 904468742258,
      "pct": 25.065142038569967,
-     "os": 2347603160509,
-     "realOs": 3252071902767,
-     "pct2": 90.12322964196541,
-     "sisa": 342209536233,
+     "os": 2347929994459,
+     "realOs": 3252398736717,
+     "pct2": 90.13228704660199,
+     "sisa": 341882702283,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -32698,15 +32698,15 @@
      "kunci": "5888"
     },
     {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 5 kontrak",
+     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 3 kontrak",
      "pagu": 0,
      "blokir": 0,
      "real": 0,
      "pct": 0,
-     "os": 691299150,
-     "realOs": 691299150,
+     "os": 364465200,
+     "realOs": 364465200,
      "pct2": 0,
-     "sisa": -691299150,
+     "sisa": -364465200,
      "kode": "",
      "unmapped": true
     }
