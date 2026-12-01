@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T00:06:00+07:00",
+ "data_per": "2026-12-01T14:09:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25161,7 +25161,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
    "kode_keg": "1777",
-   "kro": "",
+   "kro": "238830.139.526115.01805EC.1777RAI",
    "komoditas": "Kelapa Genjah",
    "provinsi": "BALI",
    "kab": "Buleleng",
@@ -25177,7 +25177,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -39431,12 +39431,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M63EW826HDE0J8DG2ZJT4AMH",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M7MEDR6MV7VDPRPTEK29Y984",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
