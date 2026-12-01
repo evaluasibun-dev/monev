@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T16:39:00+07:00",
+ "data_per": "2026-12-01T16:47:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26093,11 +26093,11 @@
   {
    "no": "EP-01M8C9VQ2P129AK5WBCZV99ZEE",
    "uraian": "Pupuk Organik Kegiatan Perluasan Tanaman Kopi Arabika di Kab Bener Meriah 28 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26112,18 +26112,18 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
    "no": "EP-01M8E68PXR2MHP0Q5TRWARGS0S",
    "uraian": "Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 155,078 Ha (Tahap 8) ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26138,18 +26138,18 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
    "no": "EP-01M8EASC68JAXP5N8H2RMGY53E",
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Perluasan Tanaman Kopi Arabika Kabupaten Bener Meriah 28 Ha ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26164,18 +26164,18 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
   {
    "no": "EP-01M8FVK8S5QG8BYH5R58736W1K",
    "uraian": "Pupuk Organik untuk Kegiatan Perluasan Tanaman KakaoKabupaten Aceh Tamiang 30 Ha (Tahap 2) ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "",
    "provinsi": "ACEH",
    "kab": "Aceh Tamiang",
@@ -26190,18 +26190,18 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
   {
    "no": "EP-01M8FY590FPPBXYMESNSY62PZR",
    "uraian": "Pupuk Organik untuk Kegiatan Perluasan Tanaman KakaoKabupaten Aceh Tengah 18 ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "",
    "provinsi": "ACEH",
    "kab": "Aceh Tengah",
@@ -26216,7 +26216,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -26535,10 +26535,10 @@
   {
    "no": "EP-01M8B37XDMAF0F0W93SCMWR18T",
    "uraian": "Pengadaan benih untuk kunjungan, bantuan bencana, pameran, percontohan, fasilitasi permintaan kelp tani/dinas/akademisi/kelp masyarakat lainnya di Kabupaten Brebes, Provinsi Jawa Tengah",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "",
    "provinsi": "",
@@ -26554,7 +26554,7 @@
    "sisa_hari": 3,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -26665,11 +26665,11 @@
   {
    "no": "EP-01M8BG7YRQ7P488P7VSFKQC0Y7",
    "uraian": "Pupuk Organik Kegiatan Peremajaan Tanaman Kakao Kabupaten Pidie Jaya 160 Ha tahap 2 ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kakao",
    "provinsi": "ACEH",
    "kab": "Pidie Jaya",
@@ -26684,8 +26684,8 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26769,11 +26769,11 @@
   {
    "no": "EP-01M8DYFH4D5RN3J0N7GKA2A3MJ",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Perluasan Tanaman Tebu Kab. Lebak Seluas 42 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Tebu",
    "provinsi": "BANTEN",
    "kab": "Lebak",
@@ -26788,8 +26788,8 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27185,10 +27185,10 @@
   {
    "no": "EP-01M8NTX58H63VFD40SGGAWKQKN",
    "uraian": "Pengadaan Pupuk Organik Perluasan Tanaman Kelapa Genjah Kab. Karanganyar 100 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
+   "kode_keg": "1777",
    "kro": "",
    "komoditas": "Kelapa Genjah",
    "provinsi": "JAWA TENGAH",
@@ -27204,17 +27204,17 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
   {
    "no": "EP-01M8NV38KM3TJK4S4T99XD4QQQ",
    "uraian": "Pengadaan Pupuk Organik Perluasan Tanaman Kelapa Genjah Kab. Bangkalan 100 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
+   "kode_keg": "1777",
    "kro": "",
    "komoditas": "Kelapa Genjah",
    "provinsi": "JAWA TIMUR",
@@ -27230,7 +27230,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -27315,10 +27315,10 @@
   {
    "no": "EP-01M8R0Q6541NM3B8QA916MQG7J",
    "uraian": "Sewa Kendaraan Pimpinan (Sekretaris Ditjen Perkebunan)",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Sekretariat Direktorat Jenderal Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Sewa Kendaraan",
-   "kode_keg": "",
+   "kode_keg": "1780",
    "kro": "",
    "komoditas": "",
    "provinsi": "",
@@ -27334,7 +27334,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -35872,7 +35872,7 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Produksi Benih",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "Kakao",
    "provinsi": "SULAWESI TENGAH",
@@ -35888,7 +35888,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -35898,7 +35898,7 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Produksi Benih",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "",
    "provinsi": "",
@@ -35914,7 +35914,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40892,36 +40892,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8C9VQ2P129AK5WBCZV99ZEE",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8E68PXR2MHP0Q5TRWARGS0S",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8EASC68JAXP5N8H2RMGY53E",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8FVK8S5QG8BYH5R58736W1K",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8FY590FPPBXYMESNSY62PZR",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8GW2BMGAERQJT67671BYRJF",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40976,12 +40946,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8BG7YRQ7P488P7VSFKQC0Y7",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8C0Z8DZ43FM41NK1A4DFEJV",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40989,12 +40953,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M8DWXV0TZ7E6B82GS6X4SMVR",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8DYFH4D5RN3J0N7GKA2A3MJ",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -41163,7 +41121,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8EASC68JAXP5N8H2RMGY53E",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5888",
    "tl": "Isi nama kegiatan"
   },
   {
