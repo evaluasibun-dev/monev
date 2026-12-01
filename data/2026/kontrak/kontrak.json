@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T16:30:00+07:00",
+ "data_per": "2026-12-01T16:37:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26067,11 +26067,11 @@
   {
    "no": "EP-01M8B3HFA7KS39WAP36V1GYY06",
    "uraian": "Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 302,556 Ha (Tahap 5) ABT",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Bener Meriah",
@@ -26086,8 +26086,8 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26613,10 +26613,10 @@
   {
    "no": "EP-01M8BET68EAJ1SCR92TRW3F2P8",
    "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Mojokerto Provinsi Jawa Timur seluas 50 Ha TA. 2026",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
@@ -26632,7 +26632,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -26743,10 +26743,10 @@
   {
    "no": "EP-01M8DWXV0TZ7E6B82GS6X4SMVR",
    "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Grobogan Provinsi Jawa Tengah seluas 30 Ha TA. 2026",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "Tebu",
    "provinsi": "JAWA TENGAH",
@@ -26762,7 +26762,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -26873,11 +26873,11 @@
   {
    "no": "EP-01M8E8JE9S8Q0NGYDJCG5EBY84",
    "uraian": "Pengadaan Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Aceh Tengah 429,1 Ha (Tahap 19)",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Aceh Tengah",
@@ -26892,8 +26892,8 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -26925,11 +26925,11 @@
   {
    "no": "EP-01M8GA55GTMF4X64E881DE3X4F",
    "uraian": "Pengadaan Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Aceh Tengah 429,1 Ha (Tahap 19)",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Aceh Tengah",
@@ -26944,17 +26944,17 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
    "no": "EP-01M8GDQYKAADQVPCQQ9P8DQSCZ",
    "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Bojonegoro Provinsi Jawa Timur seluas 25 Ha TA. 2026",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
@@ -26970,7 +26970,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -27003,11 +27003,11 @@
   {
    "no": "EP-01M8GH7X79SCNQXVW0Q6XDNKFW",
    "uraian": "Pengadaan Benih Kakao Siap Tanam untuk Kegiatan Peremajaan Tanaman Kakao Kabupaten Pidie Jaya 160 Ha Tahap 2",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kakao",
    "provinsi": "ACEH",
    "kab": "Pidie Jaya",
@@ -27022,17 +27022,17 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
    "no": "EP-01M8GZ5WAQ8W2GSFFYWSC0B247",
    "uraian": "Pengadaan Pekerjaan Pengembangan Setara KBD Tebu Kabupaten Kediri 5 Provinsi Jawa Timur seluas 50 Ha TA. 2026",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
-   "kode_keg": "",
+   "kode_keg": "5890",
    "kro": "",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
@@ -27048,7 +27048,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -27159,11 +27159,11 @@
   {
    "no": "EP-01M8NGRT161P918G2BFPXC9V6S",
    "uraian": "Pengadaan Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Aceh Tengah 267,05 Ha (Tahap 23)",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Aceh Tengah",
@@ -27178,8 +27178,8 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27237,11 +27237,11 @@
   {
    "no": "EP-01M8NVV4K4JHW4N38BMTQYWWT7",
    "uraian": "Pengadaan Pupuk Organik untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Aceh Tengah 267,05 Ha (Tahap XXIII)",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
    "provinsi": "ACEH",
    "kab": "Aceh Tengah",
@@ -27256,8 +27256,8 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -27289,10 +27289,10 @@
   {
    "no": "EP-01M8NXNXPJZQRRVT3TGST395K7",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Perluasan Tanaman Tebu Kabupaten Blitar Tahap 2 Seluas 249.65 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
-   "kode_keg": "",
+   "kode_keg": "5888",
    "kro": "",
    "komoditas": "",
    "provinsi": "",
@@ -27308,7 +27308,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40892,12 +40892,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8B3HFA7KS39WAP36V1GYY06",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8C9VQ2P129AK5WBCZV99ZEE",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -41018,18 +41012,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8E8JE9S8Q0NGYDJCG5EBY84",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8GA55GTMF4X64E881DE3X4F",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8GDQYKAADQVPCQQ9P8DQSCZ",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -41037,12 +41019,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M8GE0YZ3NY7C52A66K8HK9A3",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8GH7X79SCNQXVW0Q6XDNKFW",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -41072,12 +41048,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8NGRT161P918G2BFPXC9V6S",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8NTX58H63VFD40SGGAWKQKN",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -41085,12 +41055,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M8NV38KM3TJK4S4T99XD4QQQ",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8NVV4K4JHW4N38BMTQYWWT7",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
