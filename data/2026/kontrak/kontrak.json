@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T14:19:00+07:00",
+ "data_per": "2026-12-01T14:27:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -20659,11 +20659,11 @@
   {
    "no": "EP-01M5VA771WHA51N81T7GND9QMA",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Bongkar Ratoon Kabupaten Bangkalan Tahap I 25 Ha",
-   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Bongkar Ratoon",
-   "kode_keg": "5888",
-   "kro": "#N/A",
+   "kode_keg": "",
+   "kro": "",
    "komoditas": "Tebu",
    "provinsi": "Jawa Timur",
    "kab": "Bangkalan",
@@ -20678,7 +20678,7 @@
    "sisa_hari": 30,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": false
   },
