@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T14:09:00+07:00",
+ "data_per": "2026-12-01T14:17:00+07:00",
  "hari_ini": "2026-12-01",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -34495,7 +34495,7 @@
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
    "provinsi": "SULAWESI TENGGARA",
    "kab": "Muna Barat",
@@ -34521,7 +34521,7 @@
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
    "provinsi": "SULAWESI TENGGARA",
    "kab": "Muna Barat",
@@ -34573,7 +34573,7 @@
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
    "provinsi": "SULAWESI TENGGARA",
    "kab": "Muna Barat",
@@ -39391,24 +39391,6 @@
    "no": "EP-01M726XCAMRHTF6WKH4ZS86T02",
    "d": "1 hari sejak 30/11/2026 | bayar 0%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M883RZF4D0J5VRJ4X3JEKMCK",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M884D8FS3X9ZDTTA1WEWTJCZ",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8DVT948Y9VGWKQC4X9SPP5W",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
   },
   {
    "k": "06. KRO kosong",
