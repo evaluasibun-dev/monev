@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-02T09:09:00+07:00",
+ "data_per": "2026-12-02T09:17:00+07:00",
  "hari_ini": "2026-12-02",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -35899,10 +35899,10 @@
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Produksi Benih",
    "kode_keg": "5890",
-   "kro": "567338.098.521822.01805EC.5890RAG",
-   "komoditas": "",
-   "provinsi": "",
-   "kab": "",
+   "kro": "567338.098.521211.01805EC.5890RAG",
+   "komoditas": "Kakao",
+   "provinsi": "Daerah Istimewa Yogyakarta",
+   "kab": "Gunungkidul",
    "nilai": 600000000,
    "bayar": 0,
    "sisa": 600000000,
@@ -35915,7 +35915,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -40851,7 +40851,7 @@
   {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
-   "d": "KRO: 567338.098.521822.01805EC.5890RAG | COA: -",
+   "d": "KRO: 567338.098.521211.01805EC.5890RAG | COA: -",
    "tl": "Periksa kembali KRO / akun kontrak"
   },
   {
@@ -41152,12 +41152,6 @@
    "k": "09. Volume/satuan kosong (akun bantuan)",
    "no": "EP-01M8NQ79KG7NEM203R4Y08R0B7",
    "d": "Akun 521822 | kosong: Volume, Satuan",
-   "tl": "Lengkapi volume & satuan dari kontrak/BAST"
-  },
-  {
-   "k": "09. Volume/satuan kosong (akun bantuan)",
-   "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
-   "d": "Akun - | kosong: Volume, Satuan",
    "tl": "Lengkapi volume & satuan dari kontrak/BAST"
   },
   {
@@ -42052,12 +42046,6 @@
    "k": "10. Lokasi/komoditas kosong (akun bantuan)",
    "no": "EP-01M8NQ79KG7NEM203R4Y08R0B7",
    "d": "Kosong: Provinsi, Kab/Kota",
-   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
-  },
-  {
-   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
-   "no": "EP-01M8PB13RTKVZZNX1Y0FH7Q3D4",
-   "d": "Kosong: Komoditas, Provinsi, Kab/Kota",
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
   {
