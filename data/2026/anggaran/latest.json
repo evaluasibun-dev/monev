@@ -32333,20 +32333,11 @@
    {
     "KODE_SATKER": "567338",
     "KDKEG": "1780",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 58730100,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 58730100
-   },
-   {
-    "KODE_SATKER": "567338",
-    "KDKEG": "1780",
     "KDKRO_SUFFIX": "EBA",
-    "jml_kontrak": 16,
-    "nilai_kontrak": 1291240946,
+    "jml_kontrak": 17,
+    "nilai_kontrak": 1349971046,
     "realisasi_kontrak": 864784202,
-    "sisa_kontrak": 426456744
+    "sisa_kontrak": 485186844
    },
    {
     "KODE_SATKER": "567338",
