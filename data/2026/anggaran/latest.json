@@ -32243,20 +32243,11 @@
    {
     "KODE_SATKER": "238830",
     "KDKEG": "5888",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 537261000,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 537261000
-   },
-   {
-    "KODE_SATKER": "238830",
-    "KDKEG": "5888",
     "KDKRO_SUFFIX": "RAI",
-    "jml_kontrak": 476,
-    "nilai_kontrak": 766271088210,
+    "jml_kontrak": 477,
+    "nilai_kontrak": 766808349210,
     "realisasi_kontrak": 106124725917,
-    "sisa_kontrak": 660146362293
+    "sisa_kontrak": 660683623293
    },
    {
     "KODE_SATKER": "238830",
@@ -32280,19 +32271,19 @@
     "KODE_SATKER": "238830",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 2495000000,
+    "jml_kontrak": 1,
+    "nilai_kontrak": 182000000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 2495000000
+    "sisa_kontrak": 182000000
    },
    {
     "KODE_SATKER": "238830",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RAG",
-    "jml_kontrak": 356,
-    "nilai_kontrak": 2106202580584,
+    "jml_kontrak": 357,
+    "nilai_kontrak": 2108515580584,
     "realisasi_kontrak": 587033273154,
-    "sisa_kontrak": 1519169307430
+    "sisa_kontrak": 1521482307430
    },
    {
     "KODE_SATKER": "238830",
