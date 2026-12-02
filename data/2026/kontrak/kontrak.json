@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-02T08:40:00+07:00",
+ "data_per": "2026-12-02T08:47:00+07:00",
  "hari_ini": "2026-12-02",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26435,7 +26435,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "238830.139.521822.01805EC.5890",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Kediri",
@@ -26617,7 +26617,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "238830.139.521822.01805EC.5890",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Mojokerto",
@@ -26747,7 +26747,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "238830.139.521822.01805EC.5890",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA TENGAH",
    "kab": "Grobogan",
@@ -27294,7 +27294,7 @@
    "kegiatan": "Perluasan Tebu",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
-   "komoditas": "",
+   "komoditas": "Tebu",
    "provinsi": "Jawa Timur",
    "kab": "Blitar",
    "nilai": 2461049700,
@@ -27309,7 +27309,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -42699,12 +42699,6 @@
   {
    "k": "10. Lokasi/komoditas kosong (akun bantuan)",
    "no": "EP-01M8FY590FPPBXYMESNSY62PZR",
-   "d": "Kosong: Komoditas",
-   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
-  },
-  {
-   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
-   "no": "EP-01M8NXNXPJZQRRVT3TGST395K7",
    "d": "Kosong: Komoditas",
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
