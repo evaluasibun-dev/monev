@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-02T08:57:00+07:00",
+ "data_per": "2026-12-02T09:07:00+07:00",
  "hari_ini": "2026-12-02",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -35847,7 +35847,7 @@
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Pengadaan Pupuk NPK",
    "kode_keg": "5890",
-   "kro": "567338.098.521822.01805EC.5890",
+   "kro": "567338.098.521822.01805EC.5890RAG",
    "komoditas": "Kopi",
    "provinsi": "",
    "kab": "",
