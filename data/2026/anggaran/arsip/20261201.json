@@ -32244,19 +32244,19 @@
     "KODE_SATKER": "238830",
     "KDKEG": "5888",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 3,
-    "nilai_kontrak": 1743083448,
+    "jml_kontrak": 2,
+    "nilai_kontrak": 1122029448,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 1743083448
+    "sisa_kontrak": 1122029448
    },
    {
     "KODE_SATKER": "238830",
     "KDKEG": "5888",
     "KDKRO_SUFFIX": "RAI",
-    "jml_kontrak": 474,
-    "nilai_kontrak": 765065265762,
+    "jml_kontrak": 475,
+    "nilai_kontrak": 765686319762,
     "realisasi_kontrak": 106124725917,
-    "sisa_kontrak": 658940539845
+    "sisa_kontrak": 659561593845
    },
    {
     "KODE_SATKER": "238830",
