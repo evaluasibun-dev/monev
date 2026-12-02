@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-02T10:27:00+07:00",
+ "data_per": "2026-12-02T10:29:00+07:00",
  "hari_ini": "2026-12-02",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25525,7 +25525,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengembangan Setara KBD",
    "kode_keg": "5890",
-   "kro": "",
+   "kro": "238830.139.521822.01805EC.5890RBK",
    "komoditas": "Tebu",
    "provinsi": "JAWA BARAT",
    "kab": "Cirebon",
@@ -25541,7 +25541,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -40817,12 +40817,6 @@
    "no": "EP-01M726XCAMRHTF6WKH4ZS86T02",
    "d": "2 hari sejak 30/11/2026 | bayar 0%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M86G4FQ0G97W1NNG4ZZC986F",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
   },
   {
    "k": "06. KRO kosong",
