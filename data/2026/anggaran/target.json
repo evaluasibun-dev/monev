@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-01T17:23:00+07:00",
+ "data_per": "2026-12-02T15:43:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -1402,6 +1402,76 @@
    "pagu": 1695377809000,
    "real": 317438027192,
    "os": 664503878293
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Direktorat Pelindungan Perkebunan",
+   "pagu": 1059901000,
+   "real": 1047117219,
+   "os": 0
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Sekretariat Direktorat Jenderal Perkebunan",
+   "pagu": 53229301000,
+   "real": 42801574316,
+   "os": 1067588970
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
+   "pagu": 11828031000,
+   "real": 7057855892,
+   "os": 1260146910
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
+   "pagu": 226083361000,
+   "real": 104719677458,
+   "os": 49230555171
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
+   "pagu": 310766884000,
+   "real": 115770197957,
+   "os": 113571844339
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Direktorat Hilirisasi Hasil Perkebunan",
+   "pagu": 15327183000,
+   "real": 4026610182,
+   "os": 9804220587
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "pagu": 2699469972000,
+   "real": 675120949852,
+   "os": 1779137881853
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
+   "pagu": 375165883000,
+   "real": 86622156405,
+   "os": 137569154734
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "pagu": 784831219000,
+   "real": 168166683149,
+   "os": 415473970242
+  },
+  {
+   "tgl": "2026-12-02",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "pagu": 1695377809000,
+   "real": 320885000192,
+   "os": 665088603243
   }
  ]
 }
