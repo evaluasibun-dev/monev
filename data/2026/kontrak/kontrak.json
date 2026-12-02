@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-02T10:37:00+07:00",
+ "data_per": "2026-12-02T14:17:00+07:00",
  "hari_ini": "2026-12-02",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26539,7 +26539,7 @@
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
    "kode_keg": "5890",
-   "kro": "238830.139.521211.01805EC.5890",
+   "kro": "238830.139.521211.01805EC.5890RAG",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
