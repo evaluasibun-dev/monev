@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-02T09:07:00+07:00",
+ "data_per": "2026-12-02T09:09:00+07:00",
  "hari_ini": "2026-12-02",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -35923,12 +35923,12 @@
    "uraian": "Pengadaan Bahan Baja Ringan Kegiatan Fasilitas Pendukung Nursery Batang",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Bahan Baja Ringan Kegiatan Fasilitas Pendukung Nursery Batang",
    "kode_keg": "5890",
-   "kro": "567338.098.521211.01805EC.5890",
+   "kro": "567338.098.521211.01805EC.5890RAG",
    "komoditas": "",
-   "provinsi": "",
-   "kab": "",
+   "provinsi": "Jawa Tengah",
+   "kab": "Batang",
    "nilai": 158224950,
    "bayar": 0,
    "sisa": 158224950,
@@ -35941,7 +35941,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -40935,12 +40935,6 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8G29695HJ4NCT016V9P4BYP",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8N1CK0FBH6Z2KS3WWBMQRJ7",
    "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
