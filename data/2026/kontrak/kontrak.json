@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-03T14:07:00+07:00",
+ "data_per": "2026-12-03T14:27:00+07:00",
  "hari_ini": "2026-12-03",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26041,11 +26041,11 @@
   {
    "no": "EP-01M8EDMRZ8XGXRRCA68RXTQVMF",
    "uraian": "Pengadaan Benih Karet Siap Tanam (Grafting) Kegiatan Peremajaan Tanaman Karet Kabupaten Aceh Timur",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Karet",
    "provinsi": "ACEH",
    "kab": "Aceh Timur",
@@ -26060,7 +26060,7 @@
    "sisa_hari": 28,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -27497,11 +27497,11 @@
   {
    "no": "EP-01M8GX2TH5RGXGNSX049HP8Y6M",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Perluasan Tanaman Tebu Kabupaten Magelang Tahap III seluas 26,85 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Tebu",
    "provinsi": "JAWA TENGAH",
    "kab": "Magelang",
@@ -27516,8 +27516,8 @@
    "sisa_hari": 28,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -40560,12 +40560,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8EDMRZ8XGXRRCA68RXTQVMF",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M86KEHMJFYQYA4GPDPXNBMJZ",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40579,12 +40573,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M8E8XGA9WA81X068PPEEBM1P",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8GX2TH5RGXGNSX049HP8Y6M",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
