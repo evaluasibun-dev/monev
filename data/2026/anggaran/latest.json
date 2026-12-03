@@ -32146,14 +32146,6 @@
   ],
   "by_kegiatan": [
    {
-    "KDKEG": "",
-    "NAMA_KEGIATAN": "Pengadaan Benih",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 294621200,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 294621200
-   },
-   {
     "KDKEG": "1777",
     "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
     "jml_kontrak": 159,
@@ -32196,10 +32188,10 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 736,
-    "nilai_kontrak": 3200095426893,
+    "jml_kontrak": 738,
+    "nilai_kontrak": 3200390048093,
     "realisasi_kontrak": 854793274963,
-    "sisa_kontrak": 2345302151930
+    "sisa_kontrak": 2345596773130
    }
   ],
   "by_seg5": [
@@ -32342,19 +32334,19 @@
     "KODE_SATKER": "567338",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RAG",
-    "jml_kontrak": 197,
-    "nilai_kontrak": 478207489694,
+    "jml_kontrak": 198,
+    "nilai_kontrak": 478382486194,
     "realisasi_kontrak": 127471829777,
-    "sisa_kontrak": 350735659917
+    "sisa_kontrak": 350910656417
    },
    {
     "KODE_SATKER": "567338",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RBK",
-    "jml_kontrak": 13,
-    "nilai_kontrak": 1532908379,
+    "jml_kontrak": 14,
+    "nilai_kontrak": 1652533079,
     "realisasi_kontrak": 242194540,
-    "sisa_kontrak": 1290713839
+    "sisa_kontrak": 1410338539
    },
    {
     "KODE_SATKER": "567338",
@@ -32364,15 +32356,6 @@
     "nilai_kontrak": 246053870,
     "realisasi_kontrak": 246053870,
     "sisa_kontrak": 0
-   },
-   {
-    "KODE_SATKER": "567338",
-    "KDKEG": "",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 294621200,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 294621200
    },
    {
     "KODE_SATKER": "567408",
@@ -32623,10 +32606,10 @@
      "blokir": 14191000000,
      "real": 905923481365,
      "pct": 25.105456579739172,
-     "os": 2345302151930,
-     "realOs": 3251225633295,
-     "pct2": 90.09977735055108,
-     "sisa": 343055805705,
+     "os": 2345596773130,
+     "realOs": 3251520254495,
+     "pct2": 90.10794205750064,
+     "sisa": 342761184505,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -32642,19 +32625,6 @@
      "sisa": 894076462869,
      "kode": "5888",
      "kunci": "5888"
-    },
-    {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 2 kontrak",
-     "pagu": 0,
-     "blokir": 0,
-     "real": 0,
-     "pct": 0,
-     "os": 294621200,
-     "realOs": 294621200,
-     "pct2": 0,
-     "sisa": -294621200,
-     "kode": "",
-     "unmapped": true
     }
    ],
    "total": {
