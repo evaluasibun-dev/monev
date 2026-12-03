@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-03T14:47:00+07:00",
+ "data_per": "2026-12-03T14:49:00+07:00",
  "hari_ini": "2026-12-03",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -36210,8 +36210,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
    "provinsi": "SULAWESI TENGGARA",
    "kab": "Muna Barat",
@@ -36226,7 +36226,7 @@
    "sisa_hari": 28,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40524,12 +40524,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8KHWQZAV891E36TG4M64YS3",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8KKMRYNDFF3XJNZKPBDWTE7",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40633,7 +40627,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8KHWQZAV891E36TG4M64YS3",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
