@@ -32147,11 +32147,11 @@
   "by_kegiatan": [
    {
     "KDKEG": "",
-    "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
-    "jml_kontrak": 6,
-    "nilai_kontrak": 758815061,
+    "NAMA_KEGIATAN": "",
+    "jml_kontrak": 4,
+    "nilai_kontrak": 558305684,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 758815061
+    "sisa_kontrak": 558305684
    },
    {
     "KDKEG": "1777",
@@ -32196,10 +32196,10 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 732,
-    "nilai_kontrak": 3199631233032,
+    "jml_kontrak": 734,
+    "nilai_kontrak": 3199831742409,
     "realisasi_kontrak": 854793274963,
-    "sisa_kontrak": 2344837958069
+    "sisa_kontrak": 2345038467446
    }
   ],
   "by_seg5": [
@@ -32351,10 +32351,10 @@
     "KODE_SATKER": "567338",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RBK",
-    "jml_kontrak": 9,
-    "nilai_kontrak": 1068714518,
+    "jml_kontrak": 11,
+    "nilai_kontrak": 1269223895,
     "realisasi_kontrak": 242194540,
-    "sisa_kontrak": 826519978
+    "sisa_kontrak": 1027029355
    },
    {
     "KODE_SATKER": "567338",
@@ -32369,10 +32369,10 @@
     "KODE_SATKER": "567338",
     "KDKEG": "",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 6,
-    "nilai_kontrak": 758815061,
+    "jml_kontrak": 4,
+    "nilai_kontrak": 558305684,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 758815061
+    "sisa_kontrak": 558305684
    },
    {
     "KODE_SATKER": "567408",
@@ -32623,10 +32623,10 @@
      "blokir": 14191000000,
      "real": 905923481365,
      "pct": 25.105456579739172,
-     "os": 2344837958069,
-     "realOs": 3250761439434,
-     "pct2": 90.08691335148092,
-     "sisa": 343519999566,
+     "os": 2345038467446,
+     "realOs": 3250961948811,
+     "pct2": 90.09246997912294,
+     "sisa": 343319490189,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -32644,15 +32644,15 @@
      "kunci": "5888"
     },
     {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 6 kontrak",
+     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 4 kontrak",
      "pagu": 0,
      "blokir": 0,
      "real": 0,
      "pct": 0,
-     "os": 758815061,
-     "realOs": 758815061,
+     "os": 558305684,
+     "realOs": 558305684,
      "pct2": 0,
-     "sisa": -758815061,
+     "sisa": -558305684,
      "kode": "",
      "unmapped": true
     }
