@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-03T14:37:00+07:00",
+ "data_per": "2026-12-03T14:47:00+07:00",
  "hari_ini": "2026-12-03",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -36054,8 +36054,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
    "provinsi": "SULAWESI TENGGARA",
    "kab": "Muna Barat",
@@ -36070,8 +36070,8 @@
    "sisa_hari": 28,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -36288,8 +36288,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
    "provinsi": "SULAWESI TENGGARA",
    "kab": "Muna Barat",
@@ -36304,7 +36304,7 @@
    "sisa_hari": 28,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40518,12 +40518,6 @@
   },
   {
    "k": "06. KRO kosong",
-   "no": "EP-01M8KJFPDZAW1N45VZG07YZCA9",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
    "no": "EP-01M8KGX0DCM9NPKVH4YKB6D5VB",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
@@ -40543,12 +40537,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M8MX8FSYGRGC45NKQPFVP5YP",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8Q9QEPH39CHND38JF8FNQK1",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
@@ -40657,7 +40645,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8Q9QEPH39CHND38JF8FNQK1",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
