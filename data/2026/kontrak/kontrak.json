@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-03T14:27:00+07:00",
+ "data_per": "2026-12-03T14:29:00+07:00",
  "hari_ini": "2026-12-03",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -27445,11 +27445,11 @@
   {
    "no": "EP-01M8E8AB2ABJB1YK9FES1XDX2H",
    "uraian": "Pengadaan benih untuk kunjungan, bantuan bencana, pameran, percontohan, fasilitasi permintaan kelp tani/dinas/akademisi/kelp masyarakat lainnya di Kabupaten Mojokerto, Provinsi Jawa Timur",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "238830.139.521211.01805EC.5890RAG",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -27464,18 +27464,18 @@
    "sisa_hari": 8,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
    "no": "EP-01M8E8XGA9WA81X068PPEEBM1P",
    "uraian": "PENGADAAN BENIH UNTUK KUNJUNGAN, BANTUAN BENCANA, PAMERAN, PERCONTOHAN, FASILITASI PERMINTAAN KELP TANI/DINAS/AKADEMISI/KELP MASYARAKAT LAINNYA DI KABUPATEN BATANG, PROVINSI JAWA TENGAH",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "238830.139.521211.01805EC.5890RAG",
    "komoditas": "",
    "provinsi": "",
    "kab": "",
@@ -27490,8 +27490,8 @@
    "sisa_hari": 8,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -40561,18 +40561,6 @@
   {
    "k": "06. KRO kosong",
    "no": "EP-01M86KEHMJFYQYA4GPDPXNBMJZ",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8E8AB2ABJB1YK9FES1XDX2H",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8E8XGA9WA81X068PPEEBM1P",
    "d": "",
    "tl": "Isi KRO lengkap dari SAKTI"
   },
