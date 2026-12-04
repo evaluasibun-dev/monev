@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-04T09:09:00+07:00",
+ "data_per": "2026-12-04T09:17:00+07:00",
  "hari_ini": "2026-12-04",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -12202,7 +12202,7 @@
    "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
    "baru": false
   },
@@ -17792,7 +17792,7 @@
    "sisa_hari": 27,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
    "baru": false
   },
@@ -28930,8 +28930,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "satker": "BBPPTP Medan",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "1777",
+   "kro": "567408.004.526115.01805EC.1777RAI",
    "komoditas": "Kelapa",
    "provinsi": "SUMATERA BARAT",
    "kab": "Kota Padang",
@@ -28946,8 +28946,8 @@
    "sisa_hari": 27,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -40623,12 +40623,6 @@
    "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
    "d": "BELUM SELESAI TERLAMBAT",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8TTAW1MFV9XKCZDVGMSYMGD",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
   },
   {
    "k": "07. Akun di KRO ≠ KODE COA",
