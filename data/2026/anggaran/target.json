@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-04T08:43:00+07:00",
+ "data_per": "2026-12-04T09:32:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -1576,7 +1576,7 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "pagu": 310766884000,
    "real": 117281746957,
-   "os": 113571844339
+   "os": 113773758888
   },
   {
    "tgl": "2026-12-04",
@@ -1611,7 +1611,7 @@
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1695377809000,
    "real": 366024896667,
-   "os": 666154213202
+   "os": 666233756202
   }
  ]
 }
