@@ -32146,20 +32146,12 @@
   ],
   "by_kegiatan": [
    {
-    "KDKEG": "",
-    "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 48229500,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 48229500
-   },
-   {
     "KDKEG": "1777",
     "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
-    "jml_kontrak": 159,
-    "nilai_kontrak": 170273049537,
+    "jml_kontrak": 160,
+    "nilai_kontrak": 170321279037,
     "realisasi_kontrak": 72747809054,
-    "sisa_kontrak": 97525240483
+    "sisa_kontrak": 97573469983
    },
    {
     "KDKEG": "1779",
@@ -32369,10 +32361,10 @@
     "KODE_SATKER": "567408",
     "KDKEG": "1777",
     "KDKRO_SUFFIX": "RAI",
-    "jml_kontrak": 11,
-    "nilai_kontrak": 22547415386,
+    "jml_kontrak": 12,
+    "nilai_kontrak": 22595644886,
     "realisasi_kontrak": 11690185518,
-    "sisa_kontrak": 10857229868
+    "sisa_kontrak": 10905459368
    },
    {
     "KODE_SATKER": "567408",
@@ -32400,15 +32392,6 @@
     "nilai_kontrak": 67132800,
     "realisasi_kontrak": 67132800,
     "sisa_kontrak": 0
-   },
-   {
-    "KODE_SATKER": "567408",
-    "KDKEG": "",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 48229500,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 48229500
    },
    {
     "KODE_SATKER": "567521",
@@ -32597,10 +32580,10 @@
      "blokir": 0,
      "real": 162721403896,
      "pct": 35.0510067331494,
-     "os": 97525240483,
-     "realOs": 260246644379,
-     "pct2": 56.0584327937457,
-     "sisa": 203995096621,
+     "os": 97573469983,
+     "realOs": 260294873879,
+     "pct2": 56.06882167000145,
+     "sisa": 203946867121,
      "kode": "1777",
      "kunci": "1777"
     },
@@ -32642,19 +32625,6 @@
      "sisa": 830305816161,
      "kode": "5888",
      "kunci": "5888"
-    },
-    {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 1 kontrak",
-     "pagu": 0,
-     "blokir": 0,
-     "real": 0,
-     "pct": 0,
-     "os": 48229500,
-     "realOs": 48229500,
-     "pct2": 0,
-     "sisa": -48229500,
-     "kode": "",
-     "unmapped": true
     }
    ],
    "total": {
