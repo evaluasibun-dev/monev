@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-04T09:17:00+07:00",
+ "data_per": "2026-12-04T09:19:00+07:00",
  "hari_ini": "2026-12-04",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -11214,7 +11214,7 @@
    "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
    "baru": false
   },
@@ -11344,7 +11344,7 @@
    "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
    "baru": false
   },
@@ -12176,7 +12176,7 @@
    "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
    "baru": false
   },
