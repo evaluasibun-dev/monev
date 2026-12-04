@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-04T08:40:00+07:00",
+ "data_per": "2026-12-04T08:43:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -1554,7 +1554,7 @@
    "tgl": "2026-12-04",
    "unit": "Sekretariat Direktorat Jenderal Perkebunan",
    "pagu": 53229301000,
-   "real": 42801108816,
+   "real": 42910378816,
    "os": 1067588970
   },
   {
@@ -1610,7 +1610,7 @@
    "tgl": "2026-12-04",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1695377809000,
-   "real": 364507240667,
+   "real": 366024896667,
    "os": 666154213202
   }
  ]
