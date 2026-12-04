@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-04T00:06:00+07:00",
+ "data_per": "2026-12-04T08:47:00+07:00",
  "hari_ini": "2026-12-04",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-03T15:47:00+07:00",
-   "unduh": "2026-12-03T15:38:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-03 15-38.xlsx",
+   "waktu": "2026-12-04T08:47:00+07:00",
+   "unduh": "2026-12-04T08:46:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-04 08-46.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 7,
+   "baru": 2,
+   "berubah": 3,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-03T15:47:00+07:00",
-   "unduh": "2026-12-03T15:38:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-03 15-38.xlsx",
+   "waktu": "2026-12-04T08:47:00+07:00",
+   "unduh": "2026-12-04T08:46:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-04 08-46.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 7,
+   "baru": 2,
+   "berubah": 3,
    "hilang": 0
   }
  },
@@ -6836,11 +6836,11 @@
    "provinsi": "Jawa Tengah",
    "kab": "Karanganyar",
    "nilai": 396540000,
-   "bayar": 0,
-   "sisa": 396540000,
+   "bayar": 118962000,
+   "sisa": 277578000,
    "volume": 40,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 27,
@@ -27573,6 +27573,32 @@
    "baru": true
   },
   {
+   "no": "EP-01M8XSMXMQWTR5SDC5JJXNZ9D3",
+   "uraian": "Pengadaan Benih Kakao Sambung Pucuk Siap Tanam Dalam Polibeg Untuk di Kab.Ngada Prov. Nusa Tenggara Timur",
+   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Benih",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "",
+   "provinsi": "",
+   "kab": "",
+   "nilai": 198505000,
+   "bayar": 0,
+   "sisa": 198505000,
+   "volume": null,
+   "satuan": "",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-22",
+   "sisa_hari": 18,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "uraian": "PEGAWAI HONOR TIDAK TETAP",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
@@ -27964,7 +27990,7 @@
   },
   {
    "no": "EP-01KKDX5H29WJZHPTMG8C1E6DWJ",
-   "uraian": "PRODUKSI BENIH KELAPA DALAM SIAP SALUR KABUPATEN AGAM (55.000BATANG)",
+   "uraian": "PRODUKSI BENIH KELAPA DALAM SIAP SALUR KABUPATEN Agam 235Ha (25.850 btg) Tanah datar 100Ha ( 11.000 btg) Padang 50Ha (5.500 btg) dan Kep. Mentawai 115Ha ( 12.650 btg)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "satker": "BBPPTP Medan",
    "kegiatan": "Produksi Benih",
@@ -27973,9 +27999,9 @@
    "komoditas": "Kelapa Dalam",
    "provinsi": "Sumatera Barat",
    "kab": "Agam",
-   "nilai": 1536865000,
+   "nilai": 1690550049,
    "bayar": 461059500,
-   "sisa": 1075805500,
+   "sisa": 1229490549,
    "volume": 55000,
    "satuan": "Batang",
    "status": "BELUM SELESAI TERLAMBAT TERMIN",
@@ -28897,6 +28923,32 @@
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": false
+  },
+  {
+   "no": "EP-01M8TTAW1MFV9XKCZDVGMSYMGD",
+   "uraian": "PENGADAAN PUPUK ORGANIK KEGIATAN PERMAJAAN TANAMAN KELAPA KOTA PADANG 50 Ha (16.500 Kg)",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
+   "satker": "BBPPTP Medan",
+   "kegiatan": "Pengadaan Pupuk Organik",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kelapa",
+   "provinsi": "SUMATERA BARAT",
+   "kab": "Kota Padang",
+   "nilai": 48229500,
+   "bayar": 0,
+   "sisa": 48229500,
+   "volume": 50,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 27,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
   },
   {
    "no": "EP-01KFK0D8SV8N1YWKZ0CPB28D6J",
@@ -39392,6 +39444,18 @@
   },
   {
    "k": "02. NRK belum terdaftar",
+   "no": "EP-01KGPKN83YMWY5JD7BADCMVNQT",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8TTAW1MFV9XKCZDVGMSYMGD",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
    "no": "EP-01M8KJFPDZAW1N45VZG07YZCA9",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
@@ -39513,6 +39577,12 @@
   {
    "k": "02. NRK belum terdaftar",
    "no": "EP-01M8R0Q6541NM3B8QA916MQG7J",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8XSMXMQWTR5SDC5JJXNZ9D3",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
@@ -39909,6 +39979,12 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KH5CTZB93GNKXHMH0JF12S5V",
+   "d": "BELUM SELESAI TERLAMBAT TERMIN",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
+  },
+  {
+   "k": "03. Melewati tanggal selesai",
+   "no": "EP-01KHQ50CSSNCW0BVVVMN8GAB34",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
   },
@@ -40547,6 +40623,18 @@
    "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
    "d": "BELUM SELESAI TERLAMBAT",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8TTAW1MFV9XKCZDVGMSYMGD",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
+   "k": "06. KRO kosong",
+   "no": "EP-01M8XSMXMQWTR5SDC5JJXNZ9D3",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
   },
   {
    "k": "07. Akun di KRO ≠ KODE COA",
@@ -42564,7 +42652,8 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "seri": {
    "Ditjenbun Pusat": [
@@ -42577,6 +42666,7 @@
      "terlambat": 113,
      "temuan": 343
     },
+    null,
     null,
     null,
     null,
@@ -42641,6 +42731,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BBPPTP Surabaya": [
@@ -42653,6 +42744,7 @@
      "terlambat": 17,
      "temuan": 75
     },
+    null,
     null,
     null,
     null,
@@ -42717,6 +42809,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BPTP Pontianak": [
@@ -42729,6 +42822,7 @@
      "terlambat": 0,
      "temuan": 5
     },
+    null,
     null,
     null,
     null,
@@ -43009,6 +43103,15 @@
      "selesai": 361,
      "terlambat": 172,
      "temuan": 527
+    },
+    {
+     "n": 1513,
+     "nilai": 4221821603396,
+     "bayar": 1052816296169,
+     "sisa": 3169005307227,
+     "selesai": 361,
+     "terlambat": 173,
+     "temuan": 532
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -43255,6 +43358,15 @@
      "selesai": 54,
      "terlambat": 6,
      "temuan": 9
+    },
+    {
+     "n": 91,
+     "nilai": 89812058980,
+     "bayar": 41962271659,
+     "sisa": 47849787321,
+     "selesai": 54,
+     "terlambat": 6,
+     "temuan": 9
     }
    ],
    "Direktorat Pelindungan Perkebunan": [
@@ -43348,6 +43460,15 @@
      "selesai": 12,
      "terlambat": 0,
      "temuan": 16
+    },
+    {
+     "n": 12,
+     "nilai": 318808658,
+     "bayar": 318808658,
+     "sisa": 0,
+     "selesai": 12,
+     "terlambat": 0,
+     "temuan": 14
     },
     {
      "n": 12,
@@ -43747,6 +43868,15 @@
      "selesai": 11,
      "terlambat": 5,
      "temuan": 10
+    },
+    {
+     "n": 20,
+     "nilai": 6470189978,
+     "bayar": 5402601008,
+     "sisa": 1067588970,
+     "selesai": 11,
+     "terlambat": 5,
+     "temuan": 10
     }
    ],
    "Direktorat Tanaman Semusim dan Tahunan": [
@@ -43993,6 +44123,15 @@
      "selesai": 62,
      "terlambat": 48,
      "temuan": 124
+    },
+    {
+     "n": 484,
+     "nilai": 776002687133,
+     "bayar": 109967435931,
+     "sisa": 666035251202,
+     "selesai": 62,
+     "terlambat": 49,
+     "temuan": 126
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -44176,6 +44315,15 @@
      "selesai": 0,
      "terlambat": 8,
      "temuan": 8
+    },
+    {
+     "n": 8,
+     "nilai": 13430530586,
+     "bayar": 3626309999,
+     "sisa": 9804220587,
+     "selesai": 0,
+     "terlambat": 8,
+     "temuan": 16
     },
     {
      "n": 8,
@@ -44485,6 +44633,15 @@
      "selesai": 91,
      "terlambat": 69,
      "temuan": 227
+    },
+    {
+     "n": 442,
+     "nilai": 2415169433952,
+     "bayar": 638557277099,
+     "sisa": 1776612156853,
+     "selesai": 91,
+     "terlambat": 69,
+     "temuan": 227
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
@@ -44680,6 +44837,15 @@
      "nilai": 2216175250,
      "bayar": 0,
      "sisa": 2216175250,
+     "selesai": 0,
+     "terlambat": 0,
+     "temuan": 2
+    },
+    {
+     "n": 1,
+     "nilai": 198505000,
+     "bayar": 0,
+     "sisa": 198505000,
      "selesai": 0,
      "terlambat": 0,
      "temuan": 2
@@ -44929,6 +45095,15 @@
      "selesai": 7,
      "terlambat": 11,
      "temuan": 16
+    },
+    {
+     "n": 52,
+     "nilai": 172890638837,
+     "bayar": 59116879949,
+     "sisa": 113773758888,
+     "selesai": 7,
+     "terlambat": 11,
+     "temuan": 19
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya": [
@@ -45166,6 +45341,15 @@
      "selesai": 63,
      "terlambat": 22,
      "temuan": 87
+    },
+    {
+     "n": 286,
+     "nilai": 551180400222,
+     "bayar": 136336322810,
+     "sisa": 414844077412,
+     "selesai": 69,
+     "terlambat": 21,
+     "temuan": 93
     },
     {
      "n": 286,
@@ -45421,6 +45605,15 @@
      "selesai": 42,
      "terlambat": 4,
      "temuan": 10
+    },
+    {
+     "n": 102,
+     "nilai": 194726032188,
+     "bayar": 57156877454,
+     "sisa": 137569154734,
+     "selesai": 42,
+     "terlambat": 4,
+     "temuan": 10
     }
    ],
    "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak": [
@@ -45656,6 +45849,15 @@
      "bayar": 362170952,
      "sisa": 1260146910,
      "selesai": 12,
+     "terlambat": 0,
+     "temuan": 6
+    },
+    {
+     "n": 15,
+     "nilai": 1622317862,
+     "bayar": 371511602,
+     "sisa": 1250806260,
+     "selesai": 13,
      "terlambat": 0,
      "temuan": 6
     },
