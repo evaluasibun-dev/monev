@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-05T16:37:00+07:00",
+ "data_per": "2026-12-05T21:23:00+07:00",
  "hari_ini": "2026-12-05",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-05T16:25:00+07:00",
-   "unduh": "2026-12-05T16:10:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-05 16-10.xlsx",
+   "waktu": "2026-12-05T21:23:00+07:00",
+   "unduh": "2026-12-05T21:22:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-05 21-22.xlsx",
    "validasi": "LOLOS",
-   "baru": 2,
-   "berubah": 22,
+   "baru": 0,
+   "berubah": 3,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-05T16:25:00+07:00",
-   "unduh": "2026-12-05T16:10:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-05 16-10.xlsx",
+   "waktu": "2026-12-05T21:23:00+07:00",
+   "unduh": "2026-12-05T21:22:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-05 21-22.xlsx",
    "validasi": "LOLOS",
-   "baru": 2,
-   "berubah": 22,
+   "baru": 0,
+   "berubah": 3,
    "hilang": 0
   }
  },
@@ -2884,14 +2884,14 @@
    "provinsi": "Jawa Barat",
    "kab": "-",
    "nilai": 3240000000,
-   "bayar": 0,
-   "sisa": 3240000000,
+   "bayar": 3240000000,
+   "sisa": 0,
    "volume": 600000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 26,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -4262,14 +4262,14 @@
    "provinsi": "Jawa Barat",
    "kab": "-",
    "nilai": 7020000000,
-   "bayar": 2106000000,
-   "sisa": 4914000000,
+   "bayar": 7020000000,
+   "sisa": 0,
    "volume": 1300000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 26,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -13908,14 +13908,14 @@
    "provinsi": "Sulawesi Tenggara",
    "kab": "Kolaka Timur",
    "nilai": 238992000,
-   "bayar": 0,
-   "sisa": 238992000,
+   "bayar": 238992000,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI TERLAMBAT",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-11-30",
-   "sisa_hari": -5,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -40496,12 +40496,6 @@
   },
   {
    "k": "03. Melewati tanggal selesai",
-   "no": "EP-01KSENP7XQ0FNP4PF1R89Q2BZZ",
-   "d": "5 hari sejak 30/11/2026 | bayar 0%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
    "no": "EP-01KSH5KS28DPQBV1S17QJ88KG2",
    "d": "35 hari sejak 31/10/2026 | bayar 0%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
@@ -43184,11 +43178,11 @@
     {
      "n": 1517,
      "nilai": 4222376274486,
-     "bayar": 1065708645197,
-     "sisa": 3156667629289,
-     "selesai": 370,
-     "terlambat": 173,
-     "temuan": 527
+     "bayar": 1074101637197,
+     "sisa": 3148274637289,
+     "selesai": 373,
+     "terlambat": 172,
+     "temuan": 524
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -44240,11 +44234,11 @@
     {
      "n": 487,
      "nilai": 776595113223,
-     "bayar": 114513801021,
-     "sisa": 662081312202,
-     "selesai": 64,
-     "terlambat": 46,
-     "temuan": 119
+     "bayar": 114752793021,
+     "sisa": 661842320202,
+     "selesai": 65,
+     "terlambat": 45,
+     "temuan": 118
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -44766,13 +44760,13 @@
      "temuan": 227
     },
     {
-     "n": 442,
-     "nilai": 2415169433952,
-     "bayar": 639549614599,
-     "sisa": 1775619819353,
-     "selesai": 92,
+     "n": 444,
+     "nilai": 2415330183952,
+     "bayar": 647703614599,
+     "sisa": 1767626569353,
+     "selesai": 94,
      "terlambat": 71,
-     "temuan": 229
+     "temuan": 231
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
