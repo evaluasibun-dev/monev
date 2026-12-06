@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-06T15:39:00+07:00",
+ "data_per": "2026-12-06T17:17:00+07:00",
  "hari_ini": "2026-12-06",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-06T15:34:00+07:00",
-   "unduh": "2026-12-06T15:15:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-06 15-15.xlsx",
+   "waktu": "2026-12-06T17:17:00+07:00",
+   "unduh": "2026-12-06T17:15:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-06 17-16.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 2,
+   "baru": 0,
+   "berubah": 1,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-06T15:34:00+07:00",
-   "unduh": "2026-12-06T15:15:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-06 15-15.xlsx",
+   "waktu": "2026-12-06T17:17:00+07:00",
+   "unduh": "2026-12-06T17:15:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-06 17-16.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 2,
+   "baru": 0,
+   "berubah": 1,
    "hilang": 0
   }
  },
@@ -11438,14 +11438,14 @@
    "provinsi": "Kalimantan Selatan",
    "kab": "Barito Kuala dan Tanah Bumbu",
    "nilai": 3203959000,
-   "bayar": 0,
-   "sisa": 3203959000,
+   "bayar": 3203959000,
+   "sisa": 0,
    "volume": 121000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-23",
-   "sisa_hari": 17,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -43219,11 +43219,11 @@
     {
      "n": 1518,
      "nilai": 4222590924486,
-     "bayar": 1074101637197,
-     "sisa": 3148489287289,
-     "selesai": 373,
+     "bayar": 1077305596197,
+     "sisa": 3145285328289,
+     "selesai": 374,
      "terlambat": 170,
-     "temuan": 525
+     "temuan": 524
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -44309,13 +44309,13 @@
      "temuan": 118
     },
     {
-     "n": 487,
-     "nilai": 776595113223,
+     "n": 488,
+     "nilai": 776809763223,
      "bayar": 114752793021,
-     "sisa": 661842320202,
+     "sisa": 662056970202,
      "selesai": 65,
      "terlambat": 43,
-     "temuan": 116
+     "temuan": 118
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -44857,9 +44857,9 @@
     {
      "n": 444,
      "nilai": 2415330183952,
-     "bayar": 647703614599,
-     "sisa": 1767626569353,
-     "selesai": 94,
+     "bayar": 650907573599,
+     "sisa": 1764422610353,
+     "selesai": 95,
      "terlambat": 71,
      "temuan": 231
     }
