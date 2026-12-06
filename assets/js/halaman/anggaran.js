@@ -1,5 +1,5 @@
 /* Menu Anggaran — Realisasi anggaran, Rincian RO dan akun, Perbandingan harian, Target serapan.
-   Data: data/<tahun>/anggaran/latest.json, arsip/indeks.json, arsip/YYYYMMDD.json, target.json.
+   Data: data/<tahun>/anggaran/latest.json, arsip/indeks.json, arsip/YYYYMMDD.json, target.json, akun-bantuan-riwayat.json.
    - latest.json berisi kunci FA16 Segmen bentuk lama (tanggal, total, satker, kegiatan, kro, ro, komponen, akun, satker_*, …)
      ditambah realisasi {s2, s4, s5} dari Real_.compute (Realisasiserver.gs) = angka slide 2/4/5 PPT.
      File bentuk lama tanpa "realisasi" tetap terbaca: tabel kegiatan/unit diturunkan dari FA16, blokir dan hibah "–".
@@ -14,7 +14,7 @@
 
   var STATE = {
     mode: "sp2d", unit: "", kegiatan: "", komoditas: "",
-    rinci: { satker: "", kegiatan: "", kro: "", jenis: "", buka: {}, akunHal: 0 },
+    rinci: { satker: "", kegiatan: "", kro: "", jenis: "", buka: {}, akunHal: 0, bantuan: "ro", bantuanHal: null, riwayatHal: null },
     harian: { a: "", b: "", ukur: "sp2d" },
     target: { unit: "", jalur: "1", hariHal: null }
   };
@@ -531,7 +531,7 @@
 
   function jenisDari(akun) { var k = String(akun).slice(0, 2); return JENIS[k] ? k : "lain"; }
 
-  function rincian(j) {
+  function rincian(j, rw, rwGagal) {
     if (!j.kegiatan && !j.satker_kegiatan) {
       return Monev.data.tampil.kosong("Rincian RO dan akun belum tersedia",
         "Rincian ini dibaca dari data FA16 Segmen, yang belum ada di data anggaran TA ini.", { label: "Unggah data FA16 Segmen", href: "#unggah" });
@@ -616,6 +616,9 @@
         '<h3 class="subjudul">Realisasi SP2D per jenis belanja dan kewenangan</h3>' + tabelKw, { kanan: tombolCSV("kewenangan"), kelas: "seksi-komposisi" }) +
       "</div>";
 
+    /* akun bantuan 526115 / 526312 (6 Des 2026) */
+    html += bantuanSeksi(j, rw, rwGagal);
+
     /* satker × kegiatan */
     var mx = matriks(j);
     html += seksi("Realisasi per satker × kegiatan",
@@ -666,6 +669,191 @@
       tot.pagu += +r.pagu || 0; tot.real += +r.real || 0;
     });
     return { sats: Object.keys(isi).sort(I().urutSatker), kegs: Object.keys(perKeg).sort(), isi: isi, perKeg: perKeg, tot: tot };
+  }
+
+  /* ================= AKUN BANTUAN 526115 / 526312 =================
+   * Disetujui pemilik portal 6 Des 2026. Sumber: kunci akun_bantuan_ro latest.json (satker × akun × kegiatan × KRO × RO,
+   * Fa16_.agregat) dan anggaran/akun-bantuan-riwayat.json (satu titik per tanggal FA16; titik ro=false = arsip sebelum
+   * kunci itu ada, hanya satker × akun × kegiatan). Selisih = SP2D sekarang − SP2D titik FA16 sebelumnya. */
+  var AKUN_BANTUAN = ["526115", "526312"];
+
+  function tglFa16(j) { return String((j.sumber && j.sumber.fa16_per) || j.tanggal || "").slice(0, 10); }
+
+  function barisTitik(t) {
+    return (t.baris || []).map(function (b) { return { KODE_SATKER: String(b[0]), S03: String(b[1]), KDKEG: String(b[2]), S05: String(b[3]), S13: String(b[4]), pagu: +b[5] || 0, real: +b[6] || 0 }; });
+  }
+
+  function saringBantuan(rows, pakaiKro) {
+    var R = STATE.rinci;
+    return rows.filter(function (r) {
+      return AKUN_BANTUAN.indexOf(String(r.S03)) >= 0 && (!R.satker || String(r.KODE_SATKER) === R.satker) &&
+        (!R.kegiatan || String(r.KDKEG) === R.kegiatan) && (!pakaiKro || !R.kro || String(r.S05) === R.kro);
+    });
+  }
+
+  function kodeRo(r) {
+    var s5 = String(r.S05), k = String(r.KDKEG);
+    return (s5.indexOf(k) === 0 ? k + "." + s5.slice(k.length) : s5) + "." + r.S13;
+  }
+
+  /** Model bagian akun bantuan: tabel per RO (dengan anak per satker), jumlah per akun, titik pembanding, riwayat. */
+  function bantuanData(j, rw) {
+    var tgl = tglFa16(j), titik = rw && Array.isArray(rw.titik) ? rw.titik : [], R = STATE.rinci;
+    var src = null, dari = "";
+    if (Array.isArray(j.akun_bantuan_ro)) { src = j.akun_bantuan_ro; dari = "latest"; }
+    else {
+      var tt = titik.filter(function (t) { return t.ro && t.tanggal === tgl; })[0];
+      if (tt) { src = barisTitik(tt); dari = "riwayat"; }
+    }
+    var namaRo = {};
+    (j.ro || []).concat(j.satker_ro || []).forEach(function (r) { if (r.NAMA_RO) namaRo[r.S05 + "|" + r.S13] = r.NAMA_RO; });
+    var namaAkun = {};
+    (j.akun || []).forEach(function (r) { if (r.NAMA_AKUN) namaAkun[r.S03] = r.NAMA_AKUN; });
+
+    var lalu = titik.filter(function (t) { return t.tanggal < tgl; }).pop() || null;
+    var laluRows = lalu ? saringBantuan(barisTitik(lalu), lalu.ro) : [];
+    var laluJumlahOk = !!lalu && (lalu.ro || !R.kro);       // titik tanpa RO tidak bisa disaring KRO
+    var laluRo = !!lalu && lalu.ro;
+    var peta = {};
+    laluRows.forEach(function (r) {
+      var k1 = r.S05 + "|" + r.S13 + "|" + r.S03, k2 = k1 + "|" + r.KODE_SATKER, k3 = "Σ|" + r.S03;
+      [k1, k2, k3].forEach(function (k) { peta[k] = (peta[k] || 0) + r.real; });
+    });
+    var awalRo = titik.filter(function (t) { return t.ro; })[0];
+
+    var ro = {}, urut = [], tot = {};
+    AKUN_BANTUAN.forEach(function (a) { tot[a] = { pagu: 0, real: 0, lalu: laluJumlahOk ? (peta["Σ|" + a] || 0) : null }; });
+    saringBantuan(src || [], true).forEach(function (r) {
+      var k = r.S05 + "|" + r.S13, a = String(r.S03), s = String(r.KODE_SATKER);
+      if (!ro[k]) { ro[k] = { KDKEG: String(r.KDKEG), S05: String(r.S05), S13: String(r.S13), kode: kodeRo(r), nama: namaRo[k] || "–", akun: {}, satker: {} }; urut.push(k); }
+      var x = ro[k];
+      x.akun[a] = x.akun[a] || { pagu: 0, real: 0, lalu: laluRo ? (peta[k + "|" + a] || 0) : null };
+      x.akun[a].pagu += +r.pagu || 0; x.akun[a].real += +r.real || 0;
+      x.satker[s] = x.satker[s] || {};
+      x.satker[s][a] = x.satker[s][a] || { pagu: 0, real: 0, lalu: laluRo ? (peta[k + "|" + a + "|" + s] || 0) : null };
+      x.satker[s][a].pagu += +r.pagu || 0; x.satker[s][a].real += +r.real || 0;
+      tot[a].pagu += +r.pagu || 0; tot[a].real += +r.real || 0;
+    });
+    var baris = urut.sort().map(function (k) { return ro[k]; });
+
+    /* riwayat: titik terbaru di atas; naik = titik − titik sebelumnya (keduanya bisa disaring sama) */
+    var rwBaris = titik.map(function (t) {
+      var bisa = t.ro || !R.kro, s = {};
+      AKUN_BANTUAN.forEach(function (a) { s[a] = { pagu: 0, real: 0 }; });
+      if (bisa) saringBantuan(barisTitik(t), t.ro).forEach(function (r) { s[r.S03].pagu += r.pagu; s[r.S03].real += r.real; });
+      return { tanggal: t.tanggal, ro: !!t.ro, bisa: bisa, akun: s };
+    });
+    rwBaris.forEach(function (b, i) {
+      var p = rwBaris[i - 1];
+      b.naik = {};
+      AKUN_BANTUAN.forEach(function (a) { b.naik[a] = b.bisa && p && p.bisa ? b.akun[a].real - p.akun[a].real : null; });
+    });
+    return { tgl: tgl, dari: dari, ada: !!src, baris: baris, tot: tot, lalu: lalu, laluRo: laluRo, laluJumlahOk: laluJumlahOk,
+      awalRo: awalRo ? awalRo.tanggal : "", namaAkun: namaAkun, riwayat: rwBaris.reverse(), rwAda: !!titik.length };
+  }
+
+  function selBantuan(x) {
+    if (!x) return td("", 1) + td("", 1) + td("", 1) + td("", 1);
+    var naik = x.lalu == null ? "" : '<span class="sel-naik' + (x.real - x.lalu > 0 ? " teks-ok" : "") + '">' + e(selisihL(x.real - x.lalu)) + "</span>";
+    return td(rpL(x.pagu), 1) + td(rpL(x.real) + naik, 1) + td(persen(pct(x.real, x.pagu)), 1) + td(rpL(x.pagu - x.real), 1);
+  }
+
+  function bantuanSeksi(j, rw, rwGagal) {
+    var B = bantuanData(j, rw), R = STATE.rinci, tampil = R.bantuan === "satker" ? "satker" : "ro";
+    var tglLalu = B.lalu ? F().tanggal(B.lalu.tanggal) : "";
+    var kepala = '<thead><tr><th scope="col" rowspan="2">' + (tampil === "satker" ? "Kode RO / satker" : "Kode RO") + '</th><th scope="col" rowspan="2">Uraian</th>' +
+      AKUN_BANTUAN.map(function (a) { return '<th scope="colgroup" colspan="4" class="kepala-akun" title="' + e(B.namaAkun[a] || "") + '">Akun ' + a + "</th>"; }).join("") + "</tr><tr>" +
+      AKUN_BANTUAN.map(function () { return '<th scope="col" class="angka">Pagu (Rp)</th><th scope="col" class="angka">SP2D (Rp)</th><th scope="col" class="angka">%</th><th scope="col" class="angka">Sisa (Rp)</th>'; }).join("") + "</tr></thead>";
+    var badan = "";
+    B.baris.forEach(function (r) {
+      badan += '<tr class="' + (tampil === "satker" ? "tingkat-0" : "") + '" data-hal-baris><td class="mono">' + e(r.kode) + '</td><td class="sel-uraian">' + e(r.nama) + "</td>" +
+        AKUN_BANTUAN.map(function (a) { return selBantuan(r.akun[a]); }).join("") + "</tr>";
+      if (tampil === "satker") {
+        Object.keys(r.satker).sort(I().urutSatker).forEach(function (s) {
+          badan += '<tr data-hal-baris><td class="mono"><span style="padding-left:18px">' + e(s) + '</span></td><td class="sel-uraian">' + e(I().satker(s)) + "</td>" +
+            AKUN_BANTUAN.map(function (a) { return selBantuan(r.satker[s][a]); }).join("") + "</tr>";
+        });
+      }
+    });
+    var jumlah = '<tr class="jumlah"><td></td><td>Jumlah</td>' + AKUN_BANTUAN.map(function (a) { return selBantuan(B.tot[a]); }).join("") + "</tr>";
+    var segmenTampil = segmen("bantuan", [["ro", "Per RO"], ["satker", "Per RO × satker"]], tampil, "Tampilan akun bantuan");
+    var catNaik = !B.lalu ? "Belum ada titik FA16 sebelumnya untuk selisih harian." :
+      "Angka kecil di bawah SP2D = kenaikan dibanding FA16 per " + tglLalu + "." +
+      (B.laluRo ? "" : " Titik itu belum dirinci per RO" + (B.awalRo ? " (rincian per RO tersedia sejak FA16 per " + F().tanggal(B.awalRo) + ")" : "") +
+        ", jadi kenaikan baru tampil di baris Jumlah" + (B.laluJumlahOk ? "" : " — dan tidak tampil selama saringan KRO dipakai") + ".");
+    var isiUtama = B.ada
+      ? '<div class="baris-alat">' + segmenTampil + "</div>" +
+        '<div class="wadah-tabel"><table class="tabel tabel-kecil tabel-rapat tabel-bantuan-akun">' + kepala + "<tbody>" +
+        (badan || '<tr><td colspan="10">Tidak ada pagu akun 526115/526312 untuk saringan ini.</td></tr>') + jumlah + "</tbody></table></div>" +
+        Monev.bagiHalaman.pager() +
+        '<p class="catatan">' + e(AKUN_BANTUAN.map(function (a) { return a + " " + (B.namaAkun[a] || ""); }).join(" · ")) + ". " +
+        "Sisa = pagu − realisasi SP2D (tanpa blokir dan outstanding). " + e(catNaik) + " Saringan Satker, Kegiatan, dan KRO di atas berlaku.</p>"
+      : Monev.data.tampil.kosong("Rincian akun bantuan per RO belum ada di data ini",
+        "Rincian ini terbit bersama data FA16 berikutnya (kunci akun_bantuan_ro). Riwayat per tanggal di bawah tetap dapat dibaca.", null);
+    var html = seksi("Realisasi akun bantuan 526115 dan 526312", isiUtama,
+      { kanan: B.ada ? tombolCSV(tampil === "satker" ? "bantuan-satker" : "bantuan-ro") : "", kelas: "seksi-bantuan-akun" });
+
+    /* riwayat */
+    var isiRw;
+    if (rwGagal) isiRw = Monev.data.tampil.gagal("Riwayat akun bantuan gagal dimuat", "");
+    else if (!B.rwAda) isiRw = Monev.data.tampil.kosong("Riwayat akun bantuan belum ada", "Riwayat bertambah setiap kali data FA16 diterbitkan.", null);
+    else {
+      isiRw = '<div class="wadah-tabel"><table class="tabel tabel-kecil tabel-rapat"><thead><tr><th scope="col" rowspan="2">FA16 per</th>' +
+        AKUN_BANTUAN.map(function (a) { return '<th scope="colgroup" colspan="3" class="kepala-akun">Akun ' + a + "</th>"; }).join("") +
+        '<th scope="colgroup" colspan="2" class="kepala-akun">Jumlah kedua akun</th></tr><tr>' +
+        AKUN_BANTUAN.map(function () { return '<th scope="col" class="angka">SP2D (Rp)</th><th scope="col" class="angka">%</th><th scope="col" class="angka">Naik (Rp)</th>'; }).join("") +
+        '<th scope="col" class="angka">SP2D (Rp)</th><th scope="col" class="angka">Naik (Rp)</th></tr></thead><tbody>' +
+        B.riwayat.map(function (b) {
+          var jr = 0, jn = 0, adaN = true;
+          var sel = AKUN_BANTUAN.map(function (a) {
+            var x = b.akun[a]; jr += x.real; if (b.naik[a] == null) adaN = false; else jn += b.naik[a];
+            return b.bisa ? td(rpL(x.real), 1) + td(persen(pct(x.real, x.pagu)), 1) + td(b.naik[a] == null ? "–" : selisihL(b.naik[a]), 1) : td("–", 1) + td("–", 1) + td("–", 1);
+          }).join("");
+          return '<tr data-hal-baris><td>' + e(F().tanggal(b.tanggal)) + (b.ro ? "" : ' <span class="teks-redup">tanpa RO</span>') + "</td>" + sel +
+            (b.bisa ? td(rpL(jr), 1) + td(adaN ? selisihL(jn) : "–", 1) : td("–", 1) + td("–", 1)) + "</tr>";
+        }).join("") + "</tbody></table></div>" + Monev.bagiHalaman.pager() +
+        '<p class="catatan">Satu baris per tanggal FA16 Segmen (bukan tanggal arsip realisasi); bila FA16 diunggah lebih dari sekali pada tanggal yang sama, yang terakhir dipakai. ' +
+        "Naik = SP2D dibanding baris di bawahnya. Baris bertanda “tanpa RO” berasal dari arsip sebelum rincian per RO terbit" +
+        (B.awalRo ? " (sejak FA16 per " + e(F().tanggal(B.awalRo)) + ")" : "") + ": saringan Satker dan Kegiatan berlaku, saringan KRO tidak (ditulis –).</p>";
+    }
+    html += seksi("Riwayat realisasi akun bantuan per tanggal FA16", isiRw, { kanan: B.rwAda && !rwGagal ? tombolCSV("bantuan-riwayat") : "", kelas: "seksi-bantuan-riwayat" });
+    return html;
+  }
+
+  function pasangBantuan(el) {
+    var R = STATE.rinci;
+    var a = el.querySelector(".seksi-bantuan-akun"), b = el.querySelector(".seksi-bantuan-riwayat");
+    if (a && a.querySelector("[data-bagi-pager]")) Monev.bagiHalaman.pasang({ kartu: a, baris: "tr[data-hal-baris]", lawan: null, perHal: 20, keadaan: R, kunci: "bantuanHal" });
+    if (b && b.querySelector("[data-bagi-pager]")) Monev.bagiHalaman.pasang({ kartu: b, baris: "tr[data-hal-baris]", lawan: null, perHal: 10, keadaan: R, kunci: "riwayatHal" });
+  }
+
+  function unduhBantuan(jenis, ctx) {
+    var f = Monev.unduhCSV, ta = ctx.ta, B = bantuanData(ctx.j, ctx.rw);
+    var bulat = function (p) { return p == null ? "" : +p.toFixed(1); };
+    var kolNaik = "Naik SP2D vs FA16 per " + (B.lalu ? B.lalu.tanggal : "–") + " (Rp)";
+    if (jenis === "bantuan-ro" || jenis === "bantuan-satker") {
+      var satker = jenis === "bantuan-satker", out = [];
+      B.baris.forEach(function (r) {
+        var isi = satker ? Object.keys(r.satker).sort(I().urutSatker).map(function (s) { return { s: s, akun: r.satker[s] }; }) : [{ s: "", akun: r.akun }];
+        isi.forEach(function (g) {
+          AKUN_BANTUAN.forEach(function (a) {
+            var x = g.akun[a]; if (!x) return;
+            out.push([r.KDKEG, r.S05, r.S13, r.nama].concat(satker ? [g.s, I().satker(g.s)] : [], [a, x.pagu, x.real, bulat(pct(x.real, x.pagu)), x.pagu - x.real, x.lalu == null ? "" : x.real - x.lalu]));
+          });
+        });
+      });
+      f("anggaran-akun-bantuan-" + (satker ? "ro-satker-" : "ro-") + B.tgl + ".csv",
+        ["Kegiatan", "KRO", "RO", "Nama RO"].concat(satker ? ["Kode satker", "Satker"] : [], ["Akun", "Pagu (Rp)", "Realisasi SP2D (Rp)", "%", "Sisa (Rp)", kolNaik]), out);
+    } else if (jenis === "bantuan-riwayat") {
+      var rows = [];
+      B.riwayat.forEach(function (b) {
+        AKUN_BANTUAN.forEach(function (a) {
+          var x = b.akun[a];
+          rows.push([b.tanggal, b.ro ? "ya" : "tidak", a, b.bisa ? x.pagu : "", b.bisa ? x.real : "", b.bisa ? bulat(pct(x.real, x.pagu)) : "", b.naik[a] == null ? "" : b.naik[a]]);
+        });
+      });
+      f("anggaran-akun-bantuan-riwayat-" + ta + ".csv", ["FA16 per", "Rinci per RO", "Akun", "Pagu (Rp)", "Realisasi SP2D (Rp)", "%", "Naik SP2D vs baris FA16 sebelumnya (Rp)"], rows);
+    }
   }
 
   /* ================= TAB PERBANDINGAN HARIAN ================= */
@@ -1046,6 +1234,7 @@
     var bulat = function (p) { return p == null ? "" : +p.toFixed(1); };
     var baris = function (r) { return [r.unmapped ? 0 : r.pagu, r.blokir == null ? "" : r.blokir, r.real, bulat(r.pct), r.os, r.realOs, bulat(r.pct2), r.blokir == null ? "" : r.sisa]; };
     var kepalaUang = ["Pagu (Rp)", "Blokir (Rp)", "Realisasi SP2D (Rp)", "% SP2D", "Outstanding (Rp)", "SP2D + OS (Rp)", "% SP2D + OS", "Sisa (Rp)"];
+    if (/^bantuan-/.test(jenis)) { unduhBantuan(jenis, ctx); return; }
     if (jenis === "kegiatan") {
       var m = model(j);
       f("anggaran-per-kegiatan-" + ta + ".csv", ["Kode", "Kegiatan"].concat(kepalaUang), m.keg.map(function (r) { return [r.kode, r.nama + (r.ket ? " " + r.ket : "")].concat(baris(r)); }));
@@ -1125,7 +1314,7 @@
       if (!el.isConnected) return;
       var kembali = jaga(el);
       if (tab === "") el.innerHTML = realisasi(ctx.j);
-      else if (tab === "rincian") { el.innerHTML = rincian(ctx.j); halamanAkun(el); }
+      else if (tab === "rincian") { el.innerHTML = rincian(ctx.j, ctx.rw, ctx.rwGagal); halamanAkun(el); pasangBantuan(el); }
       else if (tab === "harian") {
         el.innerHTML = harianKerangka(ctx.indeks) + harianGrafik(ctx.indeks) + Monev.data.tampil.memuat(3);
         pasangGrafikHarian(el, ctx.indeks);
@@ -1177,6 +1366,9 @@
         ctx.T = h[0]; ctx.T.snaps = ctx.T.snaps || []; ctx.j = h[1];
         return true;
       });
+    } else if (tab === "rincian") {
+      janji = Promise.all([muat("latest.json", ta), muatOpsional("akun-bantuan-riwayat.json", ta).catch(function () { ctx.rwGagal = true; return null; })])
+        .then(function (h) { ctx.j = h[0]; ctx.rw = h[1]; return true; });
     } else {
       janji = muat("latest.json", ta).then(function (j) { ctx.j = j; return true; });
     }
@@ -1200,9 +1392,9 @@
         if (k === "unit") { STATE.unit = t.value; if (t.value) STATE.kegiatan = ""; }
         else if (k === "kegiatan") { STATE.kegiatan = t.value; if (t.value) STATE.unit = ""; }
         else if (k === "komoditas") STATE.komoditas = t.value;
-        else if (k === "r-satker") { STATE.rinci.satker = t.value; STATE.rinci.akunHal = 0; }
-        else if (k === "r-kegiatan") { STATE.rinci.kegiatan = t.value; STATE.rinci.kro = ""; STATE.rinci.akunHal = 0; }
-        else if (k === "r-kro") STATE.rinci.kro = t.value;
+        else if (k === "r-satker") { STATE.rinci.satker = t.value; STATE.rinci.akunHal = 0; STATE.rinci.bantuanHal = 0; STATE.rinci.riwayatHal = 0; }
+        else if (k === "r-kegiatan") { STATE.rinci.kegiatan = t.value; STATE.rinci.kro = ""; STATE.rinci.akunHal = 0; STATE.rinci.bantuanHal = 0; STATE.rinci.riwayatHal = 0; }
+        else if (k === "r-kro") { STATE.rinci.kro = t.value; STATE.rinci.bantuanHal = 0; STATE.rinci.riwayatHal = 0; }
         else if (k === "h-a") STATE.harian.a = t.value;
         else if (k === "h-b") STATE.harian.b = t.value;
         else if (k === "h-ukur") STATE.harian.ukur = t.value;
@@ -1214,7 +1406,7 @@
         if (!t || !el.contains(t)) return;
         if (t.hasAttribute("data-segmen")) {
           var s = t.getAttribute("data-segmen"), v = t.getAttribute("data-nilai");
-          if (s === "mode") STATE.mode = v; else if (s === "jalur") { STATE.target.jalur = v; STATE.target.hariHal = null; }
+          if (s === "mode") STATE.mode = v; else if (s === "bantuan") { STATE.rinci.bantuan = v; STATE.rinci.bantuanHal = 0; } else if (s === "jalur") { STATE.target.jalur = v; STATE.target.hariHal = null; }
           var id = "seg-" + s + "-" + v; t.id = id; gambar(); var x = el.querySelector('[data-segmen="' + s + '"][data-nilai="' + v + '"]'); if (x) x.focus();
         } else if (t.hasAttribute("data-buka")) {
           var kunci = t.getAttribute("data-buka");
