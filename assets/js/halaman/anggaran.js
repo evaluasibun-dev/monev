@@ -778,9 +778,9 @@
     var jumlah = '<tr class="jumlah"><td></td><td>Jumlah</td>' + AKUN_BANTUAN.map(function (a) { return selBantuan(B.tot[a]); }).join("") + "</tr>";
     var segmenTampil = segmen("bantuan", [["ro", "Per RO"], ["satker", "Per RO × satker"]], tampil, "Tampilan akun bantuan");
     var catNaik = !B.lalu ? "Belum ada titik FA16 sebelumnya untuk selisih harian." :
-      "Angka kecil di bawah SP2D = kenaikan dibanding FA16 per " + tglLalu + "." +
+      "Angka kecil di bawah SP2D = selisih SP2D dibanding FA16 per " + tglLalu + "." +
       (B.laluRo ? "" : " Titik itu belum dirinci per RO" + (B.awalRo ? " (rincian per RO tersedia sejak FA16 per " + F().tanggal(B.awalRo) + ")" : "") +
-        ", jadi kenaikan baru tampil di baris Jumlah" + (B.laluJumlahOk ? "" : " — dan tidak tampil selama saringan KRO dipakai") + ".");
+        ", jadi selisih baru tampil di baris Jumlah" + (B.laluJumlahOk ? "" : " — dan tidak tampil selama saringan KRO dipakai") + ".");
     var isiUtama = B.ada
       ? '<div class="baris-alat">' + segmenTampil + "</div>" +
         '<div class="wadah-tabel"><table class="tabel tabel-kecil tabel-rapat tabel-bantuan-akun">' + kepala + "<tbody>" +
@@ -801,8 +801,8 @@
       isiRw = '<div class="wadah-tabel"><table class="tabel tabel-kecil tabel-rapat"><thead><tr><th scope="col" rowspan="2">FA16 per</th>' +
         AKUN_BANTUAN.map(function (a) { return '<th scope="colgroup" colspan="3" class="kepala-akun">Akun ' + a + "</th>"; }).join("") +
         '<th scope="colgroup" colspan="2" class="kepala-akun">Jumlah kedua akun</th></tr><tr>' +
-        AKUN_BANTUAN.map(function () { return '<th scope="col" class="angka">SP2D (Rp)</th><th scope="col" class="angka">%</th><th scope="col" class="angka">Naik (Rp)</th>'; }).join("") +
-        '<th scope="col" class="angka">SP2D (Rp)</th><th scope="col" class="angka">Naik (Rp)</th></tr></thead><tbody>' +
+        AKUN_BANTUAN.map(function () { return '<th scope="col" class="angka">SP2D (Rp)</th><th scope="col" class="angka">%</th><th scope="col" class="angka">Selisih (Rp)</th>'; }).join("") +
+        '<th scope="col" class="angka">SP2D (Rp)</th><th scope="col" class="angka">Selisih (Rp)</th></tr></thead><tbody>' +
         B.riwayat.map(function (b) {
           var jr = 0, jn = 0, adaN = true;
           var sel = AKUN_BANTUAN.map(function (a) {
@@ -813,7 +813,7 @@
             (b.bisa ? td(rpL(jr), 1) + td(adaN ? selisihL(jn) : "–", 1) : td("–", 1) + td("–", 1)) + "</tr>";
         }).join("") + "</tbody></table></div>" + Monev.bagiHalaman.pager() +
         '<p class="catatan">Satu baris per tanggal FA16 Segmen (bukan tanggal arsip realisasi); bila FA16 diunggah lebih dari sekali pada tanggal yang sama, yang terakhir dipakai. ' +
-        "Naik = SP2D dibanding baris di bawahnya. Baris bertanda “tanpa RO” berasal dari arsip sebelum rincian per RO terbit" +
+        "Selisih = SP2D dibanding baris di bawahnya. Baris bertanda “tanpa RO” berasal dari arsip sebelum rincian per RO terbit" +
         (B.awalRo ? " (sejak FA16 per " + e(F().tanggal(B.awalRo)) + ")" : "") + ": saringan Satker dan Kegiatan berlaku, saringan KRO tidak (ditulis –).</p>";
     }
     html += seksi("Riwayat realisasi akun bantuan per tanggal FA16", isiRw, { kanan: B.rwAda && !rwGagal ? tombolCSV("bantuan-riwayat") : "", kelas: "seksi-bantuan-riwayat" });
@@ -830,7 +830,7 @@
   function unduhBantuan(jenis, ctx) {
     var f = Monev.unduhCSV, ta = ctx.ta, B = bantuanData(ctx.j, ctx.rw);
     var bulat = function (p) { return p == null ? "" : +p.toFixed(1); };
-    var kolNaik = "Naik SP2D vs FA16 per " + (B.lalu ? B.lalu.tanggal : "–") + " (Rp)";
+    var kolNaik = "Selisih SP2D vs FA16 per " + (B.lalu ? B.lalu.tanggal : "–") + " (Rp)";
     if (jenis === "bantuan-ro" || jenis === "bantuan-satker") {
       var satker = jenis === "bantuan-satker", out = [];
       B.baris.forEach(function (r) {
@@ -852,7 +852,7 @@
           rows.push([b.tanggal, b.ro ? "ya" : "tidak", a, b.bisa ? x.pagu : "", b.bisa ? x.real : "", b.bisa ? bulat(pct(x.real, x.pagu)) : "", b.naik[a] == null ? "" : b.naik[a]]);
         });
       });
-      f("anggaran-akun-bantuan-riwayat-" + ta + ".csv", ["FA16 per", "Rinci per RO", "Akun", "Pagu (Rp)", "Realisasi SP2D (Rp)", "%", "Naik SP2D vs baris FA16 sebelumnya (Rp)"], rows);
+      f("anggaran-akun-bantuan-riwayat-" + ta + ".csv", ["FA16 per", "Rinci per RO", "Akun", "Pagu (Rp)", "Realisasi SP2D (Rp)", "%", "Selisih SP2D vs baris FA16 sebelumnya (Rp)"], rows);
     }
   }
 

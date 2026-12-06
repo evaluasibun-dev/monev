@@ -631,10 +631,10 @@
    tampil kecil di bawah angka SP2D. */
 .tabel th.kepala-akun { text-align: center; border-bottom: 1px solid var(--line); }
 .tabel-bantuan-akun .sel-uraian { min-width: 200px; white-space: normal; }
-.sel-naik { display: block; font-size: 11px; font-weight: 400; color: var(--ink-3); }
+.sel-naik { display: block; font-size: 12px; font-weight: 400; color: var(--ink-3); }
 .sel-naik.teks-ok { color: var(--ok-fg); font-weight: 600; }
 .seksi-bantuan-riwayat td:first-child { white-space: nowrap; }
-.seksi-bantuan-riwayat td:first-child .teks-redup { display: block; font-size: 11px; }
+.seksi-bantuan-riwayat td:first-child .teks-redup { display: block; font-size: 12px; }
 
 /* Kontrak › Sandingan Sisbun (kontrak belum masuk Sisbun) */
 .sb-sub { display: block; font-size: 12px; color: var(--ink-3); font-weight: 400; white-space: normal; }
