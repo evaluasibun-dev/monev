@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-07T09:14:00+07:00",
+ "data_per": "2026-12-07T16:05:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -1757,71 +1757,71 @@
    "tgl": "2026-12-07",
    "unit": "Direktorat Pelindungan Perkebunan",
    "pagu": 1059901000,
-   "real": 1047117219,
+   "real": 1054716519,
    "os": 0
   },
   {
    "tgl": "2026-12-07",
    "unit": "Sekretariat Direktorat Jenderal Perkebunan",
    "pagu": 53229301000,
-   "real": 43013882510,
-   "os": 967641970
+   "real": 43519036221,
+   "os": 954766970
   },
   {
    "tgl": "2026-12-07",
    "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
    "pagu": 11828031000,
-   "real": 7246459798,
+   "real": 7294060798,
    "os": 1250806260
   },
   {
    "tgl": "2026-12-07",
    "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 226083361000,
-   "real": 125112948052,
-   "os": 41562790892
+   "real": 125207817152,
+   "os": 41704038392
   },
   {
    "tgl": "2026-12-07",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "pagu": 310766884000,
-   "real": 119029206957,
-   "os": 113773758888
+   "real": 119098161957,
+   "os": 114217814388
   },
   {
    "tgl": "2026-12-07",
    "unit": "Direktorat Hilirisasi Hasil Perkebunan",
    "pagu": 15327183000,
-   "real": 4033272182,
+   "real": 4099265524,
    "os": 9804220587
   },
   {
    "tgl": "2026-12-07",
    "unit": "Direktorat Perbenihan Perkebunan",
    "pagu": 2699469972000,
-   "real": 691614284290,
-   "os": 1764422610353
+   "real": 715615861990,
+   "os": 1740435512353
   },
   {
    "tgl": "2026-12-07",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1695377809000,
-   "real": 412833533988,
-   "os": 662056970202
+   "real": 426195606399,
+   "os": 653400476825
   },
   {
    "tgl": "2026-12-07",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "pagu": 375165883000,
-   "real": 91289283428,
-   "os": 136727451724
+   "real": 94184034189,
+   "os": 136303025963
   },
   {
    "tgl": "2026-12-07",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "pagu": 784831219000,
-   "real": 181980348149,
-   "os": 414719077413
+   "real": 188724277081,
+   "os": 413113548481
   }
  ]
 }
