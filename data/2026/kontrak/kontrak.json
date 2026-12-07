@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-07T00:06:00+07:00",
+ "data_per": "2026-12-07T12:49:00+07:00",
  "hari_ini": "2026-12-07",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,22 +19,22 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-06T17:17:00+07:00",
-   "unduh": "2026-12-06T17:15:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-06 17-16.xlsx",
+   "waktu": "2026-12-07T12:48:00+07:00",
+   "unduh": "2026-12-07T12:47:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-07 12-47.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 1,
-   "hilang": 0
+   "berubah": 21,
+   "hilang": 6
   },
   "myintress": {
-   "waktu": "2026-12-06T17:17:00+07:00",
-   "unduh": "2026-12-06T17:15:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-06 17-16.xlsx",
+   "waktu": "2026-12-07T12:48:00+07:00",
+   "unduh": "2026-12-07T12:47:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-07 12-47.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 1,
-   "hilang": 0
+   "berubah": 21,
+   "hilang": 6
   }
  },
  "kontrak": [
@@ -10220,10 +10220,10 @@
    "sisa": 1960000000,
    "volume": 100,
    "satuan": "Ha",
-   "status": "BELUM SELESAI TERLAMBAT",
+   "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": -7,
+   "tgl_selesai": "2026-12-15",
+   "sisa_hari": 8,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -14848,10 +14848,10 @@
    "sisa": 124776600,
    "volume": 13,
    "satuan": "Ha",
-   "status": "BELUM SELESAI TERLAMBAT",
+   "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": -7,
+   "tgl_selesai": "2026-12-10",
+   "sisa_hari": 3,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15368,10 +15368,10 @@
    "sisa": 830201460,
    "volume": 103.7,
    "satuan": "Ha",
-   "status": "BELUM SELESAI TERLAMBAT",
+   "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-11-30",
-   "sisa_hari": -7,
+   "tgl_selesai": "2026-12-10",
+   "sisa_hari": 3,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -20676,7 +20676,7 @@
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 24,
-   "aktif": true,
+   "aktif": false,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
@@ -20780,7 +20780,7 @@
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 24,
-   "aktif": true,
+   "aktif": false,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
@@ -22028,7 +22028,7 @@
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 24,
-   "aktif": true,
+   "aktif": false,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
@@ -23562,7 +23562,7 @@
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 24,
-   "aktif": true,
+   "aktif": false,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
@@ -27462,7 +27462,7 @@
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 24,
-   "aktif": true,
+   "aktif": false,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
@@ -29074,7 +29074,7 @@
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 24,
-   "aktif": true,
+   "aktif": false,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
@@ -33620,10 +33620,10 @@
    "sisa": 116661000,
    "volume": 100,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 24,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -34712,7 +34712,7 @@
    "sisa": 3475500000,
    "volume": 350000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 24,
@@ -35154,10 +35154,10 @@
    "sisa": 124739612,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 24,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -35726,10 +35726,10 @@
    "sisa": 138519120,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 24,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -36168,10 +36168,10 @@
    "sisa": 120000000,
    "volume": 160000,
    "satuan": "Butir",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-23",
-   "sisa_hari": 16,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -36298,10 +36298,10 @@
    "sisa": 62959200,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-23",
-   "sisa_hari": 16,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -37910,10 +37910,10 @@
    "sisa": 424425761,
    "volume": 200,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 24,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -39562,6 +39562,12 @@
  "temuan": [
   {
    "k": "01. Tidak ada lagi di export MyIntress",
+   "no": "EP-01M8TTAW1MFV9XKCZDVGMSYMGD",
+   "d": "TIDAK ADA (sejak 07/12/2026)",
+   "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
+  },
+  {
+   "k": "01. Tidak ada lagi di export MyIntress",
    "no": "11687/PL.020/E1.3.3/10/2026",
    "d": "TIDAK ADA (sejak 19/11/2026)",
    "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
@@ -39573,6 +39579,36 @@
    "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
   },
   {
+   "k": "01. Tidak ada lagi di export MyIntress",
+   "no": "EP-01M5VA771WHA51N81T7GND9QMA",
+   "d": "TIDAK ADA (sejak 07/12/2026)",
+   "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
+  },
+  {
+   "k": "01. Tidak ada lagi di export MyIntress",
+   "no": "EP-01M5Y8CSKEYVR2STMQF5CKG805",
+   "d": "TIDAK ADA (sejak 07/12/2026)",
+   "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
+  },
+  {
+   "k": "01. Tidak ada lagi di export MyIntress",
+   "no": "EP-01M63EW826HDE0J8DG2ZJT4AMH",
+   "d": "TIDAK ADA (sejak 07/12/2026)",
+   "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
+  },
+  {
+   "k": "01. Tidak ada lagi di export MyIntress",
+   "no": "EP-01M6GE9PSEE7EGBJN47R732MA6",
+   "d": "TIDAK ADA (sejak 07/12/2026)",
+   "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
+  },
+  {
+   "k": "01. Tidak ada lagi di export MyIntress",
+   "no": "EP-01M8R0Q6541NM3B8QA916MQG7J",
+   "d": "TIDAK ADA (sejak 07/12/2026)",
+   "tl": "Konfirmasi ke satker/PPK: kontrak dibatalkan, diganti, atau salah input?"
+  },
+  {
    "k": "02. NRK belum terdaftar",
    "no": "EP-01KKDX5H29WJZHPTMG8C1E6DWJ",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
@@ -39580,13 +39616,43 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01M8TTAW1MFV9XKCZDVGMSYMGD",
+   "no": "EP-01KFYSP31MMATKTGJVDH55H34P",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01KFYSP31MMATKTGJVDH55H34P",
+   "no": "EP-01KFWZ6ZF9A94MVR2P70GCEN5G",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG232G3GFMHJ0KDB5M43KNW9",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG232YCK69ZN8AWFPZN1VF4R",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG233FF12836CS6HVREB3G70",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KGPEGRRKRZ7CXYFZSZGVARC5",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KH3862ZVA19K92M4W5ASRJ69",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -39598,7 +39664,37 @@
   },
   {
    "k": "02. NRK belum terdaftar",
+   "no": "EP-01KPCPEC9N9MGZQQ315FEFYDQ3",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KT5F6ZDTKD3HFQZ91P0GKSXR",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
    "no": "EP-01KSWM3NR9YSGNECA4KJEPRB9A",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KTBD29NQHZEA0VJ40YM6AR7E",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M2FCEWWMXTZ7DCGTW8RQBH26",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M3XTJSKY54926RZAKS5HA88V",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -39607,30 +39703,6 @@
    "no": "EP-01M4T24Q301BJ4865K6E15FE34",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M5VA771WHA51N81T7GND9QMA",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M5Y8CSKEYVR2STMQF5CKG805",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M63EW826HDE0J8DG2ZJT4AMH",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M6GE9PSEE7EGBJN47R732MA6",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
   {
    "k": "02. NRK belum terdaftar",
@@ -39658,12 +39730,6 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01M8R0Q6541NM3B8QA916MQG7J",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
    "no": "EP-01M8PHVQX7NZ7PRCZE2PPPVC6X",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
@@ -39671,18 +39737,6 @@
   {
    "k": "02. NRK belum terdaftar",
    "no": "EP-01M8RZEB9J25Q1KT9DX369A9MT",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M8TSTRJR6DQS5XH1KS22Q70B",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01M8TT2AZWT8P4GGK7VEBH72SP",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
   },
@@ -39905,6 +39959,12 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KW0QW5QETE2PF9CRFGR6HFWT",
+   "d": "BELUM SELESAI TERLAMBAT TERMIN",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
+  },
+  {
+   "k": "03. Melewati tanggal selesai",
+   "no": "EP-01M24KHRHASEC3GBYQREKAVZPF",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
   },
@@ -40277,8 +40337,8 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KPCPEC9N9MGZQQ315FEFYDQ3",
-   "d": "7 hari sejak 30/11/2026 | bayar 30%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
+   "d": "BELUM SELESAI TERLAMBAT TERMIN",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
   },
   {
    "k": "03. Melewati tanggal selesai",
@@ -40540,12 +40600,6 @@
   },
   {
    "k": "03. Melewati tanggal selesai",
-   "no": "EP-01KT5F6ZDTKD3HFQZ91P0GKSXR",
-   "d": "7 hari sejak 30/11/2026 | bayar 0%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
    "no": "EP-01KSQVJ0G278BXRQTREDATGKES",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
@@ -40559,12 +40613,6 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KSSZH5QFAA6NTWCAA7N1KY4R",
-   "d": "7 hari sejak 30/11/2026 | bayar 0%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
-   "no": "EP-01KTBD29NQHZEA0VJ40YM6AR7E",
    "d": "7 hari sejak 30/11/2026 | bayar 0%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
@@ -40711,6 +40759,42 @@
    "no": "EP-01M8B37XDMAF0F0W93SCMWR18T",
    "d": "3 hari sejak 04/12/2026 | bayar 0%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KSEG2JKDV0DRV2PYYVYE4KK4",
+   "d": "Sisa: 424.425.761",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KWEB5HV211FBBYEJX5KGZWXJ",
+   "d": "Sisa: 116.661.000",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01M4YPSDSM2FBFW59Y1C5CCGDV",
+   "d": "Sisa: 124.739.612",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01M6PXZMPNPH7XTCF9T1RFABKB",
+   "d": "Sisa: 138.519.120",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "B-10798/PL.020/E7/11/2026",
+   "d": "Sisa: 120.000.000",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01M8NQ79KG7NEM203R4Y08R0B7",
+   "d": "Sisa: 62.959.200",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
   },
   {
    "k": "07. Akun di KRO ≠ KODE COA",
@@ -42737,7 +42821,8 @@
    "2026-12-03",
    "2026-12-04",
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "seri": {
    "Ditjenbun Pusat": [
@@ -42750,6 +42835,7 @@
      "terlambat": 113,
      "temuan": 343
     },
+    null,
     null,
     null,
     null,
@@ -42820,6 +42906,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BBPPTP Surabaya": [
@@ -42832,6 +42919,7 @@
      "terlambat": 17,
      "temuan": 75
     },
+    null,
     null,
     null,
     null,
@@ -42902,6 +42990,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BPTP Pontianak": [
@@ -42914,6 +43003,7 @@
      "terlambat": 0,
      "temuan": 5
     },
+    null,
     null,
     null,
     null,
@@ -43224,6 +43314,15 @@
      "selesai": 374,
      "terlambat": 170,
      "temuan": 524
+    },
+    {
+     "n": 1512,
+     "nilai": 4219026814570,
+     "bayar": 1077305596197,
+     "sisa": 3141721218373,
+     "selesai": 380,
+     "terlambat": 169,
+     "temuan": 538
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -43497,6 +43596,15 @@
      "selesai": 58,
      "terlambat": 6,
      "temuan": 9
+    },
+    {
+     "n": 91,
+     "nilai": 89812058980,
+     "bayar": 48249268088,
+     "sisa": 41562790892,
+     "selesai": 58,
+     "terlambat": 6,
+     "temuan": 9
     }
    ],
    "Direktorat Pelindungan Perkebunan": [
@@ -43590,6 +43698,15 @@
      "selesai": 12,
      "terlambat": 0,
      "temuan": 16
+    },
+    {
+     "n": 12,
+     "nilai": 318808658,
+     "bayar": 318808658,
+     "sisa": 0,
+     "selesai": 12,
+     "terlambat": 0,
+     "temuan": 14
     },
     {
      "n": 12,
@@ -44043,6 +44160,15 @@
      "selesai": 11,
      "terlambat": 6,
      "temuan": 11
+    },
+    {
+     "n": 19,
+     "nilai": 6457314978,
+     "bayar": 5502548008,
+     "sisa": 954766970,
+     "selesai": 11,
+     "terlambat": 6,
+     "temuan": 11
     }
    ],
    "Direktorat Tanaman Semusim dan Tahunan": [
@@ -44316,6 +44442,15 @@
      "selesai": 65,
      "terlambat": 43,
      "temuan": 118
+    },
+    {
+     "n": 484,
+     "nilai": 773306757807,
+     "bayar": 114752793021,
+     "sisa": 658553964786,
+     "selesai": 65,
+     "terlambat": 41,
+     "temuan": 123
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -44499,6 +44634,15 @@
      "selesai": 0,
      "terlambat": 8,
      "temuan": 8
+    },
+    {
+     "n": 8,
+     "nilai": 13430530586,
+     "bayar": 3626309999,
+     "sisa": 9804220587,
+     "selesai": 0,
+     "terlambat": 8,
+     "temuan": 16
     },
     {
      "n": 8,
@@ -44862,6 +45006,15 @@
      "selesai": 95,
      "terlambat": 71,
      "temuan": 231
+    },
+    {
+     "n": 444,
+     "nilai": 2415330183952,
+     "bayar": 650907573599,
+     "sisa": 1764422610353,
+     "selesai": 95,
+     "terlambat": 71,
+     "temuan": 233
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
@@ -45087,7 +45240,8 @@
      "selesai": 0,
      "terlambat": 0,
      "temuan": 3
-    }
+    },
+    null
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan": [
     null,
@@ -45357,6 +45511,15 @@
      "nilai": 172890638837,
      "bayar": 59116879949,
      "sisa": 113773758888,
+     "selesai": 7,
+     "terlambat": 11,
+     "temuan": 18
+    },
+    {
+     "n": 51,
+     "nilai": 172842409337,
+     "bayar": 59116879949,
+     "sisa": 113725529388,
      "selesai": 7,
      "terlambat": 11,
      "temuan": 18
@@ -45633,6 +45796,15 @@
      "selesai": 70,
      "terlambat": 21,
      "temuan": 91
+    },
+    {
+     "n": 286,
+     "nilai": 551180400222,
+     "bayar": 136461322809,
+     "sisa": 414719077413,
+     "selesai": 75,
+     "terlambat": 22,
+     "temuan": 97
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon": [
@@ -45906,6 +46078,15 @@
      "selesai": 43,
      "terlambat": 4,
      "temuan": 10
+    },
+    {
+     "n": 102,
+     "nilai": 194726032188,
+     "bayar": 57998580464,
+     "sisa": 136727451724,
+     "selesai": 44,
+     "terlambat": 4,
+     "temuan": 11
     }
    ],
    "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak": [
@@ -46141,6 +46322,15 @@
      "bayar": 362170952,
      "sisa": 1260146910,
      "selesai": 12,
+     "terlambat": 0,
+     "temuan": 6
+    },
+    {
+     "n": 15,
+     "nilai": 1622317862,
+     "bayar": 371511602,
+     "sisa": 1250806260,
+     "selesai": 13,
      "terlambat": 0,
      "temuan": 6
     },
