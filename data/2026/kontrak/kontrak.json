@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-07T15:59:00+07:00",
+ "data_per": "2026-12-07T16:07:00+07:00",
  "hari_ini": "2026-12-07",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -29138,9 +29138,9 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "satker": "BBPPTP Medan",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
-   "komoditas": "",
+   "kode_keg": "1777",
+   "kro": "567408.004.526115.01805EC.1777RAI",
+   "komoditas": "Kelapa",
    "provinsi": "SUMATERA BARAT",
    "kab": "Tanah Datar",
    "nilai": 96459000,
@@ -29154,8 +29154,8 @@
    "sisa_hari": 24,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -29164,9 +29164,9 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "satker": "BBPPTP Medan",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
-   "komoditas": "",
+   "kode_keg": "1777",
+   "kro": "567408.004.526115.01805EC.1777RAI",
+   "komoditas": "Kelapa",
    "provinsi": "SUMATERA BARAT",
    "kab": "Agam",
    "nilai": 110340660,
@@ -29180,8 +29180,8 @@
    "sisa_hari": 24,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -40927,18 +40927,6 @@
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8Z8SQ2NRWGN61YYQEYDWNN2",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01M8Z8V2C9G2A0NQG5FCXWN7GD",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
@@ -42039,18 +42027,6 @@
   {
    "k": "10. Lokasi/komoditas kosong (akun bantuan)",
    "no": "EP-01M8Z8RAZQMKYEVAEFHDGFRMKV",
-   "d": "Kosong: Komoditas",
-   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
-  },
-  {
-   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
-   "no": "EP-01M8Z8SQ2NRWGN61YYQEYDWNN2",
-   "d": "Kosong: Komoditas",
-   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
-  },
-  {
-   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
-   "no": "EP-01M8Z8V2C9G2A0NQG5FCXWN7GD",
    "d": "Kosong: Komoditas",
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
