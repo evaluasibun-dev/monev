@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-11T00:06:00+07:00",
+ "data_per": "2026-12-11T08:33:00+07:00",
  "hari_ini": "2026-12-11",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-10T15:27:00+07:00",
-   "unduh": "2026-12-10T15:25:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-10 15-25.xlsx",
-   "validasi": "PERINGATAN",
+   "waktu": "2026-12-11T08:32:00+07:00",
+   "unduh": "2026-12-11T08:31:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-11 08-31.xlsx",
+   "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 4,
+   "berubah": 24,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-10T15:27:00+07:00",
-   "unduh": "2026-12-10T15:25:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-10 15-25.xlsx",
-   "validasi": "PERINGATAN",
+   "waktu": "2026-12-11T08:32:00+07:00",
+   "unduh": "2026-12-11T08:31:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-11 08-31.xlsx",
+   "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 4,
+   "berubah": 24,
    "hilang": 0
   }
  },
@@ -2650,14 +2650,14 @@
    "provinsi": "Sulawesi Selatan",
    "kab": "Luwu Timur",
    "nilai": 21000000000,
-   "bayar": 4200000000,
-   "sisa": 16800000000,
+   "bayar": 21000000000,
+   "sisa": 0,
    "volume": 2000000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-23",
-   "sisa_hari": 12,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -9024,7 +9024,7 @@
    "sisa": 1027345641,
    "volume": 159.55,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -13622,14 +13622,14 @@
    "provinsi": "Sulawesi Tenggara",
    "kab": "Kolaka Utara",
    "nilai": 417704100,
-   "bayar": 125311230,
-   "sisa": 292392870,
+   "bayar": 417704100,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-10",
-   "sisa_hari": -1,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -14744,7 +14744,7 @@
    "sisa": 91327500,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -14848,7 +14848,7 @@
    "sisa": 124776600,
    "volume": 13,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -14926,7 +14926,7 @@
    "sisa": 181412880,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -15082,10 +15082,10 @@
    "sisa": 240796542,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI TERLAMBAT",
+   "status": "BELUM SELESAI TERLAMBAT TERMIN",
    "selesai": false,
-   "tgl_selesai": "2026-12-07",
-   "sisa_hari": -4,
+   "tgl_selesai": "2026-12-17",
+   "sisa_hari": 6,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15368,7 +15368,7 @@
    "sisa": 830201460,
    "volume": 103.7,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -15520,14 +15520,14 @@
    "provinsi": "Sulawesi Selatan",
    "kab": "",
    "nilai": 1166055000,
-   "bayar": 0,
-   "sisa": 1166055000,
+   "bayar": 1166055000,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-10",
-   "sisa_hari": -1,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -16798,7 +16798,7 @@
    "sisa": 211771400,
    "volume": 266.5,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -16824,7 +16824,7 @@
    "sisa": 2602126800,
    "volume": 273,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -17370,7 +17370,7 @@
    "sisa": 46659000,
    "volume": 5,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
+   "status": "BELUM SELESAI TERLAMBAT",
    "selesai": false,
    "tgl_selesai": "2026-12-10",
    "sisa_hari": -1,
@@ -18692,14 +18692,14 @@
    "provinsi": "Riau",
    "kab": "Indragiri Hilir",
    "nilai": 760848000,
-   "bayar": 0,
-   "sisa": 760848000,
+   "bayar": 760848000,
+   "sisa": 0,
    "volume": 800,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 20,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -20668,14 +20668,14 @@
    "provinsi": "Jawa Timur",
    "kab": "Bangkalan",
    "nilai": 242775900,
-   "bayar": 0,
-   "sisa": 242775900,
+   "bayar": 242775900,
+   "sisa": 0,
    "volume": 25,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 20,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -20850,14 +20850,14 @@
    "provinsi": "Jawa Timur",
    "kab": "Bangkalan",
    "nilai": 95982000,
-   "bayar": 0,
-   "sisa": 95982000,
+   "bayar": 95982000,
+   "sisa": 0,
    "volume": 10,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 20,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -29430,14 +29430,14 @@
    "provinsi": "Sulawesi Selatan",
    "kab": "Enrekang",
    "nilai": 1756000000,
-   "bayar": 526800000,
-   "sisa": 1229200000,
+   "bayar": 1756000000,
+   "sisa": 0,
    "volume": 160000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 20,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -32628,14 +32628,14 @@
    "provinsi": "Sulawesi Tenggara",
    "kab": "Muna",
    "nilai": 1842894900,
-   "bayar": 0,
-   "sisa": 1842894900,
+   "bayar": 1842894900,
+   "sisa": 0,
    "volume": 1500,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 20,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -37230,14 +37230,14 @@
    "provinsi": "Maluku Utara",
    "kab": "Halmahera Utara",
    "nilai": 10681200000,
-   "bayar": 3204360000,
-   "sisa": 7476840000,
+   "bayar": 10681200000,
+   "sisa": 0,
    "volume": 1000000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 20,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -37438,14 +37438,14 @@
    "provinsi": "Maluku Utara",
    "kab": "Halmahera Selatan",
    "nilai": 5473800000,
-   "bayar": 1642140000,
-   "sisa": 3831660000,
+   "bayar": 5473800000,
+   "sisa": 0,
    "volume": 500000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 20,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -39930,7 +39930,37 @@
   },
   {
    "k": "02. NRK belum terdaftar",
+   "no": "EP-01KH3EMD9PCV8HDG0GW7S78W47",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KRK8SHZSMJ30625CC8J2J9PJ",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KRK9455R0D7YDZVRRHNS7GWN",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
    "no": "EP-01KSH5KS28DPQBV1S17QJ88KG2",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KSS00K33A888GKZAXSD2FTRR",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KTC7TRG4QCPA9H3BZ8VQA5Y4",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -40716,12 +40746,6 @@
   },
   {
    "k": "03. Melewati tanggal selesai",
-   "no": "EP-01KRJZQNP0GTXTPJHSERY42XXR",
-   "d": "1 hari sejak 10/12/2026 | bayar 30%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
    "no": "EP-01KSRVD4CZDA16PJEHTWZRTE3B",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
@@ -40759,8 +40783,8 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KSQVJ0G278BXRQTREDATGKES",
-   "d": "4 hari sejak 07/12/2026 | bayar 74%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
+   "d": "BELUM SELESAI TERLAMBAT TERMIN",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
   },
   {
    "k": "03. Melewati tanggal selesai",
@@ -40779,12 +40803,6 @@
    "no": "EP-01KTC6J89BRGATSSS3A2X1K9DD",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
-   "no": "EP-01KT91F66M6G2CAZ02DRV82ER7",
-   "d": "1 hari sejak 10/12/2026 | bayar 0%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
    "k": "03. Melewati tanggal selesai",
@@ -42971,7 +42989,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "seri": {
    "Ditjenbun Pusat": [
@@ -42984,6 +43003,7 @@
      "terlambat": 113,
      "temuan": 343
     },
+    null,
     null,
     null,
     null,
@@ -43062,6 +43082,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BBPPTP Surabaya": [
@@ -43074,6 +43095,7 @@
      "terlambat": 17,
      "temuan": 75
     },
+    null,
     null,
     null,
     null,
@@ -43152,6 +43174,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BPTP Pontianak": [
@@ -43164,6 +43187,7 @@
      "terlambat": 0,
      "temuan": 5
     },
+    null,
     null,
     null,
     null,
@@ -43514,6 +43538,15 @@
      "selesai": 438,
      "terlambat": 150,
      "temuan": 496
+    },
+    {
+     "n": 1529,
+     "nilai": 4223908740407,
+     "bayar": 1182074946016,
+     "sisa": 3041833794391,
+     "selesai": 448,
+     "terlambat": 158,
+     "temuan": 509
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -43823,6 +43856,15 @@
      "selesai": 62,
      "terlambat": 5,
      "temuan": 8
+    },
+    {
+     "n": 93,
+     "nilai": 90127306306,
+     "bayar": 50276895338,
+     "sisa": 39850410968,
+     "selesai": 63,
+     "terlambat": 5,
+     "temuan": 8
     }
    ],
    "Direktorat Pelindungan Perkebunan": [
@@ -43916,6 +43958,15 @@
      "selesai": 12,
      "terlambat": 0,
      "temuan": 16
+    },
+    {
+     "n": 12,
+     "nilai": 318808658,
+     "bayar": 318808658,
+     "sisa": 0,
+     "selesai": 12,
+     "terlambat": 0,
+     "temuan": 14
     },
     {
      "n": 12,
@@ -44441,6 +44492,15 @@
      "selesai": 11,
      "terlambat": 6,
      "temuan": 11
+    },
+    {
+     "n": 19,
+     "nilai": 6457314978,
+     "bayar": 5808051127,
+     "sisa": 649263851,
+     "selesai": 11,
+     "terlambat": 6,
+     "temuan": 11
     }
    ],
    "Direktorat Tanaman Semusim dan Tahunan": [
@@ -44750,6 +44810,15 @@
      "selesai": 83,
      "terlambat": 32,
      "temuan": 94
+    },
+    {
+     "n": 487,
+     "nilai": 776773235223,
+     "bayar": 144539142123,
+     "sisa": 632234093100,
+     "selesai": 87,
+     "terlambat": 40,
+     "temuan": 107
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -44933,6 +45002,15 @@
      "selesai": 0,
      "terlambat": 8,
      "temuan": 8
+    },
+    {
+     "n": 8,
+     "nilai": 13430530586,
+     "bayar": 3626309999,
+     "sisa": 9804220587,
+     "selesai": 0,
+     "terlambat": 8,
+     "temuan": 16
     },
     {
      "n": 8,
@@ -45368,6 +45446,15 @@
      "selesai": 112,
      "terlambat": 63,
      "temuan": 221
+    },
+    {
+     "n": 444,
+     "nilai": 2415130183952,
+     "bayar": 696347008599,
+     "sisa": 1718783175353,
+     "selesai": 113,
+     "terlambat": 63,
+     "temuan": 221
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
@@ -45613,6 +45700,7 @@
      "terlambat": 0,
      "temuan": 1
     },
+    null,
     null
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan": [
@@ -45911,6 +45999,15 @@
      "bayar": 62130929949,
      "sisa": 111442822024,
      "selesai": 9,
+     "terlambat": 11,
+     "temuan": 18
+    },
+    {
+     "n": 56,
+     "nilai": 173573751973,
+     "bayar": 62757369627,
+     "sisa": 110816382346,
+     "selesai": 10,
      "terlambat": 11,
      "temuan": 18
     },
@@ -46231,6 +46328,15 @@
      "selesai": 82,
      "terlambat": 22,
      "temuan": 99
+    },
+    {
+     "n": 293,
+     "nilai": 551749258681,
+     "bayar": 142277856376,
+     "sisa": 409471402305,
+     "selesai": 84,
+     "terlambat": 22,
+     "temuan": 99
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon": [
@@ -46540,6 +46646,15 @@
      "selesai": 53,
      "terlambat": 3,
      "temuan": 9
+    },
+    {
+     "n": 102,
+     "nilai": 194726032188,
+     "bayar": 75751992567,
+     "sisa": 118974039621,
+     "selesai": 55,
+     "terlambat": 3,
+     "temuan": 9
     }
    ],
    "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak": [
@@ -46775,6 +46890,15 @@
      "bayar": 362170952,
      "sisa": 1260146910,
      "selesai": 12,
+     "terlambat": 0,
+     "temuan": 6
+    },
+    {
+     "n": 15,
+     "nilai": 1622317862,
+     "bayar": 371511602,
+     "sisa": 1250806260,
+     "selesai": 13,
      "terlambat": 0,
      "temuan": 6
     },
