@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-11T09:57:00+07:00",
+ "data_per": "2026-12-11T15:57:00+07:00",
  "hari_ini": "2026-12-11",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-11T09:51:00+07:00",
-   "unduh": "2026-12-11T09:34:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-11 09-35.xlsx",
+   "waktu": "2026-12-11T15:51:00+07:00",
+   "unduh": "2026-12-11T15:45:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-11 15-45.xlsx",
    "validasi": "LOLOS",
-   "baru": 0,
-   "berubah": 7,
+   "baru": 4,
+   "berubah": 5,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-11T09:51:00+07:00",
-   "unduh": "2026-12-11T09:34:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-11 09-35.xlsx",
+   "waktu": "2026-12-11T15:51:00+07:00",
+   "unduh": "2026-12-11T15:45:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-11 15-45.xlsx",
    "validasi": "LOLOS",
-   "baru": 0,
-   "berubah": 7,
+   "baru": 4,
+   "berubah": 5,
    "hilang": 0
   }
  },
@@ -17892,8 +17892,8 @@
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-15",
-   "sisa_hari": 4,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 20,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -36855,6 +36855,110 @@
    "baru": true
   },
   {
+   "no": "EP-01M99J61Z61VZYAY79Z9SW8FTY",
+   "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Konawe Selatan (4 Ha) untuk pemerintah daerah Kabupaten Konawe Selatan",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "",
+   "kro": "",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Konawe Selatan",
+   "nilai": 54945000,
+   "bayar": 0,
+   "sisa": 54945000,
+   "volume": 4,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 20,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M99K2EPF7VB0RNZH2YB0YK9C",
+   "uraian": "Pengadaan Peralatan dan Mesin berupa APK, Gerobak Dorong, Pompa Air dan Instalasinya, Generator, Instalasi listrik di Kebun Induk Tanaman Kelapa Kabupaten Konawe Selatan (4 Ha) untuk pemerintah daerah Kabupaten Konawe Selatan",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "5890",
+   "kro": "567338.098.526112.01805EC.5890RBK",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Konawe Selatan",
+   "nilai": 108639030,
+   "bayar": 0,
+   "sisa": 108639030,
+   "volume": 4,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 20,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M9ES8PSCQSMZEWRAX2SC0545",
+   "uraian": "Pengadaan Bahan Pagar pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Konawe Utara (4 Ha)",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "5890",
+   "kro": "567338.098.526115.01805EC.5890RBK",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Konawe Utara",
+   "nilai": 59999940,
+   "bayar": 0,
+   "sisa": 59999940,
+   "volume": 4,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 20,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
+   "no": "EP-01M9ESD28ZHCTJ1S0HBZHNB0V4",
+   "uraian": "Pengadaan Bahan Pagar pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Konawe Selatan (4 Ha)",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "satker": "BBPPTP Surabaya",
+   "kegiatan": "(belum diisi)",
+   "kode_keg": "5890",
+   "kro": "567338.098.526115.01805EC.5890RBK",
+   "komoditas": "Kelapa",
+   "provinsi": "SULAWESI TENGGARA",
+   "kab": "Konawe Selatan",
+   "nilai": 59999940,
+   "bayar": 0,
+   "sisa": 59999940,
+   "volume": 4,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 20,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": true,
+   "baru": true
+  },
+  {
    "no": "EP-01KG76JJ28H818F767JA60GMC3",
    "uraian": "Pengadaan Benih Pala Unggul Lokal di Provinsi Sulawesi Utara Kabupaten Minahasa Utara",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
@@ -39930,7 +40034,49 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01KSQVJ0G278BXRQTREDATGKES",
+   "no": "EP-01M99J61Z61VZYAY79Z9SW8FTY",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M99K2EPF7VB0RNZH2YB0YK9C",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M9ES8PSCQSMZEWRAX2SC0545",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M9ESD28ZHCTJ1S0HBZHNB0V4",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Minta PPK mendaftarkan kontrak di SAKTI/SPAN"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KJVK1KTS6V7XFY32QCW0K1HE",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KZ2N51SMQK97T9C10GFPMEGV",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M6T7E1YJ8918P0S5RVFVP7MB",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01M8JTB8PR0J48DNRGAA6N70NT",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -40883,6 +41029,12 @@
    "tl": "Konfirmasi progres fisik/pembayaran termin"
   },
   {
+   "k": "06. KRO kosong",
+   "no": "EP-01M99J61Z61VZYAY79Z9SW8FTY",
+   "d": "",
+   "tl": "Isi KRO lengkap dari SAKTI"
+  },
+  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
@@ -41029,6 +41181,30 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M9799014CH873P34JZGX6BRF",
+   "d": "Kode keg: 5890",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M99J61Z61VZYAY79Z9SW8FTY",
+   "d": "Kode keg: -",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M99K2EPF7VB0RNZH2YB0YK9C",
+   "d": "Kode keg: 5890",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M9ES8PSCQSMZEWRAX2SC0545",
+   "d": "Kode keg: 5890",
+   "tl": "Isi nama kegiatan"
+  },
+  {
+   "k": "08. Kegiatan kosong",
+   "no": "EP-01M9ESD28ZHCTJ1S0HBZHNB0V4",
    "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
@@ -42847,49 +43023,49 @@
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQVQ4ZHK0C097AJX225FFXMH",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQ77BME89P3B6KPKSPXTA5CC",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQC1BK8PEQSE7S1964V7XCZX",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQYA5DNQEH3JA1YR77P5F24B",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01KQYB5TMW7QDP6XCZQ5XZFQ28",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
    "k": "13. Kontrak manual belum diperbarui",
    "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
-   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (28 hari)",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 12/11/2026 (29 hari)",
    "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   },
   {
@@ -43510,13 +43686,13 @@
      "temuan": 496
     },
     {
-     "n": 1529,
-     "nilai": 4223908740407,
+     "n": 1533,
+     "nilai": 4224192324317,
      "bayar": 1182074946016,
-     "sisa": 3041833794391,
+     "sisa": 3042117378301,
      "selesai": 448,
      "terlambat": 158,
-     "temuan": 504
+     "temuan": 519
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -44470,7 +44646,7 @@
      "sisa": 649263851,
      "selesai": 11,
      "terlambat": 6,
-     "temuan": 12
+     "temuan": 11
     }
    ],
    "Direktorat Tanaman Semusim dan Tahunan": [
@@ -44788,7 +44964,7 @@
      "sisa": 632234093100,
      "selesai": 87,
      "terlambat": 40,
-     "temuan": 101
+     "temuan": 105
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -46300,13 +46476,13 @@
      "temuan": 99
     },
     {
-     "n": 293,
-     "nilai": 551749258681,
+     "n": 297,
+     "nilai": 552032842591,
      "bayar": 142277856376,
-     "sisa": 409471402305,
+     "sisa": 409754986215,
      "selesai": 84,
      "terlambat": 22,
-     "temuan": 99
+     "temuan": 111
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon": [
