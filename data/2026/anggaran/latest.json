@@ -4,7 +4,7 @@
  "data_per": "2026-12-11T08:23:00+07:00",
  "sumber": {
   "myintress_unduh": "2026-12-11T08:23:00+07:00",
-  "kontrak_per": "2026-12-10T15:25:00+07:00",
+  "kontrak_per": "2026-12-11T09:34:00+07:00",
   "fa16_per": "2026-12-11"
  },
  "tanggal": "2026-12-11",
@@ -32586,9 +32586,9 @@
   "summary": {
    "jml_kontrak": 1529,
    "nilai_kontrak": 4223908740407,
-   "realisasi_kontrak": 1148336297346,
-   "sisa_kontrak": 3075572443061,
-   "pct_realisasi": 27.19
+   "realisasi_kontrak": 1182074946016,
+   "sisa_kontrak": 3041833794391,
+   "pct_realisasi": 27.99
   },
   "by_satker": [
    {
@@ -32596,16 +32596,16 @@
     "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
     "jml_kontrak": 1063,
     "nilai_kontrak": 3302237379703,
-    "realisasi_kontrak": 881558162074,
-    "sisa_kontrak": 2420679217629
+    "realisasi_kontrak": 900916215844,
+    "sisa_kontrak": 2401321163859
    },
    {
     "KODE_SATKER": "567338",
     "DESKRIPSI_SATKER": "BALAI BESAR PERBENIHAN DAN PROTEKSI TANAMAN PERKEBUNAN (BBP2TP) SURABAYA",
     "jml_kontrak": 293,
     "nilai_kontrak": 551749258681,
-    "realisasi_kontrak": 139205761476,
-    "sisa_kontrak": 412543497205
+    "realisasi_kontrak": 142277856376,
+    "sisa_kontrak": 409471402305
    },
    {
     "KODE_SATKER": "567408",
@@ -32628,8 +32628,8 @@
     "DESKRIPSI_SATKER": "BALAI BESAR PERBENIHAN DAN PROTEKSI TANAMAN PERKEBUNAN (BBP2TP) AMBON",
     "jml_kontrak": 102,
     "nilai_kontrak": 194726032188,
-    "realisasi_kontrak": 64443492567,
-    "sisa_kontrak": 130282539621
+    "realisasi_kontrak": 75751992567,
+    "sisa_kontrak": 118974039621
    }
   ],
   "by_kegiatan": [
@@ -32638,8 +32638,8 @@
     "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
     "jml_kontrak": 166,
     "nilai_kontrak": 171319639499,
-    "realisasi_kontrak": 86051951361,
-    "sisa_kontrak": 85267688138
+    "realisasi_kontrak": 88655694261,
+    "sisa_kontrak": 82663945238
    },
    {
     "KDKEG": "1779",
@@ -32662,8 +32662,8 @@
     "NAMA_KEGIATAN": "Bongkar Ratoon",
     "jml_kontrak": 541,
     "nilai_kontrak": 828648902781,
-    "realisasi_kontrak": 148830915904,
-    "sisa_kontrak": 679817986877
+    "realisasi_kontrak": 150628121674,
+    "sisa_kontrak": 678020781107
    },
    {
     "KDKEG": "5889",
@@ -32678,8 +32678,8 @@
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
     "jml_kontrak": 747,
     "nilai_kontrak": 3201073341601,
-    "realisasi_kontrak": 901311755837,
-    "sisa_kontrak": 2299761585764
+    "realisasi_kontrak": 930649455837,
+    "sisa_kontrak": 2270423885764
    }
   ],
   "by_seg5": [
@@ -32689,8 +32689,8 @@
     "KDKRO_SUFFIX": "RAI",
     "jml_kontrak": 93,
     "nilai_kontrak": 90127306306,
-    "realisasi_kontrak": 49516047338,
-    "sisa_kontrak": 40611258968
+    "realisasi_kontrak": 50276895338,
+    "sisa_kontrak": 39850410968
    },
    {
     "KODE_SATKER": "238830",
@@ -32725,8 +32725,8 @@
     "KDKRO_SUFFIX": "RAI",
     "jml_kontrak": 486,
     "nilai_kontrak": 772952980223,
-    "realisasi_kontrak": 142741936353,
-    "sisa_kontrak": 630211043870
+    "realisasi_kontrak": 144539142123,
+    "sisa_kontrak": 628413838100
    },
    {
     "KODE_SATKER": "238830",
@@ -32752,8 +32752,8 @@
     "KDKRO_SUFFIX": "RAG",
     "jml_kontrak": 363,
     "nilai_kontrak": 2108847205584,
-    "realisasi_kontrak": 615834756654,
-    "sisa_kontrak": 1493012448930
+    "realisasi_kontrak": 632634756654,
+    "sisa_kontrak": 1476212448930
    },
    {
     "KODE_SATKER": "238830",
@@ -32770,8 +32770,8 @@
     "KDKRO_SUFFIX": "RAI",
     "jml_kontrak": 20,
     "nilai_kontrak": 25579981636,
-    "realisasi_kontrak": 7742464081,
-    "sisa_kontrak": 17837517555
+    "realisasi_kontrak": 9585358981,
+    "sisa_kontrak": 15994622655
    },
    {
     "KODE_SATKER": "567338",
@@ -32815,8 +32815,8 @@
     "KDKRO_SUFFIX": "RAG",
     "jml_kontrak": 198,
     "nilai_kontrak": 478382486194,
-    "realisasi_kontrak": 129364754151,
-    "sisa_kontrak": 349017732043
+    "realisasi_kontrak": 130593954151,
+    "sisa_kontrak": 347788532043
    },
    {
     "KODE_SATKER": "567338",
@@ -32941,8 +32941,8 @@
     "KDKRO_SUFFIX": "RAG",
     "jml_kontrak": 41,
     "nilai_kontrak": 155628928772,
-    "realisasi_kontrak": 42237796922,
-    "sisa_kontrak": 113391131850
+    "realisasi_kontrak": 53546296922,
+    "sisa_kontrak": 102082631850
    }
   ]
  },
@@ -32960,7 +32960,7 @@
   "kegiatan_count": 6,
   "akun_count": 52,
   "kontrak_count": 1529,
-  "kontrak_sisa_total": 3075572443061
+  "kontrak_sisa_total": 3041833794391
  },
  "realisasi": {
   "unduh": {
@@ -32982,14 +32982,14 @@
     "5890": 0
    },
    "real": 1898044897838,
-   "os": 3075572443061,
-   "realOs": 4973617340899,
+   "os": 3041833794391,
+   "realOs": 4939878692229,
    "blokir": 14253000000,
    "pctReal": 30.746832860481987,
-   "pctOs": 49.821851930276075,
-   "pctRealOs": 80.56868479075807,
-   "sisa": 1185269203101,
-   "pctSisa": 19.43131520924193,
+   "pctOs": 49.27531238699308,
+   "pctRealOs": 80.02214524747507,
+   "sisa": 1219007851771,
+   "pctSisa": 19.977854752524934,
    "jenis": [
     {
      "nama": "Belanja Pegawai",
@@ -33059,10 +33059,10 @@
      "blokir": 0,
      "real": 202820129108,
      "pct": 43.68847330942609,
-     "os": 85267688138,
-     "realOs": 288087817246,
-     "pct2": 62.055561101732124,
-     "sisa": 176153923754,
+     "os": 82663945238,
+     "realOs": 285484074346,
+     "pct2": 61.494701818723364,
+     "sisa": 178757666654,
      "kode": "1777",
      "kunci": "1777"
     },
@@ -33085,10 +33085,10 @@
      "blokir": 0,
      "real": 614946267258,
      "pct": 30.9917178307025,
-     "os": 679817986877,
-     "realOs": 1294764254135,
-     "pct2": 65.25280428216125,
-     "sisa": 689463501865,
+     "os": 678020781107,
+     "realOs": 1292967048365,
+     "pct2": 65.16222971154728,
+     "sisa": 691260707635,
      "kode": "5888",
      "kunci": "5888"
     },
@@ -33098,10 +33098,10 @@
      "blokir": 14191000000,
      "real": 987845081754,
      "pct": 27.375713642079447,
-     "os": 2299761585764,
-     "realOs": 3287606667518,
-     "pct2": 91.10798885383977,
-     "sisa": 306674771482,
+     "os": 2270423885764,
+     "realOs": 3258268967518,
+     "pct2": 90.29496615528952,
+     "sisa": 336012471482,
      "kode": "5890",
      "kunci": "5890"
     }
@@ -33112,10 +33112,10 @@
     "blokir": 14253000000,
     "real": 1898044897838,
     "pct": 30.746832860481987,
-    "os": 3075572443061,
-    "realOs": 4973617340899,
-    "pct2": 80.56868479075807,
-    "sisa": 1185269203101,
+    "os": 3041833794391,
+    "realOs": 4939878692229,
+    "pct2": 80.02214524747507,
+    "sisa": 1219007851771,
     "total": true
    }
   },
@@ -33163,10 +33163,10 @@
      "blokir": 0,
      "real": 132855044975,
      "pct": 58.76374288995111,
-     "os": 40611258968,
-     "realOs": 173466303943,
-     "pct2": 76.72670079555301,
-     "sisa": 52617057057,
+     "os": 39850410968,
+     "realOs": 172705455943,
+     "pct2": 76.39016652048092,
+     "sisa": 53377905057,
      "kunci": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma"
     },
     {
@@ -33199,10 +33199,10 @@
      "blokir": 0,
      "real": 122869315301,
      "pct": 32.75066333816927,
-     "os": 130282539621,
-     "realOs": 253151854922,
-     "pct2": 67.47731240849532,
-     "sisa": 122014028078,
+     "os": 118974039621,
+     "realOs": 241843354922,
+     "pct2": 64.46304578340349,
+     "sisa": 133322528078,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon"
     },
     {
@@ -33211,10 +33211,10 @@
      "blokir": 0,
      "real": 504415504345,
      "pct": 29.752395110239405,
-     "os": 634031298870,
-     "realOs": 1138446803215,
-     "pct2": 67.15003565408824,
-     "sisa": 556931005785,
+     "os": 632234093100,
+     "realOs": 1136649597445,
+     "pct2": 67.044029443528,
+     "sisa": 558728211555,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
@@ -33223,10 +33223,10 @@
      "blokir": 11400669000,
      "real": 738183796010,
      "pct": 27.345508698623895,
-     "os": 1735583175353,
-     "realOs": 2473766971363,
-     "pct2": 91.63898828369706,
-     "sisa": 214302331637,
+     "os": 1718783175353,
+     "realOs": 2456966971363,
+     "pct2": 91.01664389112159,
+     "sisa": 231102331637,
      "kunci": "Direktorat Perbenihan Perkebunan"
     },
     {
@@ -33235,10 +33235,10 @@
      "blokir": 2500000000,
      "real": 208801926195,
      "pct": 26.604691701872785,
-     "os": 412543497205,
-     "realOs": 621345423400,
-     "pct2": 79.16930524141141,
-     "sisa": 160985795600,
+     "os": 409471402305,
+     "realOs": 618273328500,
+     "pct2": 78.77787141135629,
+     "sisa": 164057890500,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya"
     }
    ],
@@ -33248,10 +33248,10 @@
     "blokir": 14253000000,
     "real": 1898044897838,
     "pct": 30.746832860481987,
-    "os": 3075572443061,
-    "realOs": 4973617340899,
-    "pct2": 80.56868479075807,
-    "sisa": 1185269203101,
+    "os": 3041833794391,
+    "realOs": 4939878692229,
+    "pct2": 80.02214524747507,
+    "sisa": 1219007851771,
     "total": true
    },
    "notes": [
