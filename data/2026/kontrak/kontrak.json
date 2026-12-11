@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-11T08:33:00+07:00",
+ "data_per": "2026-12-11T09:57:00+07:00",
  "hari_ini": "2026-12-11",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-11T08:32:00+07:00",
-   "unduh": "2026-12-11T08:31:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-11 08-31.xlsx",
+   "waktu": "2026-12-11T09:51:00+07:00",
+   "unduh": "2026-12-11T09:34:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-11 09-35.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 24,
+   "berubah": 7,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-11T08:32:00+07:00",
-   "unduh": "2026-12-11T08:31:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-11 08-31.xlsx",
+   "waktu": "2026-12-11T09:51:00+07:00",
+   "unduh": "2026-12-11T09:34:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-11 09-35.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 24,
+   "berubah": 7,
    "hilang": 0
   }
  },
@@ -39930,37 +39930,7 @@
   },
   {
    "k": "02. NRK belum terdaftar",
-   "no": "EP-01KH3EMD9PCV8HDG0GW7S78W47",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01KRK8SHZSMJ30625CC8J2J9PJ",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01KRK9455R0D7YDZVRRHNS7GWN",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01KSH5KS28DPQBV1S17QJ88KG2",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01KSS00K33A888GKZAXSD2FTRR",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01KTC7TRG4QCPA9H3BZ8VQA5Y4",
+   "no": "EP-01KSQVJ0G278BXRQTREDATGKES",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
@@ -43546,7 +43516,7 @@
      "sisa": 3041833794391,
      "selesai": 448,
      "terlambat": 158,
-     "temuan": 509
+     "temuan": 504
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -44500,7 +44470,7 @@
      "sisa": 649263851,
      "selesai": 11,
      "terlambat": 6,
-     "temuan": 11
+     "temuan": 12
     }
    ],
    "Direktorat Tanaman Semusim dan Tahunan": [
@@ -44818,7 +44788,7 @@
      "sisa": 632234093100,
      "selesai": 87,
      "terlambat": 40,
-     "temuan": 107
+     "temuan": 101
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
