@@ -32965,7 +32965,7 @@
  "realisasi": {
   "unduh": {
    "KEG": "2026-12-11 08:15:48",
-   "KP": "2026-12-10 15:30:01",
+   "KP": "2026-12-11 08:19:45",
    "SATKER": "2026-12-11 08:18:40"
   },
   "s2": {
@@ -33137,12 +33137,12 @@
      "nama": "Sekretariat Direktorat Jenderal Perkebunan",
      "pagu": 53229301000,
      "blokir": 0,
-     "real": 44097857858,
-     "pct": 82.84508161773532,
+     "real": 44103526348,
+     "pct": 82.8557308088641,
      "os": 649263851,
-     "realOs": 44747121709,
-     "pct2": 84.06483058832578,
-     "sisa": 8482179291,
+     "realOs": 44752790199,
+     "pct2": 84.07547977945455,
+     "sisa": 8476510801,
      "kunci": "Sekretariat Direktorat Jenderal Perkebunan"
     },
     {
@@ -33161,12 +33161,12 @@
      "nama": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
      "pagu": 226083361000,
      "blokir": 0,
-     "real": 131581721844,
-     "pct": 58.200533317443025,
+     "real": 132855044975,
+     "pct": 58.76374288995111,
      "os": 40611258968,
-     "realOs": 172192980812,
-     "pct2": 76.16349122304493,
-     "sisa": 53890380188,
+     "realOs": 173466303943,
+     "pct2": 76.72670079555301,
+     "sisa": 52617057057,
      "kunci": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma"
     },
     {
@@ -33209,24 +33209,24 @@
      "nama": "Direktorat Tanaman Semusim dan Tahunan",
      "pagu": 1695377809000,
      "blokir": 0,
-     "real": 496867386575,
-     "pct": 29.307177664904778,
+     "real": 504415504345,
+     "pct": 29.752395110239405,
      "os": 634031298870,
-     "realOs": 1130898685445,
-     "pct2": 66.70481820875361,
-     "sisa": 564479123555,
+     "realOs": 1138446803215,
+     "pct2": 67.15003565408824,
+     "sisa": 556931005785,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
      "nama": "Direktorat Perbenihan Perkebunan",
      "pagu": 2699469972000,
      "blokir": 11400669000,
-     "real": 720663772526,
-     "pct": 26.696491533560945,
+     "real": 738183796010,
+     "pct": 27.345508698623895,
      "os": 1735583175353,
-     "realOs": 2456246947879,
-     "pct2": 90.98997111863409,
-     "sisa": 231822355121,
+     "realOs": 2473766971363,
+     "pct2": 91.63898828369706,
+     "sisa": 214302331637,
      "kunci": "Direktorat Perbenihan Perkebunan"
     },
     {
@@ -33246,12 +33246,12 @@
     "nama": "Jumlah",
     "pagu": 6173139544000,
     "blokir": 14253000000,
-    "real": 1871697764963,
-    "pct": 30.320030053138876,
+    "real": 1898044897838,
+    "pct": 30.746832860481987,
     "os": 3075572443061,
-    "realOs": 4947270208024,
-    "pct2": 80.14188198341495,
-    "sisa": 1211616335976,
+    "realOs": 4973617340899,
+    "pct2": 80.56868479075807,
+    "sisa": 1185269203101,
     "total": true
    },
    "notes": [
