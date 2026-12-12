@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-12T16:27:00+07:00",
+ "data_per": "2026-12-12T16:55:00+07:00",
  "hari_ini": "2026-12-12",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,22 +19,22 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-12T16:17:00+07:00",
-   "unduh": "2026-12-12T16:15:00+07:00",
-   "sumber": "20261212 Monitoring Data Kontrak_2026-12-12 16-15.xlsx",
+   "waktu": "2026-12-12T16:55:00+07:00",
+   "unduh": "2026-12-12T16:53:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-12 16-53.xlsx",
    "validasi": "LOLOS",
-   "baru": 3,
-   "berubah": 23,
-   "hilang": 1
+   "baru": 0,
+   "berubah": 6,
+   "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-12T16:17:00+07:00",
-   "unduh": "2026-12-12T16:15:00+07:00",
-   "sumber": "20261212 Monitoring Data Kontrak_2026-12-12 16-15.xlsx",
+   "waktu": "2026-12-12T16:55:00+07:00",
+   "unduh": "2026-12-12T16:53:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-12 16-53.xlsx",
    "validasi": "LOLOS",
-   "baru": 3,
-   "berubah": 23,
-   "hilang": 1
+   "baru": 0,
+   "berubah": 6,
+   "hilang": 0
   }
  },
  "kontrak": [
@@ -4136,10 +4136,10 @@
    "sisa": 1562132040,
    "volume": 157.4,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 19,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -12040,10 +12040,10 @@
    "sisa": 448539000,
    "volume": 45.5,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 19,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -14926,10 +14926,10 @@
    "sisa": 181412880,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI TERLAMBAT",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-10",
-   "sisa_hari": -2,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15394,10 +15394,10 @@
    "sisa": 81268620,
    "volume": 8.3,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 19,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -15446,10 +15446,10 @@
    "sisa": 195828000,
    "volume": 20,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 19,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -16876,10 +16876,10 @@
    "sisa": 1791720000,
    "volume": 300,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 19,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -40958,12 +40958,6 @@
   },
   {
    "k": "03. Melewati tanggal selesai",
-   "no": "EP-01KSS0R82MBHHRVS1QWN3KZ888",
-   "d": "2 hari sejak 10/12/2026 | bayar 0%",
-   "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
    "no": "EP-01KSQVJ0G278BXRQTREDATGKES",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
@@ -41093,6 +41087,42 @@
    "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
    "d": "BELUM SELESAI TERLAMBAT",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KG6FZYT982BFBXYV4R6QXQBG",
+   "d": "Sisa: 1.562.132.040",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KRB03KARGQ9XZQAWMR39B61B",
+   "d": "Sisa: 448.539.000",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KSS0R82MBHHRVS1QWN3KZ888",
+   "d": "Sisa: 181.412.880",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KTC5KEPY5HGSP66K87AJ9JRF",
+   "d": "Sisa: 81.268.620",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KTC7ACBBACRPAXQK0893N2NS",
+   "d": "Sisa: 195.828.000",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
+  },
+  {
+   "k": "05. Status selesai tapi masih ada sisa kontrak",
+   "no": "EP-01KW9CWZEC9F0TQ4FZQEATSAZH",
+   "d": "Sisa: 1.791.720.000",
+   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
   },
   {
    "k": "07. Akun di KRO ≠ KODE COA",
@@ -43771,9 +43801,9 @@
      "nilai": 4223632241514,
      "bayar": 1190699273471,
      "sisa": 3032932968043,
-     "selesai": 458,
-     "terlambat": 158,
-     "temuan": 517
+     "selesai": 464,
+     "terlambat": 157,
+     "temuan": 519
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -44094,13 +44124,13 @@
      "temuan": 8
     },
     {
-     "n": 93,
-     "nilai": 90127306306,
+     "n": 94,
+     "nilai": 90282730504,
      "bayar": 50276895338,
-     "sisa": 39850410968,
+     "sisa": 40005835166,
      "selesai": 63,
      "terlambat": 5,
-     "temuan": 8
+     "temuan": 9
     }
    ],
    "Direktorat Pelindungan Perkebunan": [
@@ -45079,9 +45109,9 @@
      "nilai": 775837838223,
      "bayar": 144539142123,
      "sisa": 631298696100,
-     "selesai": 87,
-     "terlambat": 40,
-     "temuan": 104
+     "selesai": 93,
+     "terlambat": 39,
+     "temuan": 109
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -46644,7 +46674,7 @@
      "sisa": 405470221139,
      "selesai": 89,
      "terlambat": 22,
-     "temuan": 108
+     "temuan": 106
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon": [
