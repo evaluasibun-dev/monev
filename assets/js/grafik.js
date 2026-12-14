@@ -5,6 +5,11 @@
      yMaks: 100, satuanY: "%",             // sumbu y 0..yMaks
      penanda: { indeks: 5, teks: "data terakhir" },   // garis tegak putus-putus (opsional)
      tinggi: 260 atau fungsi(el) → angka, ringkasan: "kalimat untuk aria-label"
+   })
+   Monev.grafik.batang(el, {
+     label: ["5 Nov", …], data: [angka|null],    // boleh negatif; null = tanpa batang
+     warna: "--brand", warnaNegatif: "--bad-fg", satuanY: " M", satuanTip: " M" (teks saat disorot), desimalY: 0,
+     tinggi: 260 atau fungsi(el), ringkasan: "…"
    }) */
 (function () {
   "use strict";
@@ -84,6 +89,55 @@
     el.innerHTML = s;
   }
 
+  /* angka sumbu yang rapi: 1, 2, 2,5, 5 × 10^n */
+  function rapi(v) {
+    if (!(v > 0)) return 1;
+    var p = Math.pow(10, Math.floor(Math.log10(v))), m = v / p;
+    return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p;
+  }
+
+  function gambarBatang(el, o) {
+    var lebar = Math.max(260, Math.floor(el.clientWidth || 600));
+    var tinggi = Math.max(160, Math.round((typeof o.tinggi === "function" ? o.tinggi(el) : o.tinggi) || 260));
+    var kiri = 44, kanan = 12, atas = 12, bawah = 28;
+    var w = lebar - kiri - kanan, h = tinggi - atas - bawah, n = o.label.length;
+    var ada = o.data.filter(function (v) { return v != null && isFinite(v); });
+    var maks = Math.max(0, Math.max.apply(null, ada.concat([0]))), min = Math.min(0, Math.min.apply(null, ada.concat([0])));
+    var langkah = rapi((maks - min || 1) / 4);
+    var yAtas = Math.ceil(maks / langkah) * langkah || langkah, yBawah = Math.floor(min / langkah) * langkah;
+    var y = function (v) { return atas + h - ((v - yBawah) / (yAtas - yBawah)) * h; };
+    var slot = w / Math.max(1, n), lb = Math.max(2, Math.min(28, slot * 0.7));
+    var css = getComputedStyle(document.documentElement);
+    var garisKisi = css.getPropertyValue("--line-soft").trim(), garisSumbu = css.getPropertyValue("--line").trim(), tinta = css.getPropertyValue("--ink-3").trim();
+    var des = o.desimalY || 0;
+    var s = '<svg xmlns="' + NS + '" width="' + lebar + '" height="' + tinggi + '" viewBox="0 0 ' + lebar + " " + tinggi + '" role="img" aria-label="' +
+      Monev.esc(o.ringkasan || "Grafik") + '" style="display:block;max-width:100%">';
+    for (var v = yBawah; v <= yAtas + langkah / 2; v += langkah) {
+      var yy = y(v), nol = Math.abs(v) < langkah / 2;
+      s += '<line x1="' + kiri + '" x2="' + (kiri + w) + '" y1="' + yy + '" y2="' + yy + '" stroke="' + (nol ? garisSumbu : garisKisi) + '" stroke-width="1"/>';
+      s += '<text x="' + (kiri - 6) + '" y="' + (yy + 4) + '" text-anchor="end" font-size="11" fill="' + tinta + '">' +
+        new Intl.NumberFormat("id-ID", { maximumFractionDigits: des }).format(nol ? 0 : v) + (o.satuanY || "") + "</text>";
+    }
+    o.data.forEach(function (v, i) {
+      if (v == null || !isFinite(v)) return;
+      var x0 = kiri + slot * i + (slot - lb) / 2, y0 = y(Math.max(0, v)), y1 = y(Math.min(0, v));
+      s += '<rect x="' + x0.toFixed(1) + '" y="' + y0.toFixed(1) + '" width="' + lb.toFixed(1) + '" height="' + Math.max(1, y1 - y0).toFixed(1) +
+        '" rx="2" fill="' + warna(v < 0 ? (o.warnaNegatif || "--bad-fg") : (o.warna || "--brand")) + '"><title>' + Monev.esc(o.label[i] + ": " +
+        new Intl.NumberFormat("id-ID", { maximumFractionDigits: 1 }).format(v) + (o.satuanTip || o.satuanY || "")) + "</title></rect>";
+    });
+    var idx = n <= 1 ? [0] : n <= 3 ? o.label.map(function (_, i) { return i; }) : [0, Math.floor((n - 1) / 2), n - 1];
+    if (lebar < 420 && idx.length > 2) idx = [0, n - 1];
+    idx.forEach(function (i, k) {
+      var cx = kiri + slot * i + slot / 2;
+      var anchor = k === 0 && idx.length > 1 ? "start" : k === idx.length - 1 && idx.length > 1 ? "end" : "middle";
+      if (anchor === "start") cx = kiri + slot * i + (slot - lb) / 2;
+      if (anchor === "end") cx = kiri + slot * i + (slot + lb) / 2;
+      s += '<text x="' + cx + '" y="' + (tinggi - 8) + '" text-anchor="' + anchor + '" font-size="11" fill="' + tinta + '">' + Monev.esc(o.label[i]) + "</text>";
+    });
+    s += "</svg>";
+    el.innerHTML = s;
+  }
+
   function legenda(seri) {
     return '<div class="legenda" aria-hidden="true">' + seri.map(function (sr) {
       return '<span><i class="legenda-garis' + (sr.putus ? " putus" : "") + '" style="--warna:var(' + sr.warna + ')"></i>' + Monev.esc(sr.nama) + "</span>";
@@ -92,18 +146,24 @@
 
   function garis(el, opsi) {
     daftar = daftar.filter(function (x) { return x.el.isConnected && x.el !== el; });
-    daftar.push({ el: el, opsi: opsi });
+    daftar.push({ el: el, opsi: opsi, f: gambar });
     gambar(el, opsi);
+  }
+
+  function batang(el, opsi) {
+    daftar = daftar.filter(function (x) { return x.el.isConnected && x.el !== el; });
+    daftar.push({ el: el, opsi: opsi, f: gambarBatang });
+    gambarBatang(el, opsi);
   }
 
   window.addEventListener("resize", function () {
     clearTimeout(tunda);
     tunda = setTimeout(function () {
       daftar = daftar.filter(function (x) { return x.el.isConnected; });
-      daftar.forEach(function (x) { gambar(x.el, x.opsi); });
+      daftar.forEach(function (x) { x.f(x.el, x.opsi); });
     }, 150);
   });
 
   window.Monev = window.Monev || {};
-  Monev.grafik = { garis: garis, legenda: legenda };
+  Monev.grafik = { garis: garis, batang: batang, legenda: legenda };
 })();

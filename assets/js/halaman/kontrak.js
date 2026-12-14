@@ -12,7 +12,8 @@
   /* Filter dipakai bersama ketiga tab dan bertahan saat pindah tab. */
   var FILTER = { unit: "", kegiatan: "", komoditas: "", sumber: "", aktif: true };
   var STATE = { peringatan: "semua", cariPeringatan: "", batasPeringatan: 100,
-                kategori: "", verif: "belum", cariTemuan: "", batasTemuan: 100 };
+                kategori: "", verif: "belum", cariTemuan: "", batasTemuan: 100,
+                naik: "hari", klaster: "", cariKlaster: "", batasKlaster: 100 };
 
   var TEMUAN = {
     "01": "Tidak ada lagi di ekspor MyIntress",
@@ -96,6 +97,200 @@
     var g = {};
     rows.forEach(function (c) { (g[c[kunci]] = g[c[kunci]] || []).push(c); });
     return g;
+  }
+
+  /* ---------- histori pembayaran ---------- */
+  /** Seri histori satu unit kerja: semua kunci yang namanya dibakukan ke unit yang sama digabung per hari
+      (nama satker lama hanya ada di hari pertama). Tanpa unit = TOTAL. */
+  function seriUnit(h, unit) {
+    var seri = h.seri || {};
+    if (!unit) return seri.TOTAL || [];
+    var kunci = Object.keys(seri).filter(function (k) { return k !== "TOTAL" && I().unit(k) === unit; });
+    return (h.hari || []).map(function (_, i) {
+      var p = null;
+      kunci.forEach(function (k) {
+        var q = seri[k][i];
+        if (!q) return;
+        p = p || { n: 0, nilai: 0, bayar: 0, sisa: 0, selesai: 0 };
+        p.n += q.n; p.nilai += q.nilai; p.bayar += q.bayar; p.sisa += q.sisa; p.selesai += q.selesai;
+      });
+      return p;
+    });
+  }
+
+  var BLN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
+  function tglPendek(iso) { var a = iso.split("-"); return +a[2] + " " + BLN[+a[1] - 1]; }
+  function tambahHari(iso, n) { var d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  function senin(iso) { var d = new Date(iso + "T00:00:00Z"), w = (d.getUTCDay() + 6) % 7; return tambahHari(iso, -w); }
+
+  /** Kenaikan pembayaran: per hari import (selisih dengan hari import sebelumnya) atau per minggu Senin–Minggu
+      (posisi akhir minggu − posisi akhir minggu sebelumnya; minggu pertama dari titik pertama). Σ kenaikan = akhir − awal. */
+  function kenaikan(hari, seri, mode) {
+    var titik = [];
+    hari.forEach(function (d, i) { if (seri[i]) titik.push({ d: d, p: seri[i] }); });
+    var out = [];
+    if (mode === "minggu") {
+      var mg = {}, urut = [];
+      titik.forEach(function (t) { var k = senin(t.d); if (!mg[k]) { mg[k] = []; urut.push(k); } mg[k].push(t); });
+      var sebelum = titik.length ? titik[0].p.bayar : 0;
+      urut.forEach(function (k) {
+        var akhir = mg[k][mg[k].length - 1], m = tambahHari(k, 6);
+        out.push({ label: tglPendek(k) + "–" + tglPendek(m), awal: k, akhir: akhir.d, bayar: akhir.p.bayar, nilai: akhir.p.nilai, naik: akhir.p.bayar - sebelum, titik: mg[k].length });
+        sebelum = akhir.p.bayar;
+      });
+    } else {
+      titik.forEach(function (t, i) {
+        out.push({ label: tglPendek(t.d), awal: t.d, akhir: t.d, bayar: t.p.bayar, nilai: t.p.nilai, naik: i ? t.p.bayar - titik[i - 1].p.bayar : null });
+      });
+    }
+    return { titik: titik, baris: out };
+  }
+
+  function seksiKenaikan(j) {
+    var h = j.histori || { hari: [], seri: {} };
+    var seri = seriUnit(h, FILTER.unit);
+    var K = kenaikan(h.hari || [], seri, STATE.naik), t = K.titik;
+    var kanan = '<div class="baris-alat"><div class="segmen" role="group" aria-label="Kenaikan per">' +
+      '<button type="button" data-naik="hari" aria-pressed="' + (STATE.naik === "hari") + '">Per hari</button>' +
+      '<button type="button" data-naik="minggu" aria-pressed="' + (STATE.naik === "minggu") + '">Per minggu</button></div>' + tombolCSV("kenaikan") + "</div>";
+    if (t.length < 2) return seksi("Kenaikan pembayaran kontrak", "", '<p class="paragraf-kecil">Histori pembayaran belum cukup. Histori bertambah setiap kali file MyIntress diimport.</p>', { kanan: kanan });
+    var awal = t[0], akhir = t[t.length - 1];
+    var batas7 = tambahHari(akhir.d, -7), acuan7 = t.filter(function (x) { return x.d <= batas7; }).pop() || awal;
+    var harian = kenaikan(h.hari, seri, "hari").baris.filter(function (b) { return b.naik !== null; });
+    var puncak = harian.reduce(function (m, b) { return !m || b.naik > m.naik ? b : m; }, null);
+    var adaSaring = FILTER.kegiatan || FILTER.komoditas || FILTER.sumber || !FILTER.aktif;
+
+    var html = '<div class="grid-kartu grid-kartu-empat grid-kartu-padat">' +
+      kartu("Pembayaran per " + F().tanggal(akhir.d), F().rupiahM(akhir.p.bayar), persen(akhir.p.nilai ? akhir.p.bayar / akhir.p.nilai : 0) + " dari nilai kontrak") +
+      kartu("Naik sejak " + F().tanggal(awal.d), F().selisihRupiah(akhir.p.bayar - awal.p.bayar), "dari " + F().rupiahM(awal.p.bayar)) +
+      kartu("Naik 7 hari terakhir", F().selisihRupiah(akhir.p.bayar - acuan7.p.bayar), "sejak " + F().tanggal(acuan7.d)) +
+      kartu("Kenaikan harian terbesar", puncak ? F().selisihRupiah(puncak.naik) : "–", puncak ? F().tanggal(puncak.akhir) : "") +
+      "</div>" +
+      '<div class="grid-dua grafik-naik">' +
+        '<div><h3 class="subjudul">Pembayaran kumulatif (Rp M)</h3>' +
+          Monev.grafik.legenda([{ nama: "Pembayaran kumulatif", warna: "--brand" }]) +
+          '<div data-grafik="kumulatif"></div></div>' +
+        '<div><h3 class="subjudul">Kenaikan ' + (STATE.naik === "minggu" ? "per minggu, Senin–Minggu" : "per hari import") + " (Rp M)</h3>" +
+          '<div class="legenda" aria-hidden="true"><span><i style="background:var(--brand)"></i>Naik</span><span><i style="background:var(--bad-fg)"></i>Turun (koreksi data)</span></div>' +
+          '<div data-grafik="naik"></div></div>' +
+      "</div>" +
+      '<p class="catatan">Posisi akhir tiap hari import MyIntress, kontrak aktif' + (FILTER.unit ? ", unit kerja " + e(FILTER.unit) : ", semua unit kerja") + ". " +
+        (adaSaring ? "<strong>Saringan kegiatan, komoditas, sumber, dan kontrak tidak aktif tidak berlaku untuk grafik ini</strong> (histori disimpan per unit kerja). " : "Saringan unit kerja berlaku; saringan lain tidak berlaku (histori disimpan per unit kerja). ") +
+        "Hari tanpa import (mis. akhir pekan) tidak punya titik; kenaikannya terbawa ke import berikutnya.</p>";
+    return seksi("Kenaikan pembayaran kontrak", "", html, { kanan: kanan, id: "seksi-kenaikan" });
+  }
+
+  function gambarGrafikKenaikan(el, j) {
+    var a = el.querySelector('[data-grafik="kumulatif"]'), b = el.querySelector('[data-grafik="naik"]');
+    if (!a || !b) return;
+    var h = j.histori, seri = seriUnit(h, FILTER.unit);
+    var hari = kenaikan(h.hari, seri, "hari").baris;
+    var maks = Math.max.apply(null, hari.map(function (x) { return x.bayar; }).concat([1])) / 1e9;
+    /* garis kisi tiap seperempat: pilih seperempat yang rapi (… 300, 350, 400, 500 …) */
+    var p10 = Math.pow(10, Math.floor(Math.log10(maks / 4 || 1))), q = p10 * 8;
+    [1, 1.25, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6, 7.5, 8, 10].some(function (m) { if (m * p10 * 4 >= maks) { q = m * p10; return true; } return false; });
+    Monev.grafik.garis(a, {
+      label: hari.map(function (x) { return x.label; }),
+      seri: [{ nama: "Pembayaran", data: hari.map(function (x) { return x.bayar / 1e9; }), warna: "--brand", tebal: 3 }],
+      yMaks: q * 4, satuanY: "", tinggi: 240,
+      ringkasan: "Pembayaran kontrak kumulatif dari " + F().rupiahM(hari[0].bayar) + " menjadi " + F().rupiahM(hari[hari.length - 1].bayar)
+    });
+    var rows = kenaikan(h.hari, seri, STATE.naik).baris.filter(function (x) { return x.naik !== null; });
+    Monev.grafik.batang(b, {
+      label: rows.map(function (x) { return x.label; }), data: rows.map(function (x) { return x.naik / 1e9; }),
+      warna: "--brand", warnaNegatif: "--bad-fg", satuanY: "", satuanTip: " M", tinggi: 240,
+      ringkasan: "Kenaikan pembayaran " + (STATE.naik === "minggu" ? "per minggu" : "per hari import")
+    });
+  }
+
+  /* ---------- cluster sisa waktu ---------- */
+  function daftarKlaster(batas) {
+    return [
+      { id: "lewat", label: "Lewat batas", ket: "belum selesai setelah tanggal selesai", chip: "chip-bad" },
+      { id: "d7", label: "Berakhir ≤ 7 hari", ket: "0–7 hari lagi", chip: "chip-warn" },
+      { id: "d14", label: "Berakhir 8–14 hari", ket: "8–14 hari lagi", chip: "chip-neutral" },
+      { id: "d30", label: "Berakhir 15–" + batas + " hari", ket: "15–" + batas + " hari lagi", chip: "chip-neutral" },
+      { id: "d60", label: "Berakhir " + (batas + 1) + "–60 hari", ket: (batas + 1) + "–60 hari lagi", chip: "chip-neutral" },
+      { id: "lanjut", label: "Berakhir > 60 hari", ket: "lebih dari 60 hari lagi", chip: "chip-neutral" },
+      { id: "tanpa", label: "Tanpa tanggal selesai", ket: "tanggal selesai belum diisi", chip: "chip-neutral" },
+      { id: "sisa", label: "Selesai, belum lunas", ket: "masih ada sisa bayar", chip: "chip-warn" },
+      { id: "lunas", label: "Selesai dan lunas", ket: "", chip: "chip-ok" },
+      { id: "nonaktif", label: "Tidak aktif", ket: "tampil bila \"Hanya kontrak aktif\" dimatikan", chip: "chip-neutral" }
+    ];
+  }
+
+  /** Cluster satu kontrak. Batas lewat / ≤ 7 / ≤ batas_peringatan_hari sama dengan bucket() tab Peringatan
+      (8–14 + 15–30 = "Berakhir ≤ 30 hari"); selesai belum lunas = kartu "Selesai, masih ada sisa". */
+  function klaster(c, batas) {
+    if (!c.aktif) return "nonaktif";
+    if (c.selesai) return c.sisa > 0 ? "sisa" : "lunas";
+    if (c.sisa_hari === null || c.sisa_hari === undefined) return "tanpa";
+    if (c.sisa_hari < 0) return "lewat";
+    if (c.sisa_hari <= 7) return "d7";
+    if (c.sisa_hari <= 14) return "d14";
+    if (c.sisa_hari <= batas) return "d30";
+    if (c.sisa_hari <= 60) return "d60";
+    return "lanjut";
+  }
+
+  function hitungKlaster(rows, batas) {
+    var g = {};
+    rows.forEach(function (c) { var k = klaster(c, batas); (g[k] = g[k] || []).push(c); });
+    return g;
+  }
+
+  function seksiKlaster(j, rows) {
+    var batas = j.batas_peringatan_hari || 30;
+    var D = daftarKlaster(batas), g = hitungKlaster(rows, batas), tot = agg(rows, batas);
+    if (!STATE.klaster || !(g[STATE.klaster] || []).length) {
+      var p = D.filter(function (k) { return (g[k.id] || []).length; })[0];
+      STATE.klaster = p ? p.id : "lewat";
+    }
+    var tampilD = D.filter(function (k) { return k.id !== "nonaktif" || (g.nonaktif || []).length; });
+    var badan = tampilD.map(function (k) {
+      var x = agg(g[k.id] || [], batas), pilih = STATE.klaster === k.id, w = tot.nilai ? x.nilai / tot.nilai * 100 : 0;
+      return '<tr class="' + (pilih ? "baris-pilih" : "") + (x.n ? " baris-klik" : " baris-nol") + '"' + (x.n ? ' data-klaster-baris="' + k.id + '"' : "") + '><td><button type="button" class="tautan-sel" data-klaster="' + k.id + '" aria-pressed="' + pilih + '"' + (x.n ? "" : " disabled") + ">" +
+        '<span class="chip ' + k.chip + '">' + e(k.label) + "</span></button>" + (k.ket ? '<span class="sel-ket">' + e(k.ket) + "</span>" : "") + "</td>" +
+        '<td class="angka">' + F().satuan(x.n, "").trim() + '</td><td class="angka">' + F().ribuan(x.nilai) + '</td><td class="angka">' + F().ribuan(x.bayar) +
+        '</td><td class="angka">' + (x.n ? persen(x.pct) : "–") + '</td><td class="angka">' + F().ribuan(x.sisa) + "</td>" +
+        '<td class="sel-sebaran"><div class="bar" role="img" aria-label="' + e(k.label + ": " + F().persen(w) + " dari nilai kontrak") + '"><div class="bar-sp2d" style="width:' + w + '%"></div></div></td></tr>';
+    }).join("");
+    var jumlah = '<tr class="jumlah"><td>Jumlah</td><td class="angka">' + F().satuan(tot.n, "").trim() + '</td><td class="angka">' + F().ribuan(tot.nilai) +
+      '</td><td class="angka">' + F().ribuan(tot.bayar) + '</td><td class="angka">' + persen(tot.pct) + '</td><td class="angka">' + F().ribuan(tot.sisa) + "</td><td></td></tr>";
+
+    var html = seksi("Cluster kontrak menurut sisa waktu", "",
+      '<div class="wadah-tabel"><table class="tabel tabel-klaster"><thead><tr><th scope="col">Cluster</th><th scope="col" class="angka">Kontrak</th>' +
+      '<th scope="col" class="angka">Nilai kontrak (Rp)</th><th scope="col" class="angka">Terbayar (Rp)</th><th scope="col" class="angka">%</th>' +
+      '<th scope="col" class="angka">Sisa bayar (Rp)</th><th scope="col">Porsi nilai</th></tr></thead><tbody>' + badan + jumlah + "</tbody></table></div>" +
+      '<p class="catatan">Sisa waktu = tanggal selesai kontrak − ' + e(F().tanggal(j.hari_ini)) + '. Batas lewat, ≤ 7 hari, dan ≤ ' + batas + ' hari sama dengan tab Peringatan (8–14 + 15–' + batas +
+      ' hari = kartu "Berakhir ≤ ' + batas + ' hari"). Sisa bayar = nilai kontrak − pembayaran (masuk outstanding). Jumlah = kartu di atas. Klik baris cluster untuk melihat daftar kontraknya.</p>',
+      { kanan: tombolCSV("klaster"), id: "seksi-klaster" });
+
+    var K = D.filter(function (k) { return k.id === STATE.klaster; })[0];
+    var list = (g[STATE.klaster] || []).slice();
+    var q = STATE.cariKlaster.toLowerCase();
+    if (q) list = list.filter(function (c) { return (c.no + " " + c.uraian + " " + c.kab + " " + c.provinsi).toLowerCase().indexOf(q) >= 0; });
+    list.sort(function (a, b) {
+      if (STATE.klaster === "sisa" || STATE.klaster === "lunas" || STATE.klaster === "tanpa" || STATE.klaster === "nonaktif") return b.sisa - a.sisa || b.nilai - a.nilai;
+      return a.sisa_hari - b.sisa_hari || b.sisa - a.sisa;
+    });
+    var tampil = list.slice(0, STATE.batasKlaster);
+    var isi = tampil.map(function (c) {
+      return "<tr><td>" + chipSisaHari(c, batas) + '</td><td class="mono">' + e(c.no) + '</td><td class="sel-uraian">' + e(c.uraian) +
+        "</td><td>" + e(c.unitBaku) + " " + (c.manual ? chipSumber(c) : "") + "</td><td>" + e(c.tgl_selesai ? F().tanggal(c.tgl_selesai) : "–") +
+        '</td><td class="angka">' + F().ribuan(c.nilai) + '</td><td class="angka">' + F().ribuan(c.bayar) + '</td><td class="angka">' + persen(c.pct) +
+        '</td><td class="angka">' + F().ribuan(c.sisa) + "</td></tr>";
+    }).join("");
+    html += seksi("Daftar kontrak · " + (K ? K.label : ""), list.length + " kontrak",
+      '<div class="baris-alat"><label class="sr-only" for="cari-klaster">Cari kontrak</label>' +
+        '<input type="search" id="cari-klaster" class="input-cari" placeholder="Cari nomor kontrak, uraian, provinsi…" value="' + e(STATE.cariKlaster) + '">' + tombolCSV("klaster-daftar") + "</div>" +
+      '<div class="wadah-tabel"><table class="tabel tabel-lebar tabel-rapat"><thead><tr><th scope="col">Sisa waktu</th><th scope="col">Nomor kontrak</th><th scope="col">Uraian</th>' +
+      '<th scope="col">Unit kerja</th><th scope="col">Tanggal selesai</th><th scope="col" class="angka">Nilai (Rp)</th><th scope="col" class="angka">Terbayar (Rp)</th>' +
+      '<th scope="col" class="angka">%</th><th scope="col" class="angka">Sisa bayar (Rp)</th></tr></thead><tbody>' +
+      (isi || '<tr><td colspan="9">Tidak ada kontrak dalam cluster ini.</td></tr>') + "</tbody></table></div>" +
+      (list.length > tampil.length ? '<button type="button" class="tombol tombol-sekunder" data-lebih="klaster">Tampilkan ' + Math.min(100, list.length - tampil.length) + " lagi dari " + (list.length - tampil.length) + "</button>" : ""),
+      { id: "daftar-klaster" });
+    return html;
   }
 
   /* ---------- potongan tampilan ---------- */
@@ -192,6 +387,8 @@
       kartu("Selesai", F().satuan(a.selesai, "").trim(), F().satuan(a.belumLunas, "selesai tapi belum lunas")) +
       "</section>";
 
+    html += seksiKenaikan(j) + seksiKlaster(j, rows);
+
     /* per unit kerja */
     var g = kelompok(rows, "unitBaku");
     var units = Object.keys(g).sort(I().urutUnit);
@@ -255,8 +452,7 @@
 
     /* histori harian (posisi akhir tiap hari import) */
     var h = j.histori || { hari: [], seri: {} };
-    var kunciUnit = FILTER.unit ? Object.keys(h.seri || {}).filter(function (k) { return I().unit(k) === FILTER.unit; })[0] : "TOTAL";
-    var seri = (h.seri || {})[kunciUnit] || [];
+    var seri = seriUnit(h, FILTER.unit);
     var tHist = "";
     for (var i = (h.hari || []).length - 1; i >= 0 && i >= h.hari.length - 10; i--) {
       var p = seri[i];
@@ -431,6 +627,29 @@
         daftarPeringatan(rows, batas).map(function (c) {
           return [c.no, c.uraian, c.unitBaku, c.tgl_selesai, c.sisa_hari, c.nilai, c.bayar, +(c.pct * 100).toFixed(1), c.status, c.manual ? "Manual" : "MyIntress"];
         }));
+    } else if (jenis === "kenaikan") {
+      var h = j.histori || { hari: [], seri: {} }, sr = seriUnit(h, FILTER.unit), K = kenaikan(h.hari || [], sr, STATE.naik).baris;
+      var nmU = FILTER.unit ? "-" + FILTER.unit.replace(/[^A-Za-z0-9]+/g, "-") : "";
+      f("kontrak-kenaikan-pembayaran-" + (STATE.naik === "minggu" ? "mingguan" : "harian") + nmU + "-" + ta + ".csv",
+        STATE.naik === "minggu"
+          ? ["Minggu mulai", "Minggu akhir", "Tanggal import terakhir", "Unit kerja", "Nilai kontrak (Rp)", "Pembayaran kumulatif (Rp)", "% bayar", "Kenaikan (Rp)"]
+          : ["Tanggal import", "Unit kerja", "Nilai kontrak (Rp)", "Pembayaran kumulatif (Rp)", "% bayar", "Kenaikan (Rp)"],
+        K.map(function (b) {
+          var pc = b.nilai ? +(b.bayar / b.nilai * 100).toFixed(1) : "";
+          return STATE.naik === "minggu"
+            ? [b.awal, tambahHari(b.awal, 6), b.akhir, FILTER.unit || "Semua", b.nilai, b.bayar, pc, b.naik]
+            : [b.akhir, FILTER.unit || "Semua", b.nilai, b.bayar, pc, b.naik === null ? "" : b.naik];
+        }));
+    } else if (jenis === "klaster") {
+      var gk2 = hitungKlaster(rows, batas);
+      f("kontrak-cluster-sisa-waktu-" + ta + ".csv", ["Cluster", "Kontrak", "Nilai kontrak (Rp)", "Terbayar (Rp)", "% bayar", "Sisa bayar (Rp)"],
+        daftarKlaster(batas).map(function (k) { var x = agg(gk2[k.id] || [], batas); return [k.label, x.n, x.nilai, x.bayar, x.n ? +(x.pct * 100).toFixed(1) : "", x.sisa]; }));
+    } else if (jenis === "klaster-daftar") {
+      var K2 = daftarKlaster(batas).filter(function (k) { return k.id === STATE.klaster; })[0];
+      f("kontrak-cluster-" + STATE.klaster + "-" + ta + ".csv", ["Cluster", "Nomor kontrak", "Uraian", "Unit kerja", "Tanggal selesai", "Sisa hari", "Nilai (Rp)", "Terbayar (Rp)", "% bayar", "Sisa bayar (Rp)", "Status progres", "Sumber"],
+        (hitungKlaster(rows, batas)[STATE.klaster] || []).map(function (c) {
+          return [K2 ? K2.label : STATE.klaster, c.no, c.uraian, c.unitBaku, c.tgl_selesai, c.sisa_hari, c.nilai, c.bayar, +(c.pct * 100).toFixed(1), c.sisa, c.status, c.manual ? "Manual" : "MyIntress"];
+        }));
     } else if (jenis === "temuan") {
       var ada = {};
       rows.forEach(function (c) { ada[c.no] = c; });
@@ -451,6 +670,7 @@
     var fokus = document.activeElement && document.activeElement.id;
     var posisi = fokus && document.activeElement.selectionStart;
     el.innerHTML = filterBar(j) + isi;
+    if (!tab) gambarGrafikKenaikan(el, j);
     if (fokus && document.getElementById(fokus)) {
       var x = document.getElementById(fokus);
       x.focus();
@@ -462,20 +682,29 @@
     var ulang = function () { gambar(el, r, j); };
     el.addEventListener("change", function (ev) {
       var t = ev.target, k = t.getAttribute("data-filter");
-      if (k) { FILTER[k] = k === "aktif" ? t.checked : t.value; STATE.batasPeringatan = STATE.batasTemuan = 100; ulang(); return; }
+      if (k) { FILTER[k] = k === "aktif" ? t.checked : t.value; STATE.batasPeringatan = STATE.batasTemuan = STATE.batasKlaster = 100; ulang(); return; }
       if (t.hasAttribute("data-verif")) { STATE.verif = t.value; STATE.batasTemuan = 100; ulang(); }
     });
     el.addEventListener("input", function (ev) {
       if (ev.target.id === "cari-peringatan") { STATE.cariPeringatan = ev.target.value; STATE.batasPeringatan = 100; ulang(); }
+      if (ev.target.id === "cari-klaster") { STATE.cariKlaster = ev.target.value; STATE.batasKlaster = 100; ulang(); }
       if (ev.target.id === "cari-temuan") { STATE.cariTemuan = ev.target.value; STATE.batasTemuan = 100; ulang(); }
     });
     el.addEventListener("click", function (ev) {
       var t = ev.target.closest("button");
+      /* seluruh baris cluster bisa diklik (tombol di sel pertama tetap untuk papan ketik) */
+      var bk = !t && ev.target.closest("tr[data-klaster-baris]");
+      if (bk) t = bk.querySelector("button[data-klaster]");
       if (!t) return;
       if (t.hasAttribute("data-kartu")) { STATE.peringatan = t.getAttribute("data-kartu") === STATE.peringatan ? "semua" : t.getAttribute("data-kartu"); STATE.batasPeringatan = 100; ulang(); }
+      else if (t.hasAttribute("data-naik")) { STATE.naik = t.getAttribute("data-naik"); ulang(); }
+      else if (t.hasAttribute("data-klaster")) {
+        STATE.klaster = t.getAttribute("data-klaster"); STATE.batasKlaster = 100; STATE.cariKlaster = ""; ulang();
+        var d = document.getElementById("daftar-klaster"); if (d && d.scrollIntoView) d.scrollIntoView({ block: "start", behavior: "smooth" });
+      }
       else if (t.hasAttribute("data-kategori")) { STATE.kategori = t.getAttribute("data-kategori"); STATE.batasTemuan = 100; ulang(); }
       else if (t.hasAttribute("data-pilih-unit")) { FILTER.unit = t.getAttribute("data-pilih-unit"); ulang(); }
-      else if (t.hasAttribute("data-lebih")) { var k = t.getAttribute("data-lebih"); if (k === "temuan") STATE.batasTemuan += 100; else STATE.batasPeringatan += 100; ulang(); }
+      else if (t.hasAttribute("data-lebih")) { var k = t.getAttribute("data-lebih"); if (k === "temuan") STATE.batasTemuan += 100; else if (k === "klaster") STATE.batasKlaster += 100; else STATE.batasPeringatan += 100; ulang(); }
       else if (t.hasAttribute("data-csv")) unduh(t.getAttribute("data-csv"), j, terfilter(j));
     });
   }

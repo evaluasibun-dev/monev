@@ -648,3 +648,19 @@
 .sb-aturan { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: var(--ink-2); }
 .redup { color: var(--ink-3); }
 @media (max-width: 640px) { .sb-daftar td:first-child { min-width: 230px; } .sb-uraian { -webkit-line-clamp: 3; } }
+
+/* Kontrak › Ringkasan: kenaikan pembayaran dan cluster sisa waktu (disetujui pemilik portal 14 Des 2026) */
+.grafik-naik { margin-top: var(--space-4); }
+.grafik-naik .subjudul { margin: 0 0 var(--space-2); }
+.grafik-naik .legenda { margin-bottom: var(--space-2); }
+.tabel-klaster td:first-child { white-space: nowrap; }
+.tabel-klaster .tautan-sel { padding: 0; background: none; border: 0; cursor: pointer; }
+.tabel-klaster .tautan-sel[disabled] { cursor: default; opacity: .6; }
+.tabel-klaster .sel-ket { display: block; font-size: 12px; color: var(--ink-3); margin-top: 2px; }
+.tabel-klaster tr.baris-pilih td { background: var(--brand-soft); }
+.tabel-klaster tr.baris-pilih td:first-child { border-left: 3px solid var(--brand); }
+.tabel-klaster tr.baris-nol td { color: var(--ink-3); }
+.tabel-klaster tr.baris-klik { cursor: pointer; }
+.tabel-klaster tr.baris-klik:hover td { background: var(--surface-muted); }
+.tabel-klaster tr.baris-pilih:hover td { background: var(--brand-soft); }
+.tabel-klaster .sel-sebaran { min-width: 120px; width: 18%; }
