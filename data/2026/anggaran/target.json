@@ -2261,7 +2261,7 @@
    "tgl": "2026-12-14",
    "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
    "pagu": 10465806000,
-   "real": 8197478205,
+   "real": 8257928589,
    "os": 1250806260
   },
   {
@@ -2275,8 +2275,15 @@
    "tgl": "2026-12-14",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "pagu": 308054057000,
-   "real": 132983686416,
+   "real": 133796337174,
    "os": 110816382346
+  },
+  {
+   "tgl": "2026-12-14",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
+   "pagu": 374877225000,
+   "real": 150330024052,
+   "os": 113406542180
   },
   {
    "tgl": "2026-12-14",
@@ -2284,13 +2291,6 @@
    "pagu": 15327183000,
    "real": 5514185524,
    "os": 9804220587
-  },
-  {
-   "tgl": "2026-12-14",
-   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
-   "pagu": 374877225000,
-   "real": 131326762681,
-   "os": 113406542180
   },
   {
    "tgl": "2026-12-14",
