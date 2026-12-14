@@ -13,7 +13,7 @@
   var FILTER = { unit: "", kegiatan: "", komoditas: "", sumber: "", aktif: true };
   var STATE = { peringatan: "semua", cariPeringatan: "", batasPeringatan: 100,
                 kategori: "", verif: "belum", cariTemuan: "", batasTemuan: 100,
-                naik: "hari", klaster: "", cariKlaster: "", batasKlaster: 100 };
+                naik: "hari", klaster: "", cariKlaster: "", halKlaster: 0 };
 
   var TEMUAN = {
     "01": "Tidak ada lagi di ekspor MyIntress",
@@ -274,7 +274,9 @@
       if (STATE.klaster === "sisa" || STATE.klaster === "lunas" || STATE.klaster === "tanpa" || STATE.klaster === "nonaktif") return b.sisa - a.sisa || b.nilai - a.nilai;
       return a.sisa_hari - b.sisa_hari || b.sisa - a.sisa;
     });
-    var tampil = list.slice(0, STATE.batasKlaster);
+    var PER = 20, nHal = Math.max(1, Math.ceil(list.length / PER));
+    if (STATE.halKlaster >= nHal) STATE.halKlaster = nHal - 1;
+    var dari = STATE.halKlaster * PER, tampil = list.slice(dari, dari + PER);
     var isi = tampil.map(function (c) {
       return "<tr><td>" + chipSisaHari(c, batas) + '</td><td class="mono">' + e(c.no) + '</td><td class="sel-uraian">' + e(c.uraian) +
         "</td><td>" + e(c.unitBaku) + " " + (c.manual ? chipSumber(c) : "") + "</td><td>" + e(c.tgl_selesai ? F().tanggal(c.tgl_selesai) : "–") +
@@ -288,7 +290,9 @@
       '<th scope="col">Unit kerja</th><th scope="col">Tanggal selesai</th><th scope="col" class="angka">Nilai (Rp)</th><th scope="col" class="angka">Terbayar (Rp)</th>' +
       '<th scope="col" class="angka">%</th><th scope="col" class="angka">Sisa bayar (Rp)</th></tr></thead><tbody>' +
       (isi || '<tr><td colspan="9">Tidak ada kontrak dalam cluster ini.</td></tr>') + "</tbody></table></div>" +
-      (list.length > tampil.length ? '<button type="button" class="tombol tombol-sekunder" data-lebih="klaster">Tampilkan ' + Math.min(100, list.length - tampil.length) + " lagi dari " + (list.length - tampil.length) + "</button>" : ""),
+      (nHal > 1 ? '<div class="pager-akun"><button type="button" class="tombol tombol-sekunder tombol-kecil" data-hal-klaster="-1"' + (STATE.halKlaster ? "" : " disabled") + ">‹ Sebelumnya</button>" +
+        '<span aria-live="polite">Halaman ' + (STATE.halKlaster + 1) + " dari " + nHal + " · kontrak " + (dari + 1) + "–" + (dari + tampil.length) + " dari " + list.length + "</span>" +
+        '<button type="button" class="tombol tombol-sekunder tombol-kecil" data-hal-klaster="1"' + (STATE.halKlaster < nHal - 1 ? "" : " disabled") + ">Berikutnya ›</button></div>" : ""),
       { id: "daftar-klaster" });
     return html;
   }
@@ -682,12 +686,12 @@
     var ulang = function () { gambar(el, r, j); };
     el.addEventListener("change", function (ev) {
       var t = ev.target, k = t.getAttribute("data-filter");
-      if (k) { FILTER[k] = k === "aktif" ? t.checked : t.value; STATE.batasPeringatan = STATE.batasTemuan = STATE.batasKlaster = 100; ulang(); return; }
+      if (k) { FILTER[k] = k === "aktif" ? t.checked : t.value; STATE.batasPeringatan = STATE.batasTemuan = 100; STATE.halKlaster = 0; ulang(); return; }
       if (t.hasAttribute("data-verif")) { STATE.verif = t.value; STATE.batasTemuan = 100; ulang(); }
     });
     el.addEventListener("input", function (ev) {
       if (ev.target.id === "cari-peringatan") { STATE.cariPeringatan = ev.target.value; STATE.batasPeringatan = 100; ulang(); }
-      if (ev.target.id === "cari-klaster") { STATE.cariKlaster = ev.target.value; STATE.batasKlaster = 100; ulang(); }
+      if (ev.target.id === "cari-klaster") { STATE.cariKlaster = ev.target.value; STATE.halKlaster = 0; ulang(); }
       if (ev.target.id === "cari-temuan") { STATE.cariTemuan = ev.target.value; STATE.batasTemuan = 100; ulang(); }
     });
     el.addEventListener("click", function (ev) {
@@ -697,14 +701,18 @@
       if (bk) t = bk.querySelector("button[data-klaster]");
       if (!t) return;
       if (t.hasAttribute("data-kartu")) { STATE.peringatan = t.getAttribute("data-kartu") === STATE.peringatan ? "semua" : t.getAttribute("data-kartu"); STATE.batasPeringatan = 100; ulang(); }
+      else if (t.hasAttribute("data-hal-klaster")) {
+        STATE.halKlaster = Math.max(0, STATE.halKlaster + (+t.getAttribute("data-hal-klaster"))); ulang();
+        var dk = document.getElementById("daftar-klaster"); if (dk && dk.getBoundingClientRect().top < 0) dk.scrollIntoView({ block: "start" });
+      }
       else if (t.hasAttribute("data-naik")) { STATE.naik = t.getAttribute("data-naik"); ulang(); }
       else if (t.hasAttribute("data-klaster")) {
-        STATE.klaster = t.getAttribute("data-klaster"); STATE.batasKlaster = 100; STATE.cariKlaster = ""; ulang();
+        STATE.klaster = t.getAttribute("data-klaster"); STATE.halKlaster = 0; STATE.cariKlaster = ""; ulang();
         var d = document.getElementById("daftar-klaster"); if (d && d.scrollIntoView) d.scrollIntoView({ block: "start", behavior: "smooth" });
       }
       else if (t.hasAttribute("data-kategori")) { STATE.kategori = t.getAttribute("data-kategori"); STATE.batasTemuan = 100; ulang(); }
       else if (t.hasAttribute("data-pilih-unit")) { FILTER.unit = t.getAttribute("data-pilih-unit"); ulang(); }
-      else if (t.hasAttribute("data-lebih")) { var k = t.getAttribute("data-lebih"); if (k === "temuan") STATE.batasTemuan += 100; else if (k === "klaster") STATE.batasKlaster += 100; else STATE.batasPeringatan += 100; ulang(); }
+      else if (t.hasAttribute("data-lebih")) { var k = t.getAttribute("data-lebih"); if (k === "temuan") STATE.batasTemuan += 100; else STATE.batasPeringatan += 100; ulang(); }
       else if (t.hasAttribute("data-csv")) unduh(t.getAttribute("data-csv"), j, terfilter(j));
     });
   }
