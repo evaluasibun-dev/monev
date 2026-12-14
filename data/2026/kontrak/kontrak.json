@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-14T08:49:00+07:00",
+ "data_per": "2026-12-14T10:57:00+07:00",
  "hari_ini": "2026-12-14",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -10608,7 +10608,7 @@
    "nilai": 4920238000,
    "bayar": 4920238000,
    "sisa": 0,
-   "volume": 450,
+   "volume": 173.86,
    "satuan": "Ha",
    "status": "SELESAI TEPAT WAKTU",
    "selesai": true,
@@ -10634,7 +10634,7 @@
    "nilai": 8022610000,
    "bayar": 8022610000,
    "sisa": 0,
-   "volume": 455,
+   "volume": 302.74,
    "satuan": "Ha",
    "status": "SELESAI TEPAT WAKTU",
    "selesai": true,
