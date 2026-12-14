@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-14T13:22:00+07:00",
+ "data_per": "2026-12-14T13:39:00+07:00",
  "hari_ini": "2026-12-14",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -37015,7 +37015,7 @@
    "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Muna Barat (18 Ha) tahap 3 untuk pemerintah daerah Kabupaten Muna Barat",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan gedung dan bangunan",
    "kode_keg": "5890",
    "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -37033,7 +37033,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -37042,8 +37042,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
    "kegiatan": "Produksi Benih",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567338.098.521822.01805EC.5890RAG",
    "komoditas": "Kakao",
    "provinsi": "DAERAH ISTIMEWA YOGYAKARTA",
    "kab": "Gunungkidul",
@@ -37058,8 +37058,8 @@
    "sisa_hari": 17,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -41115,12 +41115,6 @@
    "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
   },
   {
-   "k": "06. KRO kosong",
-   "no": "EP-01M9J3JV0P46HY69CBBVPQ3H5H",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
@@ -41291,12 +41285,6 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01M9ESD28ZHCTJ1S0HBZHNB0V4",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M9HAVJ3J07CSPZD9W0KW2P98",
    "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
