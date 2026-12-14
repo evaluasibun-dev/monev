@@ -529,6 +529,47 @@
     pager.querySelector('[data-akun-hal="1"]').disabled = R.akunHal >= jml - 1;
   }
 
+  /* Rekonsiliasi pagu: file realisasi per kegiatan (s4) − blokir − pagu di luar FA16 = pagu FA16.
+     "Di luar FA16" = selisih sisa per kegiatan (FA16 hanya memuat sumber dana A dan D; hibah luar negeri tidak ikut). */
+  function rekonPagu(j) {
+    var s4 = j.realisasi && j.realisasi.s4 && j.realisasi.s4.rows;
+    if (!s4 || !s4.length || !j.kegiatan) return null;
+    var fa = {};
+    j.kegiatan.forEach(function (r) { fa[String(r.KDKEG)] = { pagu: +r.pagu || 0, real: +r.real || 0 }; });
+    var kode = {};
+    s4.forEach(function (r) { if (r.kode) kode[String(r.kode)] = 1; });
+    Object.keys(fa).forEach(function (k) { kode[k] = 1; });
+    var baris = Object.keys(kode).sort().map(function (k) {
+      var a = s4.filter(function (r) { return String(r.kode) === k; })[0] || { pagu: 0, blokir: 0 };
+      var f = fa[k] || { pagu: 0 };
+      var pagu = +a.pagu || 0, blokir = +a.blokir || 0;
+      return { kode: k, pagu: pagu, blokir: blokir, luar: pagu - blokir - f.pagu, fa16: f.pagu };
+    });
+    var t = baris.reduce(function (s, b) { s.pagu += b.pagu; s.blokir += b.blokir; s.luar += b.luar; s.fa16 += b.fa16; return s; }, { pagu: 0, blokir: 0, luar: 0, fa16: 0 });
+    return { baris: baris, total: t, tglKeg: String((j.realisasi.unduh && j.realisasi.unduh.KEG) || j.data_per || "").slice(0, 10), tglFa16: (j.sumber && j.sumber.fa16_per) || j.tanggal };
+  }
+
+  function rekonSeksi(j) {
+    var R = rekonPagu(j);
+    if (!R) return "";
+    var isi = R.baris.map(function (b) {
+      var beda = b.blokir || b.luar;
+      return "<tr" + (beda ? "" : ' class="redup"') + ">" + td(e(b.kode) + " " + e(I().kegiatanSingkat(b.kode))) +
+        td(rpL(b.pagu), 1) + td(b.blokir ? "−" + rpL(b.blokir) : "0", 1) + td(b.luar ? (b.luar > 0 ? "−" + rpL(b.luar) : "+" + rpL(-b.luar)) : "0", 1) + td(rpL(b.fa16), 1) + "</tr>";
+    }).join("");
+    var T = R.total;
+    var luarKeg = R.baris.filter(function (b) { return b.luar; }).map(function (b) { return b.kode + " " + I().kegiatanSingkat(b.kode) + " Rp " + rpL(Math.abs(b.luar)); });
+    return seksi("Rekonsiliasi pagu",
+      '<p class="catatan">Pagu di tab Realisasi anggaran (file realisasi per kegiatan MyIntress, ' + e(F().tanggal(R.tglKeg)) + ") Rp " + rpL(T.pagu) +
+        " − blokir Rp " + rpL(T.blokir) + " − pagu di luar FA16 Rp " + rpL(T.luar) + " = pagu FA16 Segmen di tab ini (" + e(F().tanggal(R.tglFa16)) + ") Rp " + rpL(T.fa16) + ".</p>" +
+      '<div class="wadah-tabel"><table class="tabel tabel-rapat"><thead><tr><th scope="col">Kegiatan</th><th scope="col" class="angka">Pagu realisasi per kegiatan (Rp)</th>' +
+        '<th scope="col" class="angka">Blokir (Rp)</th><th scope="col" class="angka">Di luar FA16 (Rp)</th><th scope="col" class="angka">Pagu FA16 (Rp)</th></tr></thead><tbody>' + isi +
+        '<tr class="jumlah">' + td("Jumlah") + td(rpL(T.pagu), 1) + td("−" + rpL(T.blokir), 1) + td((T.luar >= 0 ? "−" : "+") + rpL(Math.abs(T.luar)), 1) + td(rpL(T.fa16), 1) + "</tr></tbody></table></div>" +
+      '<p class="catatan">Blokir dari file realisasi per kegiatan; pagu FA16 sudah dikurangi blokir. "Di luar FA16" = pagu yang tidak ada di FA16 Segmen, karena FA16 hanya memuat sumber dana A dan D (mis. hibah luar negeri tidak ikut)' +
+        (luarKeg.length ? ": " + e(luarKeg.join("; ")) : "") + ". Bila tanggal kedua file berbeda, revisi DIPA di antaranya juga tercatat di kolom ini.</p>",
+      { kanan: tombolCSV("rekon") });
+  }
+
   function jenisDari(akun) { var k = String(akun).slice(0, 2); return JENIS[k] ? k : "lain"; }
 
   function rincian(j, rw, rwGagal) {
@@ -565,8 +606,10 @@
       (badan || '<tr><td colspan="7">Tidak ada anggaran untuk saringan ini.</td></tr>') +
       '<tr class="jumlah"><td></td><td>Jumlah</td><td></td>' + td(rpL(P.total.pagu), 1) + td(rpL(P.total.real), 1) + td(persen(pct(P.total.real, P.total.pagu)), 1) + td(rpL(P.total.pagu - P.total.real), 1) + "</tr>" +
       "</tbody></table></div>" +
-      '<p class="catatan">Sisa di tabel ini = pagu − realisasi SP2D (tanpa blokir dan outstanding, karena keduanya tidak tercatat per RO). Pagu dan realisasi di sini dari FA16 Segmen: realisasi belum termasuk tambahan realisasi hibah, dan pagu bisa berbeda dari tab Realisasi anggaran (file realisasi per kegiatan MyIntress) bila kedua file mengikuti revisi DIPA yang berbeda atau diunduh pada tanggal berbeda. Saringan Reguler/ABT dan komoditas tampil setelah data FA16 memuat kolom itu.</p>',
+      '<p class="catatan">Sisa di tabel ini = pagu − realisasi SP2D (tanpa blokir dan outstanding, karena keduanya tidak tercatat per RO). Pagu dan realisasi di sini dari FA16 Segmen: realisasi belum termasuk tambahan realisasi hibah, dan pagu FA16 sudah dikurangi blokir dan tidak memuat sumber dana di luar FA16 (mis. hibah luar negeri), sehingga lebih kecil dari pagu di tab Realisasi anggaran; rinciannya di Rekonsiliasi pagu di bawah. Saringan Reguler/ABT dan komoditas tampil setelah data FA16 memuat kolom itu.</p>',
       { kanan: tombolCSV("rincian") });
+
+    html += rekonSeksi(j);
 
     /* akun */
     var akun = sumberAkun(j);
@@ -1248,6 +1291,11 @@
       var L = dataRinci(j), out = [];
       for (var t = 0; t <= 4; t++) L[t].forEach(function (r) { out.push([NAMA_TINGKAT[t], r.KDKEG, r.S05 || "", r.S13 || "", r.S14 || "", r.S15 || "", t === 4 ? String(r.KODE_SATKER || "") : "", t === 4 ? (r.NAMA_SUBKOMPONEN || "") : "", +r.pagu || 0, +r.real || 0]); });
       f("anggaran-rincian-" + ta + ".csv", ["Tingkat", "Kegiatan", "KRO", "RO", "Komponen", "Sub-komponen", "Kode satker (sub-komponen)", "Nama sub-komponen", "Pagu (Rp)", "Realisasi SP2D (Rp)"], out);
+    } else if (jenis === "rekon") {
+      var RK = rekonPagu(j);
+      if (RK) f("anggaran-rekonsiliasi-pagu-" + ta + ".csv", ["Kode kegiatan", "Kegiatan", "Pagu realisasi per kegiatan (Rp)", "Blokir (Rp)", "Di luar FA16 (Rp)", "Pagu FA16 (Rp)"],
+        RK.baris.map(function (b) { return [b.kode, I().kegiatan(b.kode), b.pagu, b.blokir, b.luar, b.fa16]; })
+          .concat([["", "Jumlah", RK.total.pagu, RK.total.blokir, RK.total.luar, RK.total.fa16]]));
     } else if (jenis === "akun") {
       f("anggaran-per-akun-" + ta + ".csv", ["Akun", "Nama akun", "Pagu (Rp)", "Realisasi SP2D (Rp)", "%", "Sisa (Rp)"],
         sumberAkun(j).filter(function (r) { return !STATE.rinci.jenis || jenisDari(r.S03) === STATE.rinci.jenis; })
