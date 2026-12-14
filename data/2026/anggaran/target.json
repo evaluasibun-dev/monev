@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-14T20:10:00+07:00",
+ "data_per": "2026-12-14T20:13:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2290,14 +2290,14 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "pagu": 374877225000,
    "real": 131326762681,
-   "os": 114854367241
+   "os": 113406542180
   },
   {
    "tgl": "2026-12-14",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1685325294000,
    "real": 584349811326,
-   "os": 627037795560
+   "os": 622659617548
   },
   {
    "tgl": "2026-12-14",
