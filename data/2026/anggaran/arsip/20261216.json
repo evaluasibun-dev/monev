@@ -33084,7 +33084,7 @@
   "unduh": {
    "KEG": "2026-12-16 17:00:09",
    "KP": "2026-12-16 17:00:49",
-   "SATKER": "2026-12-16 10:25:52"
+   "SATKER": "2026-12-16 17:00:00"
   },
   "s2": {
    "pagu": 6065691767000,
@@ -33132,14 +33132,14 @@
     {
      "nama": "Kantor Pusat",
      "pagu": 4597754616000,
-     "real": 1605219606826,
-     "pct": 34.91312044448611
+     "real": 1640557164771,
+     "pct": 35.68170339195414
     },
     {
      "nama": "Kantor Daerah",
      "pagu": 1467937151000,
-     "real": 546743640266,
-     "pct": 37.24571177271063
+     "real": 566288578016,
+     "pct": 38.57716780519032
     }
    ]
   },
@@ -33291,24 +33291,24 @@
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
      "pagu": 308054057000,
      "blokir": 352331000,
-     "real": 147177926216,
-     "pct": 47.7766557107865,
+     "real": 148818721216,
+     "pct": 48.30928787800383,
      "os": 103336991864,
-     "realOs": 250514918080,
-     "pct2": 81.32173960624061,
-     "sisa": 57186807920,
+     "realOs": 252155713080,
+     "pct2": 81.85437177345793,
+     "sisa": 55546012920,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan"
     },
     {
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
      "pagu": 374877225000,
      "blokir": 0,
-     "real": 166149390653,
-     "pct": 44.32101487440321,
+     "real": 173855725653,
+     "pct": 46.37671057584253,
      "os": 106967065579,
-     "realOs": 273116456232,
-     "pct2": 72.85490769197835,
-     "sisa": 101760768768,
+     "realOs": 280822791232,
+     "pct2": 74.91060339341767,
+     "sisa": 94054433768,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon"
     },
     {
@@ -33336,6 +33336,18 @@
      "kunci": "Direktorat Hilirisasi Hasil Perkebunan"
     },
     {
+     "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+     "pagu": 774540063000,
+     "blokir": 2500000000,
+     "real": 235177902558,
+     "pct": 30.363555585116327,
+     "os": 403301913021,
+     "realOs": 638479815579,
+     "pct2": 82.43341385156987,
+     "sisa": 133560247421,
+     "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya"
+    },
+    {
      "nama": "Direktorat Perbenihan Perkebunan",
      "pagu": 2630440887000,
      "blokir": 11400669000,
@@ -33346,30 +33358,18 @@
      "pct2": 93.61089500997404,
      "sisa": 156660960971,
      "kunci": "Direktorat Perbenihan Perkebunan"
-    },
-    {
-     "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
-     "pagu": 774540063000,
-     "blokir": 2500000000,
-     "real": 224980094808,
-     "pct": 29.046928048704434,
-     "os": 403301913021,
-     "realOs": 628282007829,
-     "pct2": 81.11678631515798,
-     "sisa": 143758055171,
-     "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya"
     }
    ],
    "total": {
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 2187300805037,
-    "pct": 36.060203667731145,
+    "real": 2206845742787,
+    "pct": 36.38242475150485,
     "os": 2951436788680,
-    "realOs": 5138737593717,
-    "pct2": 84.71807983508107,
-    "sisa": 912701173283,
+    "realOs": 5158282531467,
+    "pct2": 85.04030091885478,
+    "sisa": 893156235533,
     "total": true
    },
    "notes": [
