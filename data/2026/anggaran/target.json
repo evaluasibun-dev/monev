@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-15T19:09:00+07:00",
+ "data_per": "2026-12-16T08:03:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2378,6 +2378,76 @@
   },
   {
    "tgl": "2026-12-15",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "pagu": 774540063000,
+   "real": 224980094808,
+   "os": 404368289322
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Direktorat Pelindungan Perkebunan",
+   "pagu": 1059901000,
+   "real": 1055930519,
+   "os": 0
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Sekretariat Direktorat Jenderal Perkebunan",
+   "pagu": 47460456000,
+   "real": 44358467128,
+   "os": 755969539
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
+   "pagu": 10465806000,
+   "real": 8260728589,
+   "os": 1250806260
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
+   "pagu": 218140895000,
+   "real": 139939916600,
+   "os": 39345440666
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
+   "pagu": 308054057000,
+   "real": 140725077174,
+   "os": 110816382346
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
+   "pagu": 374877225000,
+   "real": 161490354453,
+   "os": 107519597779
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "pagu": 1685325294000,
+   "real": 629780280883,
+   "os": 621696970216
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Direktorat Hilirisasi Hasil Perkebunan",
+   "pagu": 15327183000,
+   "real": 5514185524,
+   "os": 8202289999
+  },
+  {
+   "tgl": "2026-12-16",
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "pagu": 2630440887000,
+   "real": 784570826172,
+   "os": 1673129748243
+  },
+  {
+   "tgl": "2026-12-16",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "pagu": 774540063000,
    "real": 224980094808,
