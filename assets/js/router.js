@@ -14,7 +14,9 @@
         { id: "", nama: "Realisasi anggaran" },
         { id: "rincian", nama: "Rincian RO dan akun" },
         { id: "harian", nama: "Perbandingan harian" },
-        { id: "target", nama: "Target serapan" }
+        { id: "target", nama: "Target serapan" },
+        /* Detail item dan lokasi (pemilik portal 16 Des 2026): data per item hanya di halaman kerja ?page=detail, tidak ada file JSON publik. */
+        { id: "detail", nama: "Detail item dan lokasi", login: true, page: "detail" }
       ] },
     { id: "kontrak", nama: "Kontrak", bawah: "Kontrak", tahap: 1, judul: "Kontrak",
       ket: "Ringkasan kontrak MyIntress dan manual, temuan validasi, peringatan jatuh tempo, dan sandingan dengan Sisbun.",
@@ -39,7 +41,7 @@
     { id: "laporan", nama: "Laporan harian", tahap: 4, judul: "Laporan harian", login: true, sembunyi: true, page: "laporan",
       ket: "Laporan internal (A3), Laporan Menteri (16:9), dan Narasi PM disusun, diverifikasi, diterbitkan, dan diunduh di halaman kerja." },
     { id: "unggah", nama: "Unggah data", tahap: 3, judul: "Unggah data", login: true,
-      ket: "Tujuh jenis file, satu jalur unggah per jenis: LOLOS langsung terbit, PERINGATAN terbit dengan catatan, GAGAL menunggu admin." }
+      ket: "Delapan jenis file, satu jalur unggah per jenis: LOLOS langsung terbit, PERINGATAN terbit dengan catatan, GAGAL menunggu admin." }
   ];
 
   /* Halaman di luar menu atas. */

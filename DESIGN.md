@@ -185,9 +185,11 @@ Menu di atas pita: teks `--band-sub` tebal 600; menu aktif: latar `--band-isi`, 
 
 | Menu | Sub-tab |
 |---|---|
-| Anggaran | Realisasi anggaran · Rincian RO dan akun · Perbandingan harian · Target serapan |
+| Anggaran | Realisasi anggaran · Rincian RO dan akun · Perbandingan harian · Target serapan · Detail item dan lokasi (login) |
 | Kontrak | Ringkasan · Validasi data · Temuan · Peringatan · Sandingan Sisbun · Database kontrak · Aktivitas |
 | Bantuan | Jejak komoditas · Rekap nasional · Rekap per provinsi |
+
+**Detail item dan lokasi** (pemilik portal 16 Des 2026): sub-tab Anggaran bergembok; `#anggaran-detail` hanya menampilkan tombol masuk ke halaman kerja `?page=detail` (operator berjenis data REALISASI melihat, admin memutuskan lokasi). Pagu RAW SAKTI + realisasi SP2D FA16 per detail item, pohon satker › kegiatan › KRO › RO › komponen › sub-komponen › item (volume dan satuan hanya di baris item), lokasi kab/kota dari uraian sub-komponen dicocokkan ke Master Lokus; yang tidak terbaca masuk antrean Verifikasi lokasi (Tanpa lokus untuk Produksi Benih dan KBD Tebu 238830). Tidak ada file data publik.
 
 Sub-tab berupa segmen di wadah `--surface-sunk`; yang aktif berlatar putih.
 
@@ -213,7 +215,8 @@ Tahun dibaca dari `data/tahun.json`; tahun yang dipilih disimpan di `localStorag
 | `#laporan` | Pengalih ke halaman kerja Laporan harian (tidak tampil di menu) | — |
 | `#tentang` | Tentang data dan rumus | Tidak |
 | `#tahun` | Pilih tahun anggaran | Tidak |
-| Web app Apps Script | Unggah, validasi, verifikasi, database kontrak lengkap, laporan harian (susun, terbitkan, lihat, unduh), paparan realisasi (PPT), panel admin | Ya |
+| `#anggaran-detail` | Pengalih ke halaman kerja Detail item dan lokasi | Ya |
+| Web app Apps Script | Unggah, validasi, detail item dan lokasi, verifikasi, database kontrak lengkap, laporan harian (susun, terbitkan, lihat, unduh), paparan realisasi (PPT), panel admin | Ya |
 
 ---
 
