@@ -33083,7 +33083,7 @@
  "realisasi": {
   "unduh": {
    "KEG": "2026-12-15 16:29:28",
-   "KP": "2026-12-15 16:30:19",
+   "KP": "2026-12-16 08:02:06",
    "SATKER": "2026-12-15 16:29:52"
   },
   "s2": {
@@ -33255,12 +33255,12 @@
      "nama": "Sekretariat Direktorat Jenderal Perkebunan",
      "pagu": 47460456000,
      "blokir": 0,
-     "real": 44117670586,
-     "pct": 92.95669343337114,
+     "real": 44358467128,
+     "pct": 93.46405590371909,
      "os": 755969539,
-     "realOs": 44873640125,
-     "pct2": 94.54953430072396,
-     "sisa": 2586815875,
+     "realOs": 45114436667,
+     "pct2": 95.05689677107189,
+     "sisa": 2346019333,
      "kunci": "Sekretariat Direktorat Jenderal Perkebunan"
     },
     {
@@ -33279,12 +33279,12 @@
      "nama": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
      "pagu": 218140895000,
      "blokir": 0,
-     "real": 139853616600,
-     "pct": 64.11159934041711,
+     "real": 139939916600,
+     "pct": 64.15116092743637,
      "os": 39345440666,
-     "realOs": 179199057266,
-     "pct2": 82.14830936033337,
-     "sisa": 38941837734,
+     "realOs": 179285357266,
+     "pct2": 82.18787094735262,
+     "sisa": 38855537734,
      "kunci": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma"
     },
     {
@@ -33312,6 +33312,18 @@
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon"
     },
     {
+     "nama": "Direktorat Tanaman Semusim dan Tahunan",
+     "pagu": 1685325294000,
+     "blokir": 0,
+     "real": 629780280883,
+     "pct": 37.36847023687998,
+     "os": 621696970216,
+     "realOs": 1251477251099,
+     "pct2": 74.2573113662056,
+     "sisa": 433848042901,
+     "kunci": "Direktorat Tanaman Semusim dan Tahunan"
+    },
+    {
      "nama": "Direktorat Hilirisasi Hasil Perkebunan",
      "pagu": 15327183000,
      "blokir": 0,
@@ -33322,18 +33334,6 @@
      "pct2": 89.49117083680673,
      "sisa": 1610707477,
      "kunci": "Direktorat Hilirisasi Hasil Perkebunan"
-    },
-    {
-     "nama": "Direktorat Tanaman Semusim dan Tahunan",
-     "pagu": 1685325294000,
-     "blokir": 0,
-     "real": 604712046693,
-     "pct": 35.88102835967998,
-     "os": 621696970216,
-     "realOs": 1226409016909,
-     "pct2": 72.7698694890056,
-     "sisa": 458916277091,
-     "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
      "nama": "Direktorat Perbenihan Perkebunan",
@@ -33364,12 +33364,12 @@
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 2115280531118,
-    "pct": 34.872865492870005,
+    "real": 2140675861850,
+    "pct": 35.29153712518343,
     "os": 2967085494370,
-    "realOs": 5082366025488,
-    "pct2": 83.78872881636157,
-    "sisa": 969072741512,
+    "realOs": 5107761356220,
+    "pct2": 84.207400448675,
+    "sisa": 943677410780,
     "total": true
    },
    "notes": [
