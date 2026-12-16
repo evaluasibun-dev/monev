@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-16T08:06:00+07:00",
+ "data_per": "2026-12-16T08:17:00+07:00",
  "hari_ini": "2026-12-16",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -27759,7 +27759,7 @@
    "uraian": "Pengadaan bahan pakaian dinas pegawai (tambahan) lingkup kantor pusat Direktorat Jenderal Perkebunan",
    "unit": "Sekretariat Direktorat Jenderal Perkebunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan bahan pakaian dinas pegawai",
    "kode_keg": "1780",
    "kro": "238830.139.521111.01805WA.1780EBA",
    "komoditas": "",
@@ -27777,19 +27777,19 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
    "no": "EP-01M9M7GRJVTCKKW43GZTT5TYZD",
    "uraian": "Pengadaan Pupuk Organik PP Darut Tafsir Bogor dan Poktan Kab. Bekasi 27.995 Kg",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pengadaan Pupuk Organik",
-   "kode_keg": "",
-   "kro": "",
-   "komoditas": "",
-   "provinsi": "",
+   "kode_keg": "1777",
+   "kro": "238830.139.521211.01805EC.1777RAI",
+   "komoditas": "Kelapa",
+   "provinsi": "Jawa Barat",
    "kab": "",
    "nilai": 53292682,
    "bayar": 0,
@@ -27802,8 +27802,8 @@
    "sisa_hari": 15,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -41155,12 +41155,6 @@
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
-   "k": "06. KRO kosong",
-   "no": "EP-01M9M7GRJVTCKKW43GZTT5TYZD",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
@@ -41380,12 +41374,6 @@
    "k": "08. Kegiatan kosong",
    "no": "EP-01M8X5H29XZEYZS1JHQQM153VF",
    "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "14440/PL.020/E1.3.3/12/2026",
-   "d": "Kode keg: 1780",
    "tl": "Isi nama kegiatan"
   },
   {
