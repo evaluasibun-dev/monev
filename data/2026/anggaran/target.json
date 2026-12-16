@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-16T17:02:00+07:00",
+ "data_per": "2026-12-16T17:04:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2430,7 +2430,7 @@
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1685325294000,
    "real": 659360691117,
-   "os": 616940224426
+   "os": 616412532466
   },
   {
    "tgl": "2026-12-16",
@@ -2444,14 +2444,14 @@
    "unit": "Direktorat Perbenihan Perkebunan",
    "pagu": 2630440887000,
    "real": 790327973883,
-   "os": 1673129748243
+   "os": 1672051283146
   },
   {
    "tgl": "2026-12-16",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "pagu": 774540063000,
    "real": 224980094808,
-   "os": 404368289322
+   "os": 403301913021
   }
  ]
 }
