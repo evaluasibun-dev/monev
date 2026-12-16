@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-16T08:03:00+07:00",
+ "data_per": "2026-12-16T08:04:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2401,7 +2401,7 @@
    "tgl": "2026-12-16",
    "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
    "pagu": 10465806000,
-   "real": 8260728589,
+   "real": 8436228589,
    "os": 1250806260
   },
   {
@@ -2415,14 +2415,14 @@
    "tgl": "2026-12-16",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "pagu": 308054057000,
-   "real": 140725077174,
+   "real": 147177926216,
    "os": 110816382346
   },
   {
    "tgl": "2026-12-16",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "pagu": 374877225000,
-   "real": 161490354453,
+   "real": 163340286653,
    "os": 107519597779
   },
   {
