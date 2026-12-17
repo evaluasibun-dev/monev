@@ -189,7 +189,7 @@ Menu di atas pita: teks `--band-sub` tebal 600; menu aktif: latar `--band-isi`, 
 | Kontrak | Ringkasan · Validasi data · Temuan · Peringatan · Sandingan Sisbun · Database kontrak · Aktivitas |
 | Bantuan | Jejak komoditas · Rekap nasional · Rekap per provinsi |
 
-**Detail item dan lokasi** (pemilik portal 16 Des 2026): sub-tab Anggaran bergembok; `#anggaran-detail` hanya menampilkan tombol masuk ke halaman kerja `?page=detail` (operator berjenis data REALISASI melihat, admin memutuskan lokasi). Pagu RAW SAKTI + realisasi SP2D FA16 per detail item, pohon satker › kegiatan › KRO › RO › komponen › sub-komponen › item (volume dan satuan hanya di baris item), lokasi kab/kota dari uraian sub-komponen dicocokkan ke Master Lokus; yang tidak terbaca masuk antrean Verifikasi lokasi (Tanpa lokus untuk Produksi Benih dan KBD Tebu 238830). Tidak ada file data publik.
+**Detail item dan lokasi** (pemilik portal 16 Des 2026): sub-tab Anggaran bergembok; `#anggaran-detail` hanya menampilkan tombol masuk ke halaman kerja `?page=detail` (operator berjenis data REALISASI melihat, admin memutuskan lokasi). Pagu RAW SAKTI + realisasi SP2D FA16 per detail item, pohon satker › kegiatan › KRO › RO › komponen › sub-komponen › item (volume dan satuan hanya di baris item), lokasi kab/kota dari uraian sub-komponen dicocokkan ke Master Lokus; yang tidak terbaca masuk antrean Verifikasi lokasi (Tanpa lokus untuk Produksi Benih dan KBD Tebu 238830). Tidak ada file data publik. Sub-tab ketiga **Pagu belum terkontrak** (mockup `AnggaranBelumKontrak` disetujui 16 Des 2026, dibangun 17 Des 2026): belum terkontrak = pagu − blokir − SP2D − OS kontrak per satker × KRO × akun (kolom KRO kontrak), Per RO lewat DIPA (KRO = 1 RO) atau komoditas kontrak; lingkup Bantuan barang (526111–526115, 521822) | Pengadaan lain (akun lain yang punya kontrak aktif); per provinsi hanya 526115 kawasan (RAI); DB kontrak dibaca server tanpa nama penyedia, NRK, dan nomor kontrak.
 
 Sub-tab berupa segmen di wadah `--surface-sunk`; yang aktif berlatar putih.
 
@@ -348,7 +348,7 @@ Tiga kotak sejajar: nomor dalam lingkaran 30 px, judul, keterangan. Selesai = li
 
 **PDF rekap Bantuan** (keputusan pemilik portal 18 Nov 2026): PDF rekap nasional, per provinsi, dan semua provinsi memakai rupiah murni (rupiah utuh bertitik ribuan, satuan "(Rp)" di kepala kolom), sama dengan tabel di layar. Setiap kolom angka selebar isi terpanjangnya (tidak terpotong baris), huruf sebesar mungkin sampai 10 pt selama tabel muat lebar A4 lanskap (tabel nasional 16 kolom ± 6,6 pt), sisa lebar untuk kolom kegiatan lalu dibagi rata. Kartu angka Rekap nasional dan Rekap per provinsi tetap Rp ringkas. Sumber: `assets/js/rekap-dokumen.js`.
 
-Istilah baku: SP2D, outstanding (OS), SP2D + OS, pagu, blokir, CPCL, SK penetapan, HOK, RPATA, KRO, RO, unit kerja, satker, Reguler, ABT, proyeksi laju sekarang, proyeksi semua kontrak dibayar, kebutuhan per hari kerja.
+Istilah baku: SP2D, outstanding (OS), SP2D + OS, pagu, blokir, CPCL, SK penetapan, HOK, RPATA, KRO, RO, unit kerja, satker, Reguler, ABT, proyeksi laju sekarang, proyeksi semua kontrak dibayar, kebutuhan per hari kerja, belum terkontrak, bantuan barang, pengadaan lain, di luar lingkup.
 Nama unit kerja: Sekretariat, Dit. Sawit dan Aneka Palma, Dit. Pelindungan, Dit. Semusim dan Tahunan, Dit. Hilirisasi, Dit. Perbenihan, BBPPTP Medan, BBPPTP Surabaya, BBPPTP Ambon, BPTP Pontianak.
 Urutan komoditas: Kelapa, Kopi, Kakao, Pala, Lada, Jambu mete, Tebu.
 
