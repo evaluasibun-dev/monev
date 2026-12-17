@@ -16,7 +16,7 @@
     mode: "sp2d", unit: "", kegiatan: "", komoditas: "",
     rinci: { satker: "", kegiatan: "", kro: "", jenis: "", buka: {}, akunHal: 0, bantuan: "ro", bantuanHal: null, riwayatHal: null },
     harian: { a: "", b: "", ukur: "sp2d" },
-    target: { unit: "", jalur: "1", hariHal: null }
+    target: { unit: "", jalur: "1", hariHal: null, laju: "10" }
   };
 
   var JENIS = { "51": "Pegawai", "52": "Barang", "53": "Modal", "57": "Bansos/Banper" };
@@ -1097,7 +1097,171 @@
     return T.units.slice().sort(function (a, b) { return I().urutUnit(I().unit(a.unit), I().unit(b.unit)); });
   }
 
-  function target(T, j) {
+  /* ================= PROYEKSI SAMPAI AKHIR TAHUN =================
+   * Mockup AnggaranProyeksi (disetujui pemilik portal 16 Des 2026, revisi 1: semua kontrak dihitung dibayar s.d. akhir tahun).
+   * Per unit kerja (data target.json snaps + kontrak.json histori):
+   *   laju      = (SP2D data terakhir − SP2D N hari kerja sebelumnya) ÷ N
+   *   A (laju)  = SP2D + laju × sisa hari kerja
+   *   C (semua kontrak dibayar) = SP2D + OS kontrak + SP2D non-kontrak dengan laju yang sama
+   *               (non-kontrak = kenaikan SP2D − kenaikan pembayaran kontrak di jendela yang sama, minimal 0)
+   *   keduanya dibatasi pagu unit. Jumlah = Σ baris unit (setelah dibatasi).
+   */
+  function proyeksi(T, K, N) {
+    var cfg = T.cfg, hk = hariDihitung(cfg), snap = {}, tgl = {};
+    T.snaps.forEach(function (s) { (snap[s.unit] = snap[s.unit] || {})[s.tgl] = s; tgl[s.tgl] = 1; });
+    var semuaTgl = Object.keys(tgl).sort();
+    if (!semuaTgl.length) return null;
+    var last = semuaTgl[semuaTgl.length - 1];
+    var hkLalu = hk.filter(function (d) { return d <= last; });
+    var rem = hk.filter(function (d) { return d > last; }).length;
+    // jendela laju: N hari kerja sebelum data terakhir; bila riwayat lebih pendek, pakai tanggal data pertama
+    var base = hkLalu.length > N ? hkLalu[hkLalu.length - 1 - N] : semuaTgl[0];
+    if (base < semuaTgl[0]) base = semuaTgl[0];
+    var n = hkLalu.filter(function (d) { return d > base; }).length;
+    var pada = function (m, d) { var v = null; Object.keys(m || {}).sort().forEach(function (k) { if (k <= d) v = m[k]; }); return v; };
+    var H = K && K.histori && K.histori.hari ? K.histori : null;
+    var bayarPada = function (seri, d) { var v = null; H.hari.forEach(function (h, i) { if (h <= d && seri[i]) v = seri[i].bayar; }); return v; };
+    var seriUnit = Monev.menu.kontrak && Monev.menu.kontrak._seriUnit;
+    var rows = unitTarget(T).map(function (u) {
+      var a = pada(snap[u.unit], base), b = pada(snap[u.unit], last);
+      if (!b) return null;
+      var real = b.real, os = b.os || 0, pagu = b.pagu, ds = a ? real - a.real : 0;
+      var laju = n ? ds / n : 0, dk = null, non = null;
+      if (H && seriUnit) {
+        var sr = seriUnit(H, I().unit(u.unit)), kb = bayarPada(sr, last), ka = bayarPada(sr, base);
+        dk = kb == null ? 0 : kb - (ka == null ? 0 : ka);
+        non = Math.max(0, ds - dk);
+      }
+      var batas = function (v) { return Math.max(real, Math.min(pagu, v)); };
+      return { unit: u.unit, pagu: pagu, real: real, os: os, ds: ds, laju: laju, dk: dk, non: non, t1: u.t1, t2: u.t2,
+        A: batas(real + laju * rem), C: non == null ? null : batas(real + os + (n ? non / n : 0) * rem) };
+    }).filter(Boolean);
+    return { rows: rows, last: last, base: base, n: n, N: N, rem: rem, end: cfg.end, adaKontrak: !!(H && seriUnit) };
+  }
+
+  function jumlahProyeksi(rows) {
+    var J = { pagu: 0, real: 0, os: 0, ds: 0, laju: 0, dk: 0, non: 0, t1: 0, t2: 0, A: 0, C: 0 };
+    rows.forEach(function (r) { Object.keys(J).forEach(function (k) { J[k] += r[k] || 0; }); });
+    if (rows.some(function (r) { return r.C == null; })) { J.C = null; J.dk = null; J.non = null; }
+    return J;
+  }
+
+  /* OS kontrak aktif (sisa > 0) menurut tanggal selesai, relatif ke tanggal data kontrak. unit = nama baku ("" = semua). */
+  function osMenurutSelesai(K, unit, akhir) {
+    var tk = String(K.data_per || "").slice(0, 10), g7 = tambahHari(tk, 7), pen = function (d) { return F().tanggal(d).replace(/ \d{4}$/, ""); };
+    var kel = [
+      { k: "lewat", label: "Lewat batas waktu", uji: function (t) { return t < tk; } },
+      { k: "minggu", label: pen(tk) + " – " + pen(g7), uji: function (t) { return t <= g7 && t < akhir; } },
+      { k: "antara", label: pen(tambahHari(g7, 1)) + " – " + pen(tambahHari(akhir, -1)), uji: function (t) { return t < akhir; } },
+      { k: "akhir", label: pen(akhir), uji: function (t) { return t >= akhir; } }
+    ];
+    if (tambahHari(g7, 1) > tambahHari(akhir, -1)) kel.splice(2, 1);
+    var out = kel.map(function (x) { return { k: x.k, label: x.label, n: 0, os: 0, uji: x.uji }; });
+    var tanpa = { k: "tanpa", label: "Tanpa tanggal selesai", n: 0, os: 0 };
+    (K.kontrak || []).forEach(function (c) {
+      if (!c.aktif || !(c.sisa > 0) || (unit && c.unitBaku !== unit)) return;
+      var t = c.tgl_selesai, g = !t ? tanpa : out.filter(function (x) { return x.uji(t); })[0];
+      g.n++; g.os += c.sisa;
+    });
+    out.push(tanpa);
+    var tot = out.reduce(function (a, x) { return a + x.os; }, 0);
+    return { tk: tk, kel: out, n: out.reduce(function (a, x) { return a + x.n; }, 0), os: tot };
+  }
+
+  function seksiProyeksi(T, K, E, G) {
+    var N = +G.laju || 10, PR = proyeksi(T, K, N);
+    var judul = '<h2 class="subjudul">Proyeksi sampai ' + e(F().tanggal(T.cfg.end).replace(/ \d{4}$/, "")) + "</h2>";
+    if (!PR || !PR.rows.length) return "";
+    if (!PR.rem) return judul + '<p class="catatan">Tidak ada sisa hari kerja sampai ' + e(F().tanggal(T.cfg.end)) + ", proyeksi tidak dihitung.</p>";
+    var pilih = G.unit ? PR.rows.filter(function (r) { return r.unit === G.unit; }) : PR.rows;
+    if (!pilih.length) return "";
+    var J = jumlahProyeksi(pilih), P = J.pagu || 1, pp = function (v) { return persen((v / P) * 100); }, rp = function (v) { return F().rupiah(v); };
+    var tl = F().tanggal(PR.last).replace(/ \d{4}$/, ""), ta = F().tanggal(PR.end).replace(/ \d{4}$/, "");
+    var OS = K ? osMenurutSelesai(K, G.unit ? I().unit(G.unit) : "", PR.end) : null;
+    var nLaju = PR.n + " hari kerja" + (PR.n < N ? " (riwayat baru " + PR.n + " hari kerja)" : " terakhir");
+    var kart = '<section class="grid-kartu grid-kartu-empat" aria-label="Angka utama proyeksi">' +
+      kartu("SP2D " + tl, pp(J.real), rp(J.real) + " dari pagu " + rp(J.pagu) + (OS ? " · OS kontrak " + rp(OS.os) : "")) +
+      kartu("Proyeksi laju sekarang", pp(J.A), rp(J.A) + " · SP2D naik " + rp(J.laju) + " per hari kerja (" + nLaju + ")") +
+      (J.C == null ? kartu("Proyeksi semua kontrak dibayar", "–", "Data kontrak belum tersedia") :
+        kartu("Proyeksi semua kontrak dibayar", pp(J.C), rp(J.C) + " · perlu bayar OS " + rp(J.os / PR.rem) + " per hari kerja, laju bayar kontrak sekarang " + rp(PR.n ? J.dk / PR.n : 0))) +
+      kartu("Kebutuhan per hari kerja", rp(E.needNow2), "agar mencapai target tanpa RPATA " + pp(E.t2) +
+        (J.laju > 0 ? "; " + new Intl.NumberFormat("id-ID", { maximumFractionDigits: 1 }).format(E.needNow2 / J.laju) + "× laju sekarang" : ""),
+        { kelas: E.needNow2 > J.laju ? "teks-bad" : "teks-ok" }) + "</section>";
+    var grafik = seksi("Proyeksi realisasi SP2D sampai " + ta,
+      '<div class="baris-alat">' + segmen("laju", [["10", "Laju 10 hari kerja"], ["5", "Laju 5 hari kerja"]], String(N), "Laju dasar proyeksi") + "</div>" +
+      Monev.grafik.legenda([{ nama: "Realisasi SP2D", warna: "--brand" }, { nama: "Proyeksi laju sekarang " + pp(J.A), warna: "--bad-fg", putus: true }]
+        .concat(J.C == null ? [] : [{ nama: "Semua kontrak dibayar s.d. " + ta + " " + pp(J.C), warna: "--brand-mid", putus: true }])
+        .concat([{ nama: "Target RPATA " + pp(E.t1), warna: "--export-ppt", putus: true }, { nama: "Target tanpa RPATA " + pp(E.t2), warna: "--info-fg", putus: true }])) +
+      '<div class="wadah-grafik" data-grafik="proyeksi"></div>' +
+      '<p class="catatan">Garis proyeksi lurus dari posisi ' + e(tl) + " ke " + e(ta) + " (" + PR.rem + " hari kerja tersisa" +
+      (T.cfg.libur && T.cfg.libur.length ? "; libur " + e(T.cfg.libur.map(function (x) { return F().tanggal(x).replace(/ \d{4}$/, ""); }).join(", ")) + " tidak dihitung" : "") +
+      "). Persen terhadap pagu " + e(rp(J.pagu)) + ".</p>", { kanan: tombolCSV("t-proyeksi") });
+
+    var tabOs = "";
+    if (OS) {
+      tabOs = seksi("OS kontrak menurut tanggal selesai",
+        '<div class="wadah-tabel tabel-isi"><table class="tabel tabel-kecil tabel-rapat"><thead><tr><th scope="col">Tanggal selesai</th><th scope="col" class="angka">Kontrak</th>' +
+        '<th scope="col" class="angka">OS (Rp)</th><th scope="col" class="angka">% OS</th></tr></thead><tbody>' +
+        OS.kel.map(function (x) { return "<tr><td>" + e(x.label) + "</td>" + td(F().ribuan(x.n), 1) + td(e(rpL(x.os)), 1) + td(OS.os ? persen((x.os / OS.os) * 100) : "–", 1) + "</tr>"; }).join("") +
+        '<tr class="jumlah"><td>Jumlah</td>' + td(F().ribuan(OS.n), 1) + td(e(rpL(OS.os)), 1) + td(OS.os ? persen(100) : "–", 1) + "</tr></tbody></table></div>" +
+        '<p class="catatan">Kontrak aktif dengan sisa bayar, per data kontrak ' + e(F().waktu(K.data_per)) + ". Semua kontrak dihitung dibayar sampai " + e(ta) +
+        ", termasuk yang sudah lewat batas waktu dan tanpa tanggal selesai." +
+        (Math.abs(OS.os - J.os) >= 1 ? " OS per unit kerja di tabel bawah dari data target serapan " + e(tl) + " (" + e(rp(J.os)) + "); bedanya karena waktu data atau kontrak tanpa unit kerja." : "") + "</p>",
+        { kanan: tombolCSV("t-os-selesai") });
+    }
+    var aturan = seksi("Aturan penyusunan", '<ol class="daftar-aturan">' +
+      "<li><strong>Proyeksi laju sekarang</strong> = SP2D " + e(tl) + " + rata-rata kenaikan SP2D per hari kerja " + nLaju + " × sisa hari kerja.</li>" +
+      "<li><strong>Proyeksi semua kontrak dibayar</strong> = SP2D " + e(tl) + " + seluruh OS kontrak aktif (termasuk yang lewat batas waktu dan tanpa tanggal selesai) + SP2D non-kontrak dengan laju yang sama" +
+      (J.non != null ? " (kenaikan SP2D − kenaikan pembayaran kontrak = " + e(rp(PR.n ? J.non / PR.n : 0)) + " per hari kerja)" : "") + ". Tidak bisa dilampaui tanpa kontrak baru.</li>" +
+      "<li><strong>Kebutuhan per hari kerja</strong> = (target tanpa RPATA − SP2D) ÷ sisa hari kerja, sama dengan kartu Butuh per hari (tanpa RPATA).</li>" +
+      "<li>Proyeksi per unit dibatasi pagu unit; jumlah = Σ unit. Proyeksi tidak mengubah target, rencana kumulatif, atau GAP.</li></ol>");
+
+    var urut = PR.rows.slice().sort(function (a, b) { return (a.C == null ? a.A : a.C) / (a.pagu || 1) - (b.C == null ? b.A : b.C) / (b.pagu || 1); });
+    var JA = jumlahProyeksi(PR.rows);
+    var baris = function (r, nama, kelas) {
+      var C = r.C, sl = C == null ? null : C - r.t2;
+      return "<tr" + (kelas ? ' class="' + kelas + '"' : "") + "><td>" + nama + "</td>" + td(e(rpL(r.pagu)), 1) + td(e(rpL(r.real)), 1) + td(e(rpL(r.laju)), 1) + td(e(rpL(r.A)), 1) +
+        td(e(rpL(r.os)), 1) + td("<strong>" + e(rpL(C)) + "</strong>", 1) + td(e(rpL(r.t2)), 1) + td(gapTeks(sl), 1) + td(C == null ? "–" : persen((C / (r.pagu || 1)) * 100), 1) + "</tr>";
+    };
+    var tabUnit = '<div class="wadah-tabel"><table class="tabel tabel-kecil tabel-rapat"><thead><tr><th scope="col" rowspan="2">Unit kerja</th><th scope="col" rowspan="2" class="angka">Pagu (Rp)</th>' +
+      '<th scope="col" rowspan="2" class="angka">SP2D ' + e(tl) + ' (Rp)</th><th scope="colgroup" colspan="2" class="kelompok">Laju sekarang</th><th scope="colgroup" colspan="2" class="kelompok">Semua kontrak dibayar</th>' +
+      '<th scope="col" rowspan="2" class="angka">Target tanpa RPATA (Rp)</th><th scope="col" rowspan="2" class="angka">Selisih target (Rp)</th><th scope="col" rowspan="2" class="angka">%</th></tr>' +
+      '<tr><th scope="col" class="angka">Per hari kerja (Rp)</th><th scope="col" class="angka">Proyeksi (Rp)</th><th scope="col" class="angka">OS kontrak (Rp)</th><th scope="col" class="angka">Proyeksi (Rp)</th></tr></thead><tbody>' +
+      urut.map(function (r) {
+        return baris(r, '<button type="button" class="tautan-sel" data-t-unit="' + e(r.unit) + '">' + e(I().unit(r.unit)) + "</button>", G.unit === r.unit ? "terpilih" : "");
+      }).join("") + baris(JA, "Jumlah", "jumlah") + "</tbody></table></div>" +
+      '<p class="catatan">% = proyeksi semua kontrak dibayar ÷ pagu, diurutkan dari yang terendah; selisih target = proyeksi semua kontrak dibayar − target tanpa RPATA. ' +
+      "Per hari kerja = kenaikan SP2D " + e(F().tanggal(PR.base).replace(/ \d{4}$/, "")) + "–" + e(tl) + " ÷ " + PR.n + " hari kerja (termasuk pembayaran non-kontrak). OS per unit dari data target serapan. Klik unit kerja untuk menyaring.</p>";
+
+    return judul + kart + grafik + '<div class="grid-dua">' + tabOs + aturan + "</div>" +
+      seksi("Proyeksi per unit kerja", tabUnit, { kanan: tombolCSV("t-proyeksi-unit") });
+  }
+
+  function pasangGrafikProyeksi(el, T, K, E) {
+    var wadah = el.querySelector('[data-grafik="proyeksi"]');
+    if (!wadah || !E.ok) return;
+    var G = STATE.target, PR = proyeksi(T, K, +G.laju || 10);
+    if (!PR || !PR.rem) return;
+    var J = jumlahProyeksi(G.unit ? PR.rows.filter(function (r) { return r.unit === G.unit; }) : PR.rows);
+    var P = J.pagu || 1, S = E.series, iAkhir = 0;
+    S.labels.forEach(function (d, i) { if (d <= PR.last) iAkhir = i; });
+    var n = S.labels.length, sisa = n - 1 - iAkhir;
+    var garisKe = function (v) { return S.labels.map(function (_, i) { return i < iAkhir ? null : ((J.real + (v - J.real) * (sisa ? (i - iAkhir) / sisa : 1)) / P) * 100; }); };
+    var rata = function (v) { return S.labels.map(function () { return (v / P) * 100; }); };
+    var seri = [{ nama: "Target tanpa RPATA", data: rata(E.t2), warna: "--info-fg", putus: true, tebal: 1.5 },
+      { nama: "Target RPATA", data: rata(E.t1), warna: "--export-ppt", putus: true, tebal: 1.5 }];
+    if (J.C != null) seri.push({ nama: "Semua kontrak dibayar", data: garisKe(J.C), warna: "--brand-mid", putus: true, tebal: 2.5 });
+    seri.push({ nama: "Proyeksi laju sekarang", data: garisKe(J.A), warna: "--bad-fg", putus: true, tebal: 2.5 });
+    seri.push({ nama: "Realisasi SP2D", data: S.real.map(function (v, i) { return i > iAkhir || v == null ? null : (v / P) * 100; }), warna: "--brand", tebal: 3 });
+    Monev.grafik.garis(wadah, {
+      label: S.labels.map(function (d) { return F().tanggal(d).replace(/ \d{4}$/, ""); }),
+      seri: seri, yMaks: 100, satuanY: "%", penanda: { indeks: iAkhir, teks: "data terakhir" }, tinggi: 280,
+      ringkasan: "Realisasi SP2D " + persen((J.real / P) * 100) + " per " + F().tanggal(PR.last) + "; proyeksi laju sekarang " + persen((J.A / P) * 100) +
+        (J.C != null ? ", semua kontrak dibayar " + persen((J.C / P) * 100) : "") + " pada " + F().tanggal(PR.end) + "."
+    });
+  }
+
+  function target(T, j, K) {
     var units = unitTarget(T), G = STATE.target;
     if (G.unit && !units.some(function (u) { return u.unit === G.unit; })) G.unit = "";
     var pilih = G.unit ? units.filter(function (u) { return u.unit === G.unit; }) : units;
@@ -1128,6 +1292,8 @@
       kartu("Target tanpa RPATA", pp(E.t2), "sisa " + rp(Math.max(0, E.t2 - E.lastReal))) +
       kartu("Butuh per hari (tanpa RPATA)", rp(E.needNow2), gapKet(E.gapNow2), { kelas: E.gapNow2 >= 0 ? "teks-ok" : "teks-bad" }) +
       "</section>";
+
+    html += seksiProyeksi(T, K, E, G);
 
     /* posisi per unit */
     var semua = units.map(function (u) { var x = mesinTarget(T, [u], s5); x.u = u; return x; }).filter(function (x) { return x.ok; });
@@ -1247,6 +1413,11 @@
     return hasil;
   }
 
+  function mesinTargetPilih(T, j) {
+    var units = unitTarget(T), G = STATE.target;
+    return mesinTarget(T, G.unit ? units.filter(function (u) { return u.unit === G.unit; }) : units, j && j.realisasi && j.realisasi.s5 ? j.realisasi.s5.rows : []);
+  }
+
   function pasangGrafikTarget(el, T, j) {
     var wadah = el.querySelector('[data-grafik="target"]');
     if (!wadah) return;
@@ -1317,6 +1488,21 @@
       var T = ctx.T, units = unitTarget(T), G = STATE.target, s5 = j && j.realisasi && j.realisasi.s5 ? j.realisasi.s5.rows : [];
       var E = mesinTarget(T, G.unit ? units.filter(function (u) { return u.unit === G.unit; }) : units, s5);
       if (!E.ok) return;
+      if (jenis === "t-proyeksi" || jenis === "t-proyeksi-unit") {
+        var PR = proyeksi(T, ctx.K, +G.laju || 10);
+        if (!PR) return;
+        var kol = ["Unit kerja", "Pagu (Rp)", "SP2D " + PR.last + " (Rp)", "Kenaikan SP2D " + PR.n + " hari kerja (Rp)", "Kenaikan pembayaran kontrak (Rp)", "SP2D non-kontrak (Rp)",
+          "Laju per hari kerja (Rp)", "Proyeksi laju sekarang (Rp)", "OS kontrak (Rp)", "Proyeksi semua kontrak dibayar (Rp)", "Target RPATA (Rp)", "Target tanpa RPATA (Rp)", "Sisa hari kerja"];
+        var br = function (r, nm) { return [nm, r.pagu, r.real, r.ds, r.dk == null ? "" : r.dk, r.non == null ? "" : r.non, Math.round(r.laju), Math.round(r.A), r.os, r.C == null ? "" : Math.round(r.C), r.t1, r.t2, PR.rem]; };
+        f("target-proyeksi-" + ta + ".csv", kol, PR.rows.map(function (r) { return br(r, I().unit(r.unit)); }).concat([br(jumlahProyeksi(PR.rows), "Jumlah")]));
+        return;
+      }
+      if (jenis === "t-os-selesai") {
+        if (!ctx.K) return;
+        var OS = osMenurutSelesai(ctx.K, G.unit ? I().unit(G.unit) : "", T.cfg.end);
+        f("target-os-tanggal-selesai-" + ta + ".csv", ["Tanggal selesai", "Kontrak", "OS (Rp)"], OS.kel.map(function (x) { return [x.label, x.n, x.os]; }).concat([["Jumlah", OS.n, OS.os]]));
+        return;
+      }
       if (jenis === "t-unit") {
         f("target-posisi-unit-" + ta + ".csv", ["Unit kerja", "Pagu (Rp)", "Realisasi SP2D (Rp)", "SP2D + OS (Rp)", "Target RPATA (Rp)", "Butuh/hari RPATA (Rp)", "GAP RPATA (Rp)",
           "Target tanpa RPATA (Rp)", "Butuh/hari tanpa RPATA (Rp)", "GAP tanpa RPATA (Rp)"],
@@ -1368,8 +1554,9 @@
         pasangGrafikHarian(el, ctx.indeks);
         muatHarian();
       } else if (tab === "target") {
-        el.innerHTML = target(ctx.T, ctx.j);
+        el.innerHTML = target(ctx.T, ctx.j, ctx.K);
         pasangGrafikTarget(el, ctx.T, ctx.j);
+        pasangGrafikProyeksi(el, ctx.T, ctx.K, mesinTargetPilih(ctx.T, ctx.j));
         halamanHari(el);
       }
       kembali();
@@ -1405,13 +1592,15 @@
         return true;
       });
     } else if (tab === "target") {
-      janji = Promise.all([muatOpsional("target.json", ta), muatOpsional("latest.json", ta).catch(function () { return null; })]).then(function (h) {
+      var muatK = Monev.menu.kontrak && Monev.menu.kontrak._muat ? Monev.menu.kontrak._muat(ta) : Promise.resolve(null);
+      janji = Promise.all([muatOpsional("target.json", ta), muatOpsional("latest.json", ta).catch(function () { return null; }),
+        muatK.catch(function () { return null; })]).then(function (h) {
         if (!h[0] || !h[0].units || !h[0].units.length) {
           el.innerHTML = Monev.data.tampil.kosong("Target serapan belum tersedia",
             "Target serapan per unit kerja diisi admin di halaman kerja (sheet TARGET_SERAPAN) lalu diterbitkan.", null);
           return false;
         }
-        ctx.T = h[0]; ctx.T.snaps = ctx.T.snaps || []; ctx.j = h[1];
+        ctx.T = h[0]; ctx.T.snaps = ctx.T.snaps || []; ctx.j = h[1]; ctx.K = h[2];
         return true;
       });
     } else if (tab === "rincian") {
@@ -1454,7 +1643,7 @@
         if (!t || !el.contains(t)) return;
         if (t.hasAttribute("data-segmen")) {
           var s = t.getAttribute("data-segmen"), v = t.getAttribute("data-nilai");
-          if (s === "mode") STATE.mode = v; else if (s === "bantuan") { STATE.rinci.bantuan = v; STATE.rinci.bantuanHal = 0; } else if (s === "jalur") { STATE.target.jalur = v; STATE.target.hariHal = null; }
+          if (s === "mode") STATE.mode = v; else if (s === "bantuan") { STATE.rinci.bantuan = v; STATE.rinci.bantuanHal = 0; } else if (s === "jalur") { STATE.target.jalur = v; STATE.target.hariHal = null; } else if (s === "laju") STATE.target.laju = v;
           var id = "seg-" + s + "-" + v; t.id = id; gambar(); var x = el.querySelector('[data-segmen="' + s + '"][data-nilai="' + v + '"]'); if (x) x.focus();
         } else if (t.hasAttribute("data-buka")) {
           var kunci = t.getAttribute("data-buka");
@@ -1517,6 +1706,9 @@
     /* untuk uji di luar peramban (bentuk data lama dan baru) */
     _model: model,
     _mesinTarget: mesinTarget,
+    _proyeksi: proyeksi,
+    _jumlahProyeksi: jumlahProyeksi,
+    _osMenurutSelesai: osMenurutSelesai,
     /* dipakai Beranda supaya angkanya sama dengan tab asal */
     _selisihUnit: selisihUnit,
     _barBaris: barBaris,

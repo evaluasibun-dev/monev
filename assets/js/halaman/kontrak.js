@@ -723,6 +723,8 @@
     saringUnit: function (unit) { FILTER.unit = unit || ""; FILTER.kegiatan = ""; FILTER.komoditas = ""; FILTER.sumber = ""; },
     /** Ringkasan untuk Beranda: rumus sama dengan tab Ringkasan (agg), Peringatan (bucket), dan Temuan (status "belum"). unit "" = semua. */
     _muat: muat,
+    /* histori pembayaran per unit (dua kunci nama digabung); dipakai Anggaran › Target serapan › Proyeksi */
+    _seriUnit: seriUnit,
     _ringkas: function (j, unit) {
       var batas = j.batas_peringatan_hari || 30;
       var rows = j.kontrak.filter(function (c) { return c.aktif && (!unit || c.unitBaku === unit); });

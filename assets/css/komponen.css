@@ -335,6 +335,9 @@
 .kotak-ekspor .baris-alat { margin-top: auto; }
 
 .meta-target { margin: 0; font-size: 13px; color: var(--ink-2); line-height: 1.6; }
+/* Target serapan › Proyeksi: daftar aturan penyusunan (mockup AnggaranProyeksi) */
+.daftar-aturan { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 13px; line-height: 1.6; color: var(--ink-2); }
+.daftar-aturan strong { color: var(--ink); }
 .wadah-grafik { min-height: 260px; }
 .kartu-angka .kartu-ket.teks-ok, .kartu-angka .kartu-ket.teks-bad { font-weight: 600; }
 .filter-bar .segmen { flex: none; }
