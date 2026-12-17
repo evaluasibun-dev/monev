@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-17T20:40:00+07:00",
+ "data_per": "2026-12-17T20:47:00+07:00",
  "hari_ini": "2026-12-17",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -40107,8 +40107,8 @@
   {
    "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
    "uraian": "Pengadaan Paket Penguatan Layanan Penyuluhan Dan Kapasitas Penyuluh Untuk Mendorong Penerapan Praktik Produksi Serta Sistem Pertanian Tangguh Dan Berkelanjutan - Pelatihan Penyuluh Kab. Sanggau",
-   "unit": "",
-   "satker": "",
+   "unit": "Direktorat Hilirisasi Hasil Perkebunan",
+   "satker": "Ditjenbun Pusat",
    "kegiatan": "FOLUR",
    "kode_keg": "5889",
    "kro": "238830.139.522191.01805EC.5889ABR",
@@ -40133,8 +40133,8 @@
   {
    "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
    "uraian": "Pengadaan Paket Penguatan Layanan Penyuluhan Dan Kapasitas Penyuluh Untuk Mendorong Penerapan Praktik Produksi Serta Sistem Pertanian Tangguh Dan Berkelanjutan - Pelatihan Penyuluh Kab. Aceh Tengah",
-   "unit": "",
-   "satker": "",
+   "unit": "Direktorat Hilirisasi Hasil Perkebunan",
+   "satker": "Ditjenbun Pusat",
    "kegiatan": "FOLUR",
    "kode_keg": "5889",
    "kro": "238830.139.522191.01805EC.5889ABR",
@@ -40211,18 +40211,6 @@
    "no": "EP-01KVZ6PHR9VDDBNKWVXW3B8QP4",
    "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
-   "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
-   "d": "BELUM SELESAI TERLAMBAT",
-   "tl": "Konfirmasi progres fisik/pembayaran termin"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
-   "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
-   "d": "BELUM SELESAI TERLAMBAT",
-   "tl": "Konfirmasi progres fisik/pembayaran termin"
   },
   {
    "k": "03. Melewati tanggal selesai",
@@ -41111,6 +41099,18 @@
    "no": "EP-01M8TT2AZWT8P4GGK7VEBH72SP",
    "d": "2 hari sejak 15/12/2026 | bayar 0%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
+  },
+  {
+   "k": "03. Melewati tanggal selesai",
+   "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
+   "d": "BELUM SELESAI TERLAMBAT",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
+  },
+  {
+   "k": "03. Melewati tanggal selesai",
+   "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
+   "d": "BELUM SELESAI TERLAMBAT",
+   "tl": "Konfirmasi progres fisik/pembayaran termin"
   },
   {
    "k": "07. Akun di KRO ≠ KODE COA",
