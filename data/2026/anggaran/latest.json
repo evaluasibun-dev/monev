@@ -32693,20 +32693,12 @@
   },
   "by_satker": [
    {
-    "KODE_SATKER": "",
-    "DESKRIPSI_SATKER": "",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 1601930588,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 1601930588
-   },
-   {
     "KODE_SATKER": "238830",
     "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
-    "jml_kontrak": 1063,
-    "nilai_kontrak": 3300449262383,
+    "jml_kontrak": 1065,
+    "nilai_kontrak": 3302051192971,
     "realisasi_kontrak": 1040783302034,
-    "sisa_kontrak": 2259665960349
+    "sisa_kontrak": 2261267890937
    },
    {
     "KODE_SATKER": "567338",
@@ -32841,10 +32833,10 @@
     "KODE_SATKER": "238830",
     "KDKEG": "5889",
     "KDKRO_SUFFIX": "ABR",
-    "jml_kontrak": 6,
-    "nilai_kontrak": 11828599998,
+    "jml_kontrak": 8,
+    "nilai_kontrak": 13430530586,
     "realisasi_kontrak": 3626309999,
-    "sisa_kontrak": 8202289999
+    "sisa_kontrak": 9804220587
    },
    {
     "KODE_SATKER": "238830",
@@ -33043,15 +33035,6 @@
     "nilai_kontrak": 155628928772,
     "realisasi_kontrak": 64379911722,
     "sisa_kontrak": 91249017050
-   },
-   {
-    "KODE_SATKER": "",
-    "KDKEG": "5889",
-    "KDKRO_SUFFIX": "ABR",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 1601930588,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 1601930588
    }
   ]
  },
@@ -33320,10 +33303,10 @@
      "blokir": 0,
      "real": 5522467124,
      "pct": 36.030542102876964,
-     "os": 8202289999,
-     "realOs": 13724757123,
-     "pct2": 89.54520294433752,
-     "sisa": 1602425877,
+     "os": 9804220587,
+     "realOs": 15326687711,
+     "pct2": 99.99676855818842,
+     "sisa": 495289,
      "kunci": "Direktorat Hilirisasi Hasil Perkebunan"
     },
     {
@@ -33357,15 +33340,14 @@
     "blokir": 14253000000,
     "real": 2380519945545,
     "pct": 39.245646448704555,
-    "os": 2843072241469,
-    "realOs": 5223592187014,
-    "pct2": 86.11700672679433,
-    "sisa": 827846579986,
+    "os": 2844674172057,
+    "realOs": 5225194117602,
+    "pct2": 86.14341642002529,
+    "sisa": 826244649398,
     "total": true
    },
    "notes": [
-    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 8.202.289.999,- dan realisasi termasuk pembayaran hibah Rp 1.414.920.000,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS.",
-    "Realisasi Outstanding (OS)  termasuk dana hibah luar negeri sebesar Rp 1.601.930.588,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS."
+    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 9.804.220.587,- dan realisasi termasuk pembayaran hibah Rp 1.414.920.000,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS."
    ]
   },
   "kontrak_aktif": 1538
