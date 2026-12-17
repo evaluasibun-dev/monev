@@ -16,7 +16,7 @@
     mode: "sp2d", unit: "", kegiatan: "", komoditas: "",
     rinci: { satker: "", kegiatan: "", kro: "", jenis: "", buka: {}, akunHal: 0, bantuan: "ro", bantuanHal: null, riwayatHal: null },
     harian: { a: "", b: "", ukur: "sp2d" },
-    target: { unit: "", jalur: "1", hariHal: null, laju: "10" }
+    target: { unit: "", hariHal: null, laju: "10" }
   };
 
   var JENIS = { "51": "Pegawai", "52": "Barang", "53": "Modal", "57": "Bansos/Banper" };
@@ -1269,7 +1269,6 @@
     var E = mesinTarget(T, pilih, s5), cfg = T.cfg;
     var html = '<div class="filter-bar" role="group" aria-label="Pilih unit kerja target">' +
       pilihan("f-target-unit", "Unit kerja", "t-unit", opsi("", "Semua unit kerja (Ditjen Perkebunan)", G.unit) + units.map(function (u) { return opsi(u.unit, I().unit(u.unit), G.unit); }).join("")) +
-      segmen("jalur", [["1", "RPATA"], ["2", "Tanpa RPATA"]], G.jalur, "Jalur target untuk tabel mingguan dan harian") +
       '<span class="sumber">' + tombolMasuk("Ubah target", true) + "</span></div>";
     if (!E.ok) {
       return html + Monev.data.tampil.kosong("Belum ada data realisasi harian",
@@ -1315,7 +1314,7 @@
       seksi("Posisi per unit kerja", tabUnit, { kanan: tombolCSV("t-unit"), kelas: "seksi-posisi-unit" }) + "</div>";
 
     /* mingguan dan harian */
-    var k = G.jalur, namaJalur = k === "1" ? "RPATA" : "tanpa RPATA";
+    var k = "1", namaJalur = k === "1" ? "RPATA" : "tanpa RPATA";
     var stMinggu = { selesai: '<span class="chip chip-neutral">Selesai</span>', berjalan: '<span class="chip chip-info">Berjalan</span>', akan: '<span class="chip chip-neutral">Akan datang</span>' };
     var tw = function (key) { return E.weeks.reduce(function (a, w) { return a + (w[key] || 0); }, 0); };
     var tabMinggu = '<div class="wadah-tabel"><table class="tabel tabel-kecil tabel-rapat"><thead><tr><th scope="col">Minggu</th><th scope="col" class="angka">Target minggu (Rp)</th>' +
@@ -1343,7 +1342,7 @@
       '<span aria-live="polite" data-hari-ket></span><button type="button" class="tombol tombol-sekunder tombol-kecil" data-hari-hal="1">Berikutnya ›</button></div>';
 
     html += '<div class="grid-dua">' +
-      seksi("Rekap mingguan", tabMinggu, { kanan: tombolCSV("t-minggu"), kelas: "seksi-minggu" }) +
+      seksi("Rekap mingguan (target " + namaJalur + ")", tabMinggu, { kanan: tombolCSV("t-minggu"), kelas: "seksi-minggu" }) +
       seksi("Kebutuhan serapan harian",
         '<p class="catatan">Kebutuhan harian = (target − realisasi s.d. kemarin) ÷ sisa hari. Kekurangan satu hari otomatis dibagi ke hari berikutnya. Realisasi harian = selisih data realisasi antartanggal; realisasi Sabtu, Minggu, dan hari libur ikut ke hari kerja sebelumnya; hari tanpa data ditandai "–".</p>' + tabHari,
         { kanan: tombolCSV("t-hari"), kelas: "seksi-hari" }) + "</div>";
@@ -1643,7 +1642,7 @@
         if (!t || !el.contains(t)) return;
         if (t.hasAttribute("data-segmen")) {
           var s = t.getAttribute("data-segmen"), v = t.getAttribute("data-nilai");
-          if (s === "mode") STATE.mode = v; else if (s === "bantuan") { STATE.rinci.bantuan = v; STATE.rinci.bantuanHal = 0; } else if (s === "jalur") { STATE.target.jalur = v; STATE.target.hariHal = null; } else if (s === "laju") STATE.target.laju = v;
+          if (s === "mode") STATE.mode = v; else if (s === "bantuan") { STATE.rinci.bantuan = v; STATE.rinci.bantuanHal = 0; } else if (s === "laju") STATE.target.laju = v;
           var id = "seg-" + s + "-" + v; t.id = id; gambar(); var x = el.querySelector('[data-segmen="' + s + '"][data-nilai="' + v + '"]'); if (x) x.focus();
         } else if (t.hasAttribute("data-buka")) {
           var kunci = t.getAttribute("data-buka");
