@@ -33083,7 +33083,7 @@
  "realisasi": {
   "unduh": {
    "KEG": "2026-12-16 17:00:09",
-   "KP": "2026-12-16 17:00:49",
+   "KP": "2026-12-17 08:10:54",
    "SATKER": "2026-12-16 17:00:00"
   },
   "s2": {
@@ -33255,12 +33255,12 @@
      "nama": "Sekretariat Direktorat Jenderal Perkebunan",
      "pagu": 47460456000,
      "blokir": 0,
-     "real": 44358467128,
-     "pct": 93.46405590371909,
+     "real": 44846351934,
+     "pct": 94.49203761126948,
      "os": 515172997,
-     "realOs": 44873640125,
-     "pct2": 94.54953430072396,
-     "sisa": 2586815875,
+     "realOs": 45361524931,
+     "pct2": 95.57751600827434,
+     "sisa": 2098931069,
      "kunci": "Sekretariat Direktorat Jenderal Perkebunan"
     },
     {
@@ -33315,12 +33315,12 @@
      "nama": "Direktorat Tanaman Semusim dan Tahunan",
      "pagu": 1685325294000,
      "blokir": 0,
-     "real": 659360691117,
-     "pct": 39.123645355850215,
+     "real": 666684072278,
+     "pct": 39.55818349439666,
      "os": 616412532466,
-     "realOs": 1275773223583,
-     "pct2": 75.69893053435653,
-     "sisa": 409552070417,
+     "realOs": 1283096604744,
+     "pct2": 76.13346867290298,
+     "sisa": 402228689256,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
@@ -33336,6 +33336,18 @@
      "kunci": "Direktorat Hilirisasi Hasil Perkebunan"
     },
     {
+     "nama": "Direktorat Perbenihan Perkebunan",
+     "pagu": 2630440887000,
+     "blokir": 11400669000,
+     "real": 824681863504,
+     "pct": 31.35146916167898,
+     "os": 1672051283146,
+     "realOs": 2496733146650,
+     "pct2": 94.91690761762402,
+     "sisa": 122307071350,
+     "kunci": "Direktorat Perbenihan Perkebunan"
+    },
+    {
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
      "pagu": 774540063000,
      "blokir": 2500000000,
@@ -33346,30 +33358,18 @@
      "pct2": 82.43341385156987,
      "sisa": 133560247421,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya"
-    },
-    {
-     "nama": "Direktorat Perbenihan Perkebunan",
-     "pagu": 2630440887000,
-     "blokir": 11400669000,
-     "real": 790327973883,
-     "pct": 30.045456554029,
-     "os": 1672051283146,
-     "realOs": 2462379257029,
-     "pct2": 93.61089500997404,
-     "sisa": 156660960971,
-     "kunci": "Direktorat Perbenihan Perkebunan"
     }
    ],
    "total": {
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 2206845742787,
-    "pct": 36.38242475150485,
+    "real": 2249010898375,
+    "pct": 37.07756649638211,
     "os": 2951436788680,
-    "realOs": 5158282531467,
-    "pct2": 85.04030091885478,
-    "sisa": 893156235533,
+    "realOs": 5200447687055,
+    "pct2": 85.73544266373204,
+    "sisa": 850991079945,
     "total": true
    },
    "notes": [
