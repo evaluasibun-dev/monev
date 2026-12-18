@@ -32761,9 +32761,9 @@
    {
     "KDKEG": "5888",
     "NAMA_KEGIATAN": "Bongkar Ratoon",
-    "jml_kontrak": 540,
-    "nilai_kontrak": 828136747605,
-    "realisasi_kontrak": 205265803373,
+    "jml_kontrak": 539,
+    "nilai_kontrak": 827938242605,
+    "realisasi_kontrak": 205067298373,
     "sisa_kontrak": 622870944232
    },
    {
@@ -32777,9 +32777,9 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 754,
-    "nilai_kontrak": 3201581015538,
-    "realisasi_kontrak": 1258769383282,
+    "jml_kontrak": 755,
+    "nilai_kontrak": 3201779520538,
+    "realisasi_kontrak": 1258967888282,
     "sisa_kontrak": 1942811632256
    }
   ],
@@ -32824,9 +32824,9 @@
     "KODE_SATKER": "238830",
     "KDKEG": "5888",
     "KDKRO_SUFFIX": "RAI",
-    "jml_kontrak": 486,
-    "nilai_kontrak": 776261080047,
-    "realisasi_kontrak": 188062029054,
+    "jml_kontrak": 485,
+    "nilai_kontrak": 776062575047,
+    "realisasi_kontrak": 187863524054,
     "sisa_kontrak": 588199050993
    },
    {
@@ -32842,18 +32842,18 @@
     "KODE_SATKER": "238830",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RAG",
-    "jml_kontrak": 362,
-    "nilai_kontrak": 2103202305584,
-    "realisasi_kontrak": 903208666825,
+    "jml_kontrak": 364,
+    "nilai_kontrak": 2103531010584,
+    "realisasi_kontrak": 903537371825,
     "sisa_kontrak": 1199993638759
    },
    {
     "KODE_SATKER": "238830",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RBK",
-    "jml_kontrak": 82,
-    "nilai_kontrak": 311927878368,
-    "realisasi_kontrak": 72266780805,
+    "jml_kontrak": 81,
+    "nilai_kontrak": 311797678368,
+    "realisasi_kontrak": 72136580805,
     "sisa_kontrak": 239661097563
    },
    {
