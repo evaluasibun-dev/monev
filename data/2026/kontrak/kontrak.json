@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-18T22:17:00+07:00",
+ "data_per": "2026-12-18T22:47:00+07:00",
  "hari_ini": "2026-12-18",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -25939,7 +25939,7 @@
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 512,771 Ha (Tahap 6) ABT",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Benih ABT (peremajaan)",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
@@ -25957,7 +25957,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -25965,7 +25965,7 @@
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 302,556 Ha (Tahap 4) ABT",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Benih ABT (peremajaan)",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
@@ -25983,7 +25983,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -26251,7 +26251,7 @@
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Perluasan Tanaman Kopi Arabika Kabupaten Bener Meriah 28 Ha ABT",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Benih ABT (perluasan)",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
@@ -26269,7 +26269,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -26381,7 +26381,7 @@
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 491,673 Ha (Tahap 8) ABT",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Benih ABT (peremajaan)",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
@@ -26399,7 +26399,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -26433,7 +26433,7 @@
    "uraian": "Benih Kopi Siap Tanam untuk Kegiatan Peremajaan Tanaman Kopi Arabika Kabupaten Bener Meriah 467 Ha (Tahap 5) ABT",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Benih ABT (peremajaan)",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kopi Arabika",
@@ -26451,7 +26451,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -27213,7 +27213,7 @@
    "uraian": "Benih Kakao Siap Tanam untuk Kegiatan Perluasan Tanaman Kakao Kabupaten Aceh Tamiang 30 Ha (Tahap 2) ABT",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Benih ABT (perluasan)",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kakao",
@@ -27231,7 +27231,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -27707,7 +27707,7 @@
    "uraian": "Benih Kakao Siap Tanam untuk Kegiatan Perluasan Tanaman Kakao Kabupaten Aceh Tengah 18 Ha ABT",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Benih ABT (perluasan)",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Kakao",
@@ -27725,7 +27725,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -29163,7 +29163,7 @@
    "uraian": "Sewa Peralatan Pembersihan dan Pembukaan Lahan. Kegiatan BBPPTP Medan TA.2026.",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "satker": "BBPPTP Medan",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Sewa Peralatan",
    "kode_keg": "5890",
    "kro": "567408.004.522141.01805EC.5890RAG",
    "komoditas": "",
@@ -29181,7 +29181,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -35377,7 +35377,7 @@
    "uraian": "Pengadaan Pekerjaan Pagar Kebun Koleksi BBPPTP Surabaya",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Kebun Koleksi",
    "kode_keg": "5890",
    "kro": "567338.098.522191.01805EC.5890RAG",
    "komoditas": "",
@@ -35395,7 +35395,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -35429,7 +35429,7 @@
    "uraian": "Pengadaan Pemasangan Pengaman Laboratorium Kultur Jaringan BBPPTP Surabaya",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pemeliharaan dan Operasional",
    "kode_keg": "5890",
    "kro": "567338.098.522191.01805EC.5890RAG",
    "komoditas": "",
@@ -35447,7 +35447,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -35871,7 +35871,7 @@
    "uraian": "Pengolahan Lahan Kebun Koleksi BBPPTP Surabaya",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Kebun Koleksi",
    "kode_keg": "5890",
    "kro": "567338.098.522191.01805EC.5890RAG",
    "komoditas": "",
@@ -35889,7 +35889,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -35949,7 +35949,7 @@
    "uraian": "Pengadaan Bahan Keramik Pendukung Kegiatan Fasilitas Pendukung Nursery Batang",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Fasilitas Pendukung Nursery",
    "kode_keg": "5890",
    "kro": "567338.098.521211.01805EC.5890RAG",
    "komoditas": "",
@@ -35967,7 +35967,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36027,7 +36027,7 @@
    "uraian": "Pengadaan Pekerjaan Pengamanan Pagar BBPPTP Surabaya",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pemeliharaan dan Operasional",
    "kode_keg": "5890",
    "kro": "567338.098.522191.01805EC.5890RAG",
    "komoditas": "",
@@ -36045,7 +36045,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36287,7 +36287,7 @@
    "uraian": "Pemeliharaan Genset kantor BBPPTP Surabaya",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pemeliharaan dan Operasional",
    "kode_keg": "1780",
    "kro": "567338.098.523121.01805WA.1780EBA",
    "komoditas": "",
@@ -36305,7 +36305,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36313,7 +36313,7 @@
    "uraian": "Pengadaan Listrik, Genset, dan Alat Pertanian Kecil Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36331,7 +36331,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36339,7 +36339,7 @@
    "uraian": "Pengadaan Gerobak dan Pompa Air Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36357,7 +36357,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36417,7 +36417,7 @@
    "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Muna Barat(18 Ha) untuk pemerintah daerah Kabupaten Muna Barat",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36435,7 +36435,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36443,7 +36443,7 @@
    "uraian": "Pengadaan Pompa Air Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36461,7 +36461,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36625,7 +36625,7 @@
    "uraian": "Pengadaan Nutrisi dan Pestisida Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36643,7 +36643,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36651,7 +36651,7 @@
    "uraian": "Pengadaan Bahan Pagar Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36669,7 +36669,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36703,7 +36703,7 @@
    "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga dan di Kebun Induk Tanaman Kelapa Kabupaten Maros (5 Ha) untuk pemerintah daerah Kabupaten Maros",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36721,7 +36721,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36729,7 +36729,7 @@
    "uraian": "Pengadaan Ajir dan Bahan Pagar Kebun Induk Tanaman Kelapa di Kabupaten Muna Barat (18 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36747,7 +36747,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36755,7 +36755,7 @@
    "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Muna Barat (18 Ha) tahap 2 untuk pemerintah daerah Kabupaten Muna Barat",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36773,7 +36773,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36781,7 +36781,7 @@
    "uraian": "Pengadaan Pompa Air Kebun Induk Tanaman Kelapa di Wesalo Kabupaten Kolaka Timur (4 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36799,7 +36799,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36807,7 +36807,7 @@
    "uraian": "Pengadaan Pompa Air Kebun Induk Tanaman Kelapa di Solewatu Kabupaten Kolaka Timur (4 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36825,7 +36825,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36833,7 +36833,7 @@
    "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa di Wesalo Kabupaten Kolaka Timur (4 Ha) untuk pemerintah daerah Kabupaten Kolaka Timur",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36851,7 +36851,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36859,7 +36859,7 @@
    "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa di Solewatu Kabupaten Kolaka Timur (4 Ha)untuk pemerintah daerah Kabupaten Kolaka Timur",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36877,7 +36877,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36885,7 +36885,7 @@
    "uraian": "Pengadaan Bahan Pagar Kebun Induk Tanaman Kelapa di Wesalo Kabupaten Kolaka Timur (4 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36903,7 +36903,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36911,7 +36911,7 @@
    "uraian": "Pengadaan Bahan Pagar Kebun Induk Tanaman Kelapa di Solewatu Kabupaten Kolaka Timur (4 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36929,7 +36929,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36937,7 +36937,7 @@
    "uraian": "Pengadaan gedung dan bangunan berupa pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Konawe Selatan (4 Ha) untuk pemerintah daerah Kabupaten Konawe Selatan",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526113.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36955,7 +36955,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36963,7 +36963,7 @@
    "uraian": "Pengadaan Peralatan dan Mesin berupa APK, Gerobak Dorong, Pompa Air dan Instalasinya, Generator, Instalasi listrik di Kebun Induk Tanaman Kelapa Kabupaten Konawe Selatan (4 Ha) untuk pemerintah daerah Kabupaten Konawe Selatan",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526112.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -36981,7 +36981,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -36989,7 +36989,7 @@
    "uraian": "Pengadaan Bahan Pagar pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Konawe Utara (4 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -37007,7 +37007,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -37015,7 +37015,7 @@
    "uraian": "Pengadaan Bahan Pagar pondok jaga di Kebun Induk Tanaman Kelapa Kabupaten Konawe Selatan (4 Ha)",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "satker": "BBPPTP Surabaya",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pembangunan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567338.098.526115.01805EC.5890RBK",
    "komoditas": "Kelapa",
@@ -37033,7 +37033,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -40135,7 +40135,7 @@
    "uraian": "Pengadaan Belanja Bahan Layanan Penyediaan dan Pengujian Agens Pengendali Hayati Tahun 2026 (PNBP).",
    "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
    "satker": "BPTP Pontianak",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Layanan Pengujian APH (PNBP)",
    "kode_keg": "1779",
    "kro": "567521.042.521211.01805EC.1779BAA",
    "komoditas": "",
@@ -40153,7 +40153,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   }
  ],
@@ -41093,210 +41093,6 @@
    "no": "4333/PL.030/E.4/09/2026",
    "d": "KRO: 238830.139.526112.01805EC.1777RAI | COA: 526112,526115",
    "tl": "Periksa kembali KRO / akun kontrak"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "07/SABPLU/SPK/PL.040E.8/11/2026",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M4YPSDSM2FBFW59Y1C5CCGDV",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M4ZF6K16484V8QQ4BKQEH6AN",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M6Q0TC580213V6PSRESK08Y5",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M6PXZMPNPH7XTCF9T1RFABKB",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M7521ZTJ4NQ6YNHZSSZ7D1FT",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M7P9XH1X6N7JKDNYBZXW55BW",
-   "d": "Kode keg: 1780",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M883RZF4D0J5VRJ4X3JEKMCK",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M884D8FS3X9ZDTTA1WEWTJCZ",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8DVT948Y9VGWKQC4X9SPP5W",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8G29695HJ4NCT016V9P4BYP",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8KGX0DCM9NPKVH4YKB6D5VB",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8KHWQZAV891E36TG4M64YS3",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8MX8FSYGRGC45NKQPFVP5YP",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8Q9QEPH39CHND38JF8FNQK1",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M94GG28XH5Y9NW6A8099X6MY",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M96YVZNQAH1GH3S3NG9HCZHP",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M971AVNDDCECM6V5MXMA4QEV",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M972E0JDZNZ8VDZ4YRBAHQ8F",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M972TD50QXCQHFT0ZPWKAXE6",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M978RW04KAG9C1ATDB5VQCPJ",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M9799014CH873P34JZGX6BRF",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M99J61Z61VZYAY79Z9SW8FTY",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M99K2EPF7VB0RNZH2YB0YK9C",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M9ES8PSCQSMZEWRAX2SC0545",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M9ESD28ZHCTJ1S0HBZHNB0V4",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M6ZS5CN0ZCETR4V36VBAHN69",
-   "d": "Kode keg: 1779",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M88S6B7M21BEFAPN22Q0AH8D",
-   "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M89BKC28CVE7SVP0YZXEZ7R0",
-   "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8EASC68JAXP5N8H2RMGY53E",
-   "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8H3CAAGZPNFBY85HH29FCD6",
-   "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8JTAPGBETZ43ZFJN1019KJD",
-   "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8NB61TVGF2P760BFDD039NQ",
-   "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "EP-01M8X5H29XZEYZS1JHQQM153VF",
-   "d": "Kode keg: 5888",
-   "tl": "Isi nama kegiatan"
   },
   {
    "k": "09. Volume/satuan kosong (akun bantuan)",
