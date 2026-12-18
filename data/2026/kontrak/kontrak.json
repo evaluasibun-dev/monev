@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-18T21:39:00+07:00",
+ "data_per": "2026-12-18T22:07:00+07:00",
  "hari_ini": "2026-12-18",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -2262,7 +2262,7 @@
    "nilai": 1416329039,
    "bayar": 0,
    "sisa": 1416329039,
-   "volume": 148593,
+   "volume": 148.593,
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
@@ -42956,9 +42956,27 @@
   },
   {
    "k": "14. Isian berbeda dengan uraian kontrak",
+   "no": "EP-01KMPNHVQ0N1K43NTMTAX4JDKP",
+   "d": "Kab/Kota: isian \"Pohuwato\", uraian \"Pohuwato, Gorontalo\" (belum diisi: Gorontalo)",
+   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
+  },
+  {
+   "k": "14. Isian berbeda dengan uraian kontrak",
+   "no": "EP-01KRXAN3WD1F39EAA88SCR9XWM",
+   "d": "Kab/Kota: isian \"Banyuasin\", uraian \"Banyuasin, Bengkulu Utara\" (belum diisi: Bengkulu Utara)",
+   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
+  },
+  {
+   "k": "14. Isian berbeda dengan uraian kontrak",
    "no": "EP-01KG5X5KCX1J1MKED0BKKY39HW",
    "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\"",
-   "tl": "Cek dokumen kontrak: perbaiki isian atau uraian di MyIntress/SAKTI"
+   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
+  },
+  {
+   "k": "14. Isian berbeda dengan uraian kontrak",
+   "no": "EP-01KG5X826P5GFGQXPCCABRK42F",
+   "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\" (kontrak sudah diverifikasi)",
+   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
   }
  ],
  "histori": {
