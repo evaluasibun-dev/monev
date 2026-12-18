@@ -1,10 +1,10 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-18T19:22:00+07:00",
+ "data_per": "2026-12-18T20:51:00+07:00",
  "sumber": {
-  "myintress_unduh": "2026-12-18T19:22:00+07:00",
-  "kontrak_per": "2026-12-18T19:24:00+07:00",
+  "myintress_unduh": "2026-12-18T20:51:00+07:00",
+  "kontrak_per": "2026-12-18T20:51:00+07:00",
   "fa16_per": "2026-12-18"
  },
  "tanggal": "2026-12-18",
@@ -32687,9 +32687,9 @@
   "summary": {
    "jml_kontrak": 1538,
    "nilai_kontrak": 4223022320296,
-   "realisasi_kontrak": 1511886737752,
-   "sisa_kontrak": 2711135582544,
-   "pct_realisasi": 35.8
+   "realisasi_kontrak": 1569918757781,
+   "sisa_kontrak": 2653103562515,
+   "pct_realisasi": 37.18
   },
   "by_satker": [
    {
@@ -32697,8 +32697,8 @@
     "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
     "jml_kontrak": 1065,
     "nilai_kontrak": 3302040647095,
-    "realisasi_kontrak": 1166864174223,
-    "sisa_kontrak": 2135176472872
+    "realisasi_kontrak": 1224896194252,
+    "sisa_kontrak": 2077144452843
    },
    {
     "KODE_SATKER": "567338",
@@ -32755,16 +32755,16 @@
     "NAMA_KEGIATAN": "Fasilitasi Satuan Pengamanan dan Pengemudi, Penjaga Kebun dan Tenaga Adm, dll non P3K",
     "jml_kontrak": 46,
     "nilai_kontrak": 9056496864,
-    "realisasi_kontrak": 8426305211,
-    "sisa_kontrak": 630191653
+    "realisasi_kontrak": 8697087427,
+    "sisa_kontrak": 359409437
    },
    {
     "KDKEG": "5888",
     "NAMA_KEGIATAN": "Bongkar Ratoon",
     "jml_kontrak": 540,
     "nilai_kontrak": 828136747605,
-    "realisasi_kontrak": 198812565560,
-    "sisa_kontrak": 629324182045
+    "realisasi_kontrak": 205265803373,
+    "sisa_kontrak": 622870944232
    },
    {
     "KDKEG": "5889",
@@ -32779,8 +32779,8 @@
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
     "jml_kontrak": 754,
     "nilai_kontrak": 3201581015538,
-    "realisasi_kontrak": 1207461383282,
-    "sisa_kontrak": 1994119632256
+    "realisasi_kontrak": 1258769383282,
+    "sisa_kontrak": 1942811632256
    }
   ],
   "by_seg5": [
@@ -32817,8 +32817,8 @@
     "KDKRO_SUFFIX": "EBA",
     "jml_kontrak": 20,
     "nilai_kontrak": 6564020666,
-    "realisasi_kontrak": 6205526857,
-    "sisa_kontrak": 358493809
+    "realisasi_kontrak": 6476309073,
+    "sisa_kontrak": 87711593
    },
    {
     "KODE_SATKER": "238830",
@@ -32826,8 +32826,8 @@
     "KDKRO_SUFFIX": "RAI",
     "jml_kontrak": 486,
     "nilai_kontrak": 776261080047,
-    "realisasi_kontrak": 181608791241,
-    "sisa_kontrak": 594652288806
+    "realisasi_kontrak": 188062029054,
+    "sisa_kontrak": 588199050993
    },
    {
     "KODE_SATKER": "238830",
@@ -32844,8 +32844,8 @@
     "KDKRO_SUFFIX": "RAG",
     "jml_kontrak": 363,
     "nilai_kontrak": 2108847205584,
-    "realisasi_kontrak": 851900666825,
-    "sisa_kontrak": 1256946538759
+    "realisasi_kontrak": 903208666825,
+    "sisa_kontrak": 1205638538759
    },
    {
     "KODE_SATKER": "238830",
@@ -33052,11 +33052,11 @@
   "kegiatan_count": 6,
   "akun_count": 52,
   "kontrak_count": 1538,
-  "kontrak_sisa_total": 2711135582544
+  "kontrak_sisa_total": 2653103562515
  },
  "realisasi": {
   "unduh": {
-   "KEG": "2026-12-18 19:22:28",
+   "KEG": "2026-12-18 20:51:17",
    "KP": "2026-12-18 19:23:49",
    "SATKER": "2026-12-18 19:23:26"
   },
@@ -33074,14 +33074,14 @@
     "5890": 0
    },
    "real": 2629890977663,
-   "os": 2711135582544,
-   "realOs": 5341026560207,
+   "os": 2653103562515,
+   "realOs": 5282994540178,
    "blokir": 14253000000,
    "pctReal": 43.35681862324014,
-   "pctOs": 44.69623064748783,
-   "pctRealOs": 88.05304927072797,
-   "sisa": 710412206793,
-   "pctSisa": 11.946950729272032,
+   "pctOs": 43.739505145135084,
+   "pctRealOs": 87.09632376837521,
+   "sisa": 768444226822,
+   "pctSisa": 12.903676231624786,
    "jenis": [
     {
      "nama": "Belanja Pegawai",
@@ -33138,10 +33138,10 @@
      "blokir": 62000000,
      "real": 88494985812,
      "pct": 97.26976205379955,
-     "os": 630191653,
-     "realOs": 89125177465,
-     "pct2": 97.96244075839672,
-     "sisa": 1791749535,
+     "os": 359409437,
+     "realOs": 88854395249,
+     "pct2": 97.66480896065084,
+     "sisa": 2062531751,
      "kode": "1780",
      "kunci": "1780"
     },
@@ -33164,10 +33164,10 @@
      "blokir": 0,
      "real": 947607029382,
      "pct": 47.99978186206076,
-     "os": 629324182045,
-     "realOs": 1576931211427,
-     "pct2": 79.87736668578263,
-     "sisa": 397259071573,
+     "os": 622870944232,
+     "realOs": 1570477973614,
+     "pct2": 79.55048645196882,
+     "sisa": 403712309386,
      "kode": "5888",
      "kunci": "5888"
     },
@@ -33177,10 +33177,10 @@
      "blokir": 14191000000,
      "real": 1328291299584,
      "pct": 37.65237234260302,
-     "os": 1994119632256,
-     "realOs": 3322410931840,
-     "pct2": 94.17862897991779,
-     "sisa": 191173921160,
+     "os": 1942811632256,
+     "realOs": 3271102931840,
+     "pct2": 92.72422818638756,
+     "sisa": 242481921160,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -33204,10 +33204,10 @@
     "blokir": 14253000000,
     "real": 2629890977663,
     "pct": 43.35681862324014,
-    "os": 2711135582544,
-    "realOs": 5341026560207,
-    "pct2": 88.05304927072797,
-    "sisa": 710412206793,
+    "os": 2653103562515,
+    "realOs": 5282994540178,
+    "pct2": 87.09632376837521,
+    "sisa": 768444226822,
     "total": true
    }
   },
@@ -33231,10 +33231,10 @@
      "blokir": 0,
      "real": 46011393672,
      "pct": 96.94680066285078,
-     "os": 358493809,
-     "realOs": 46369887481,
-     "pct2": 97.70215330632305,
-     "sisa": 1090568519,
+     "os": 87711593,
+     "realOs": 46099105265,
+     "pct2": 97.13161050327878,
+     "sisa": 1361350735,
      "kunci": "Sekretariat Direktorat Jenderal Perkebunan"
     },
     {
@@ -33291,10 +33291,10 @@
      "blokir": 0,
      "real": 733005166717,
      "pct": 43.49339378733611,
-     "os": 594652288806,
-     "realOs": 1327657455523,
-     "pct2": 78.77751910860479,
-     "sisa": 357667838477,
+     "os": 588199050993,
+     "realOs": 1321204217710,
+     "pct2": 78.39461155740537,
+     "sisa": 364121076290,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
@@ -33303,10 +33303,10 @@
      "blokir": 11400669000,
      "real": 1023392495514,
      "pct": 38.9057401202873,
-     "os": 1490962736322,
-     "realOs": 2514355231836,
-     "pct2": 95.58683657413816,
-     "sisa": 104684986164,
+     "os": 1439654736322,
+     "realOs": 2463047231836,
+     "pct2": 93.63628903461459,
+     "sisa": 155992986164,
      "kunci": "Direktorat Perbenihan Perkebunan"
     },
     {
@@ -33340,10 +33340,10 @@
     "blokir": 14253000000,
     "real": 2629890977663,
     "pct": 43.35681862324014,
-    "os": 2711135582544,
-    "realOs": 5341026560207,
-    "pct2": 88.05304927072797,
-    "sisa": 710412206793,
+    "os": 2653103562515,
+    "realOs": 5282994540178,
+    "pct2": 87.09632376837521,
+    "sisa": 768444226822,
     "total": true
    },
    "notes": [
