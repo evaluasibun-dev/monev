@@ -4,22 +4,22 @@
  "data_per": "2026-12-18T08:47:00+07:00",
  "sumber": {
   "myintress_unduh": "2026-12-18T08:47:00+07:00",
-  "kontrak_per": "2026-12-17T20:33:00+07:00",
-  "fa16_per": "2026-12-17"
+  "kontrak_per": "2026-12-18T08:45:00+07:00",
+  "fa16_per": "2026-12-18"
  },
- "tanggal": "2026-12-17",
+ "tanggal": "2026-12-18",
  "ref_keg": "REF_KEGIATAN",
  "total": {
   "pagu": 6036607962000,
-  "real": 2376621519320,
-  "pct": 39.37
+  "real": 2379578081740,
+  "pct": 39.42
  },
  "satker": [
   {
    "KODE_SATKER": "238830",
    "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
    "pagu": 4571523142000,
-   "real": 1743769666278
+   "real": 1746726228698
   },
   {
    "KODE_SATKER": "567338",
@@ -63,13 +63,13 @@
    "KDKEG": "1780",
    "NAMA_KEGIATAN": "Dukungan Manajemen dan Dukungan Teknis Lainnya Ditjen Perkebunan",
    "pagu": 90916927000,
-   "real": 88056405478
+   "real": 88213084666
   },
   {
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 1974190283000,
-   "real": 894276667090
+   "real": 897074610322
   },
   {
    "KDKEG": "5889",
@@ -81,7 +81,7 @@
    "KDKEG": "5890",
    "NAMA_KEGIATAN": "Penguatan Perbenihan Tanaman Perkebunan",
    "pagu": 3513584853000,
-   "real": 1148833804134
+   "real": 1148835744134
   }
  ],
  "kro": [
@@ -139,7 +139,7 @@
    "S05": "1780EBA",
    "NAMA_KRO": "Layanan Dukungan Manajemen Internal",
    "pagu": 90266139000,
-   "real": 87412368502
+   "real": 87569047690
   },
   {
    "KDKEG": "1780",
@@ -179,7 +179,7 @@
    "S05": "5888RAI",
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "pagu": 1967636420000,
-   "real": 890509771185
+   "real": 893307714417
   },
   {
    "KDKEG": "5889",
@@ -251,7 +251,7 @@
    "S05": "5890RAG",
    "NAMA_KRO": "Sarana Bidang Pertanian, Kehutanan dan Lingkungan Hidup",
    "pagu": 3141062030000,
-   "real": 1066311935288
+   "real": 1066313875288
   },
   {
    "KDKEG": "5890",
@@ -377,7 +377,7 @@
    "NAMA_KRO": "Layanan Dukungan Manajemen Internal",
    "NAMA_RO": "Layanan Perkantoran",
    "pagu": 87887922000,
-   "real": 85187639797
+   "real": 85344318985
   },
   {
    "KDKEG": "1780",
@@ -521,7 +521,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Tebu",
    "pagu": 1067924792000,
-   "real": 474335368109
+   "real": 477133311341
   },
   {
    "KDKEG": "5888",
@@ -647,7 +647,7 @@
    "NAMA_KRO": "Sarana Bidang Pertanian, Kehutanan dan Lingkungan Hidup",
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "pagu": 3141062030000,
-   "real": 1066311935288
+   "real": 1066313875288
   },
   {
    "KDKEG": "5890",
@@ -965,7 +965,7 @@
    "NAMA_RO": "Layanan Perkantoran",
    "NAMA_KOMPONEN": "Operasional dan Pemeliharaan Kantor",
    "pagu": 23960169000,
-   "real": 21807256901
+   "real": 21963936089
   },
   {
    "KDKEG": "1780",
@@ -1235,7 +1235,7 @@
    "NAMA_RO": "Kawasan Tebu",
    "NAMA_KOMPONEN": "Bongkar Ratoon",
    "pagu": 841135432000,
-   "real": 367485909422
+   "real": 370283852654
   },
   {
    "KDKEG": "5888",
@@ -1555,7 +1555,7 @@
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "NAMA_KOMPONEN": "Pengawalan dan Pendampingan Kegiatan",
    "pagu": 96877635000,
-   "real": 65970142300
+   "real": 65972082300
   },
   {
    "KDKEG": "5890",
@@ -1763,7 +1763,7 @@
    "S03": "521111",
    "NAMA_AKUN": "Belanja Keperluan Perkantoran",
    "pagu": 7169771000,
-   "real": 6309978050
+   "real": 6466657238
   },
   {
    "S03": "521114",
@@ -1889,7 +1889,7 @@
    "S03": "524111",
    "NAMA_AKUN": "Belanja Perjalanan Dinas Biasa",
    "pagu": 127491984000,
-   "real": 104147432710
+   "real": 104149372710
   },
   {
    "S03": "524113",
@@ -1937,7 +1937,7 @@
    "S03": "526115",
    "NAMA_AKUN": "Belanja Barang Fisik Lainnya Untuk Diserahkan Kepada Masyarakat/Pemda",
    "pagu": 1172734458000,
-   "real": 287576616491
+   "real": 290374559723
   },
   {
    "S03": "526312",
@@ -1975,7 +1975,7 @@
    "KDKEG": "1780",
    "NAMA_KEGIATAN": "Dukungan Manajemen dan Dukungan Teknis Lainnya Ditjen Perkebunan",
    "pagu": 47460456000,
-   "real": 45595587281
+   "real": 45752266469
   },
   {
    "KODE_SATKER": "238830",
@@ -1983,7 +1983,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 1685325294000,
-   "real": 704298897175
+   "real": 707096840407
   },
   {
    "KODE_SATKER": "238830",
@@ -1999,7 +1999,7 @@
    "KDKEG": "5890",
    "NAMA_KEGIATAN": "Penguatan Perbenihan Tanaman Perkebunan",
    "pagu": 2619040218000,
-   "real": 851691056690
+   "real": 851692996690
   },
   {
    "KODE_SATKER": "567338",
@@ -2255,7 +2255,7 @@
    "NAMA_KRO": "Layanan Dukungan Manajemen Internal",
    "NAMA_RO": "Layanan Perkantoran",
    "pagu": 45397092000,
-   "real": 43598192975
+   "real": 43754872163
   },
   {
    "KODE_SATKER": "238830",
@@ -2398,7 +2398,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Tebu",
    "pagu": 1067924792000,
-   "real": 474335368109
+   "real": 477133311341
   },
   {
    "KODE_SATKER": "238830",
@@ -2530,7 +2530,7 @@
    "NAMA_KRO": "Sarana Bidang Pertanian, Kehutanan dan Lingkungan Hidup",
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "pagu": 2254168807000,
-   "real": 772104146679
+   "real": 772106086679
   },
   {
    "KODE_SATKER": "238830",
@@ -3566,7 +3566,7 @@
    "NAMA_RO": "Layanan Perkantoran",
    "NAMA_KOMPONEN": "Operasional dan Pemeliharaan Kantor",
    "pagu": 13999296000,
-   "real": 12487662040
+   "real": 12644341228
   },
   {
    "KODE_SATKER": "238830",
@@ -3819,7 +3819,7 @@
    "NAMA_RO": "Kawasan Tebu",
    "NAMA_KOMPONEN": "Bongkar Ratoon",
    "pagu": 841135432000,
-   "real": 367485909422
+   "real": 370283852654
   },
   {
    "KODE_SATKER": "238830",
@@ -4116,7 +4116,7 @@
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "NAMA_KOMPONEN": "Pengawalan dan Pendampingan Kegiatan",
    "pagu": 66973620000,
-   "real": 43963429379
+   "real": 43965369379
   },
   {
    "KODE_SATKER": "238830",
@@ -8193,7 +8193,7 @@
    "S15": "0A",
    "NAMA_SUBKOMPONEN": "Pertemuan. Jamuan Delegasi, MisiTamu",
    "pagu": 288800000,
-   "real": 238040352
+   "real": 288013852
   },
   {
    "KODE_SATKER": "238830",
@@ -8259,7 +8259,7 @@
    "S15": "0G",
    "NAMA_SUBKOMPONEN": "Operasional Perkantoran dan Pimpinan",
    "pagu": 3606522000,
-   "real": 3009418840
+   "real": 3116124528
   },
   {
    "KODE_SATKER": "238830",
@@ -11323,7 +11323,7 @@
    "S15": "BC",
    "NAMA_SUBKOMPONEN": "Bongkar Ratoon Kab. Mojokerto 1058,5 Ha",
    "pagu": 14776660000,
-   "real": 11868148055
+   "real": 14666091287
   },
   {
    "KODE_SATKER": "238830",
@@ -19212,7 +19212,7 @@
    "S15": "BX",
    "NAMA_SUBKOMPONEN": "Monitoring dan Evaluasi Program Perbenihan dalam mendukung Hilirisasi",
    "pagu": 15089110000,
-   "real": 10572859545
+   "real": 10574799545
   },
   {
    "KODE_SATKER": "238830",
@@ -28865,7 +28865,7 @@
   {
    "S06": "A000000001",
    "pagu": 6035426523000,
-   "real": 2375659995746
+   "real": 2378616558166
   },
   {
    "S06": "D000000001",
@@ -28877,7 +28877,7 @@
   {
    "S08": "1",
    "pagu": 4571523142000,
-   "real": 1743769666278
+   "real": 1746726228698
   },
   {
    "S08": "2",
@@ -29052,7 +29052,7 @@
    "KDKEG": "1780",
    "NAMA_KEGIATAN": "Dukungan Manajemen dan Dukungan Teknis Lainnya Ditjen Perkebunan",
    "pagu": 7169771000,
-   "real": 6309978050
+   "real": 6466657238
   },
   {
    "S03": "521114",
@@ -29476,7 +29476,7 @@
    "KDKEG": "5890",
    "NAMA_KEGIATAN": "Penguatan Perbenihan Tanaman Perkebunan",
    "pagu": 75922028000,
-   "real": 59871616543
+   "real": 59873556543
   },
   {
    "S03": "524113",
@@ -29652,7 +29652,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 930178323000,
-   "real": 196386783816
+   "real": 199184727048
   },
   {
    "S03": "526115",
@@ -29854,7 +29854,7 @@
    "NAMA_AKUN": "Belanja Keperluan Perkantoran",
    "KDKEG": "1780",
    "pagu": 5898418000,
-   "real": 5114550825
+   "real": 5271230013
   },
   {
    "KODE_SATKER": "238830",
@@ -30198,7 +30198,7 @@
    "NAMA_AKUN": "Belanja Perjalanan Dinas Biasa",
    "KDKEG": "5890",
    "pagu": 52161263000,
-   "real": 42363471066
+   "real": 42365411066
   },
   {
    "KODE_SATKER": "238830",
@@ -30366,7 +30366,7 @@
    "NAMA_AKUN": "Belanja Barang Fisik Lainnya Untuk Diserahkan Kepada Masyarakat/Pemda",
    "KDKEG": "5888",
    "pagu": 874391630000,
-   "real": 179183009497
+   "real": 181980952729
   },
   {
    "KODE_SATKER": "238830",
@@ -32248,7 +32248,7 @@
    "S05": "5888RAI",
    "S13": "004",
    "pagu": 583819983000,
-   "real": 138872601568
+   "real": 141670544800
   },
   {
    "KODE_SATKER": "238830",
@@ -32687,9 +32687,9 @@
   "summary": {
    "jml_kontrak": 1538,
    "nilai_kontrak": 4223032866172,
-   "realisasi_kontrak": 1378358694115,
-   "sisa_kontrak": 2844674172057,
-   "pct_realisasi": 32.64
+   "realisasi_kontrak": 1381313316535,
+   "sisa_kontrak": 2841719549637,
+   "pct_realisasi": 32.71
   },
   "by_satker": [
    {
@@ -32697,8 +32697,8 @@
     "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
     "jml_kontrak": 1065,
     "nilai_kontrak": 3302051192971,
-    "realisasi_kontrak": 1040783302034,
-    "sisa_kontrak": 2261267890937
+    "realisasi_kontrak": 1043737924454,
+    "sisa_kontrak": 2258313268517
    },
    {
     "KODE_SATKER": "567338",
@@ -32755,16 +32755,16 @@
     "NAMA_KEGIATAN": "Fasilitasi Satuan Pengamanan dan Pengemudi, Penjaga Kebun dan Tenaga Adm, dll non P3K",
     "jml_kontrak": 46,
     "nilai_kontrak": 9056496864,
-    "realisasi_kontrak": 8269626023,
-    "sisa_kontrak": 786870841
+    "realisasi_kontrak": 8426305211,
+    "sisa_kontrak": 630191653
    },
    {
     "KDKEG": "5888",
     "NAMA_KEGIATAN": "Bongkar Ratoon",
     "jml_kontrak": 540,
     "nilai_kontrak": 828147293481,
-    "realisasi_kontrak": 192723803816,
-    "sisa_kontrak": 635423489665
+    "realisasi_kontrak": 195521747048,
+    "sisa_kontrak": 632625546433
    },
    {
     "KDKEG": "5889",
@@ -32817,8 +32817,8 @@
     "KDKRO_SUFFIX": "EBA",
     "jml_kontrak": 20,
     "nilai_kontrak": 6564020666,
-    "realisasi_kontrak": 6048847669,
-    "sisa_kontrak": 515172997
+    "realisasi_kontrak": 6205526857,
+    "sisa_kontrak": 358493809
    },
    {
     "KODE_SATKER": "238830",
@@ -32826,8 +32826,8 @@
     "KDKRO_SUFFIX": "RAI",
     "jml_kontrak": 486,
     "nilai_kontrak": 776271625923,
-    "realisasi_kontrak": 175520029497,
-    "sisa_kontrak": 600751596426
+    "realisasi_kontrak": 178317972729,
+    "sisa_kontrak": 597953653194
    },
    {
     "KODE_SATKER": "238830",
@@ -33052,7 +33052,7 @@
   "kegiatan_count": 6,
   "akun_count": 52,
   "kontrak_count": 1538,
-  "kontrak_sisa_total": 2844674172057
+  "kontrak_sisa_total": 2841719549637
  },
  "realisasi": {
   "unduh": {
@@ -33074,14 +33074,14 @@
     "5890": 0
    },
    "real": 2383476507965,
-   "os": 2844674172057,
-   "realOs": 5228150680022,
+   "os": 2841719549637,
+   "realOs": 5225196057602,
    "blokir": 14253000000,
    "pctReal": 39.29438882687954,
-   "pctOs": 46.897769971320734,
-   "pctRealOs": 86.19215879820027,
-   "sisa": 823288086978,
-   "pctSisa": 13.807841201799732,
+   "pctOs": 46.84905957630735,
+   "pctRealOs": 86.14344840318688,
+   "sisa": 826242709398,
+   "pctSisa": 13.85655159681312,
    "jenis": [
     {
      "nama": "Belanja Pegawai",
@@ -33138,10 +33138,10 @@
      "blokir": 62000000,
      "real": 88189953233,
      "pct": 96.93448377666621,
-     "os": 786870841,
-     "realOs": 88976824074,
-     "pct2": 97.79937729316153,
-     "sisa": 1940102926,
+     "os": 630191653,
+     "realOs": 88820144886,
+     "pct2": 97.62716248126338,
+     "sisa": 2096782114,
      "kode": "1780",
      "kunci": "1780"
     },
@@ -33164,10 +33164,10 @@
      "blokir": 0,
      "real": 896961753507,
      "pct": 45.434412337597344,
-     "os": 635423489665,
-     "realOs": 1532385243172,
-     "pct2": 77.62094952890618,
-     "sisa": 441805039828,
+     "os": 632625546433,
+     "realOs": 1529587299940,
+     "pct2": 77.47922341181942,
+     "sisa": 444602983060,
      "kode": "5888",
      "kunci": "5888"
     },
@@ -33204,10 +33204,10 @@
     "blokir": 14253000000,
     "real": 2383476507965,
     "pct": 39.29438882687954,
-    "os": 2844674172057,
-    "realOs": 5228150680022,
-    "pct2": 86.19215879820027,
-    "sisa": 823288086978,
+    "os": 2841719549637,
+    "realOs": 5225196057602,
+    "pct2": 86.14344840318688,
+    "sisa": 826242709398,
     "total": true
    }
   },
@@ -33231,10 +33231,10 @@
      "blokir": 0,
      "real": 45740611456,
      "pct": 96.37625785980649,
-     "os": 515172997,
-     "realOs": 46255784453,
-     "pct2": 97.46173625681136,
-     "sisa": 1204671547,
+     "os": 358493809,
+     "realOs": 46099105265,
+     "pct2": 97.13161050327878,
+     "sisa": 1361350735,
      "kunci": "Sekretariat Direktorat Jenderal Perkebunan"
     },
     {
@@ -33291,10 +33291,10 @@
      "blokir": 0,
      "real": 706984233592,
      "pct": 41.94942282709251,
-     "os": 600751596426,
-     "realOs": 1307735830018,
-     "pct2": 77.59545499457744,
-     "sisa": 377589463982,
+     "os": 597953653194,
+     "realOs": 1304937886786,
+     "pct2": 77.4294370013769,
+     "sisa": 380387407214,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
@@ -33340,10 +33340,10 @@
     "blokir": 14253000000,
     "real": 2383476507965,
     "pct": 39.29438882687954,
-    "os": 2844674172057,
-    "realOs": 5228150680022,
-    "pct2": 86.19215879820027,
-    "sisa": 823288086978,
+    "os": 2841719549637,
+    "realOs": 5225196057602,
+    "pct2": 86.14344840318688,
+    "sisa": 826242709398,
     "total": true
    },
    "notes": [
