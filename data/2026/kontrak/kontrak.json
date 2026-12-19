@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-19T00:06:00+07:00",
+ "data_per": "2026-12-19T10:52:00+07:00",
  "hari_ini": "2026-12-19",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-18T20:55:00+07:00",
-   "unduh": "2026-12-18T20:51:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-18 20-51.xlsx",
+   "waktu": "2026-12-19T10:51:00+07:00",
+   "unduh": "2026-12-19T10:49:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-19 10-49.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 18,
+   "berubah": 3,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-18T20:55:00+07:00",
-   "unduh": "2026-12-18T20:51:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-18 20-51.xlsx",
+   "waktu": "2026-12-19T10:51:00+07:00",
+   "unduh": "2026-12-19T10:49:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-19 10-49.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 18,
+   "berubah": 3,
    "hilang": 0
   }
  },
@@ -1496,7 +1496,7 @@
   },
   {
    "no": "EP-01KFZGVJF6N58WN2CDTYJ551F2",
-   "uraian": "Pengadaan Pekerjaan Pembangunan KBD Tebu Kabupaten Probolinggo Provinsi Jawa Timur seluas 160 Ha TA. 2026",
+   "uraian": "Pengadaan Pekerjaan Pembangunan KBD Tebu Kabupaten Probolinggo Provinsi Jawa Timur seluas 80 Ha TA. 2026",
    "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pembangunan KBD Tebu",
@@ -1505,9 +1505,9 @@
    "komoditas": "Tebu",
    "provinsi": "Jawa Timur",
    "kab": "Probolinggo",
-   "nilai": 9183200000,
+   "nilai": 4591600000,
    "bayar": 3788070000,
-   "sisa": 5395130000,
+   "sisa": 803530000,
    "volume": 160,
    "satuan": "Ha",
    "status": "BELUM SELESAI",
@@ -5838,7 +5838,7 @@
   },
   {
    "no": "EP-01KGM5SSA5S4HF60X8AQP3N1VF",
-   "uraian": "Pengadaan Pekerjaan Pembangunan KBD Tebu Kabupaten Cirebon Provinsi Jawa Barat seluas 100 Ha TA. 2026 Ulang 2",
+   "uraian": "Pengadaan Pekerjaan Pembangunan KBD Tebu Kabupaten Cirebon Provinsi Jawa Barat seluas 56 Ha TA. 2026 Ulang 2",
    "unit": "Direktorat Perbenihan Perkebunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Pembangunan KBD Tebu",
@@ -5847,9 +5847,9 @@
    "komoditas": "Tebu",
    "provinsi": "Jawa Barat",
    "kab": "Cirebon",
-   "nilai": 6049199800,
+   "nilai": 3387639800,
    "bayar": 1814759940,
-   "sisa": 4234439860,
+   "sisa": 1572879860,
    "volume": 100,
    "satuan": "Ha",
    "status": "BELUM SELESAI",
@@ -40201,12 +40201,6 @@
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
   {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01KG6WAKWS0JJWPBRAD1V4SV0K",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KGERNW977YJ0C21CFB76FTAN",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
@@ -42758,6 +42752,12 @@
   },
   {
    "k": "14. Isian berbeda dengan uraian kontrak",
+   "no": "EP-01KFZGVJF6N58WN2CDTYJ551F2",
+   "d": "Volume: isian 160 Ha, uraian 80 Ha",
+   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
+  },
+  {
+   "k": "14. Isian berbeda dengan uraian kontrak",
    "no": "EP-01KG5X5KCX1J1MKED0BKKY39HW",
    "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\"",
    "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
@@ -42766,6 +42766,12 @@
    "k": "14. Isian berbeda dengan uraian kontrak",
    "no": "EP-01KG5X826P5GFGQXPCCABRK42F",
    "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\" (kontrak sudah diverifikasi)",
+   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
+  },
+  {
+   "k": "14. Isian berbeda dengan uraian kontrak",
+   "no": "EP-01KGM5SSA5S4HF60X8AQP3N1VF",
+   "d": "Volume: isian 100 Ha, uraian 56 Ha",
    "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
   }
  ],
@@ -42813,7 +42819,8 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
   "seri": {
    "Ditjenbun Pusat": [
@@ -42826,6 +42833,7 @@
      "terlambat": 113,
      "temuan": 343
     },
+    null,
     null,
     null,
     null,
@@ -42920,6 +42928,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BBPPTP Surabaya": [
@@ -42932,6 +42941,7 @@
      "terlambat": 17,
      "temuan": 75
     },
+    null,
     null,
     null,
     null,
@@ -43026,6 +43036,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BPTP Pontianak": [
@@ -43038,6 +43049,7 @@
      "terlambat": 0,
      "temuan": 5
     },
+    null,
     null,
     null,
     null,
@@ -43468,6 +43480,15 @@
      "selesai": 592,
      "terlambat": 146,
      "temuan": 490
+    },
+    {
+     "n": 1538,
+     "nilai": 4215769160296,
+     "bayar": 1569918757781,
+     "sisa": 2645850402515,
+     "selesai": 592,
+     "terlambat": 146,
+     "temuan": 436
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -43849,6 +43870,15 @@
      "selesai": 65,
      "terlambat": 3,
      "temuan": 6
+    },
+    {
+     "n": 95,
+     "nilai": 90336023186,
+     "bayar": 50937289838,
+     "sisa": 39398733348,
+     "selesai": 65,
+     "terlambat": 3,
+     "temuan": 6
     }
    ],
    "Direktorat Pelindungan Perkebunan": [
@@ -43942,6 +43972,15 @@
      "selesai": 12,
      "terlambat": 0,
      "temuan": 16
+    },
+    {
+     "n": 12,
+     "nilai": 318808658,
+     "bayar": 318808658,
+     "sisa": 0,
+     "selesai": 12,
+     "terlambat": 0,
+     "temuan": 14
     },
     {
      "n": 12,
@@ -44611,6 +44650,15 @@
      "selesai": 16,
      "terlambat": 3,
      "temuan": 8
+    },
+    {
+     "n": 20,
+     "nilai": 6564020666,
+     "bayar": 6476309073,
+     "sisa": 87711593,
+     "selesai": 16,
+     "terlambat": 3,
+     "temuan": 8
     }
    ],
    "Direktorat Tanaman Semusim dan Tahunan": [
@@ -44992,6 +45040,15 @@
      "selesai": 121,
      "terlambat": 37,
      "temuan": 100
+    },
+    {
+     "n": 485,
+     "nilai": 776062575047,
+     "bayar": 187863524054,
+     "sisa": 588199050993,
+     "selesai": 120,
+     "terlambat": 37,
+     "temuan": 89
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -45364,6 +45421,15 @@
      "selesai": 0,
      "terlambat": 6,
      "temuan": 6
+    },
+    {
+     "n": 8,
+     "nilai": 13430530586,
+     "bayar": 3626309999,
+     "sisa": 9804220587,
+     "selesai": 0,
+     "terlambat": 8,
+     "temuan": 8
     },
     {
      "n": 8,
@@ -45754,6 +45820,15 @@
      "selesai": 163,
      "terlambat": 62,
      "temuan": 220
+    },
+    {
+     "n": 445,
+     "nilai": 2408075528952,
+     "bayar": 975673952630,
+     "sisa": 1432401576322,
+     "selesai": 164,
+     "terlambat": 62,
+     "temuan": 223
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
@@ -46030,6 +46105,7 @@
      "terlambat": 0,
      "temuan": 2
     },
+    null,
     null,
     null
    ],
@@ -46412,6 +46488,15 @@
      "selesai": 21,
      "terlambat": 9,
      "temuan": 17
+    },
+    {
+     "n": 56,
+     "nilai": 172376390533,
+     "bayar": 84177539209,
+     "sisa": 88198851324,
+     "selesai": 21,
+     "terlambat": 9,
+     "temuan": 14
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya": [
@@ -46793,6 +46878,15 @@
      "selesai": 111,
      "terlambat": 22,
      "temuan": 103
+    },
+    {
+     "n": 300,
+     "nilai": 552256932618,
+     "bayar": 170614661609,
+     "sisa": 381642271009,
+     "selesai": 111,
+     "terlambat": 22,
+     "temuan": 63
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon": [
@@ -47163,6 +47257,15 @@
      "bayar": 89310751109,
      "sisa": 105415281079,
      "selesai": 68,
+     "terlambat": 2,
+     "temuan": 8
+    },
+    {
+     "n": 102,
+     "nilai": 194726032188,
+     "bayar": 89858851109,
+     "sisa": 104867181079,
+     "selesai": 70,
      "terlambat": 2,
      "temuan": 8
     },
@@ -47555,6 +47658,15 @@
      "selesai": 13,
      "terlambat": 0,
      "temuan": 6
+    },
+    {
+     "n": 15,
+     "nilai": 1622317862,
+     "bayar": 371511602,
+     "sisa": 1250806260,
+     "selesai": 13,
+     "terlambat": 0,
+     "temuan": 3
     }
    ],
    "undefined": [
@@ -47624,6 +47736,7 @@
      "terlambat": 2,
      "temuan": 2
     },
+    null,
     null
    ]
   }
