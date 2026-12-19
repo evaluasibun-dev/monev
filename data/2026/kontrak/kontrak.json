@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-19T10:52:00+07:00",
+ "data_per": "2026-12-19T16:47:00+07:00",
  "hari_ini": "2026-12-19",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-19T10:51:00+07:00",
-   "unduh": "2026-12-19T10:49:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-19 10-49.xlsx",
+   "waktu": "2026-12-19T16:40:00+07:00",
+   "unduh": "2026-12-19T16:31:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-19 16-31.xlsx",
    "validasi": "LOLOS",
-   "baru": 0,
-   "berubah": 3,
+   "baru": 1,
+   "berubah": 4,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-19T10:51:00+07:00",
-   "unduh": "2026-12-19T10:49:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-19 10-49.xlsx",
+   "waktu": "2026-12-19T16:40:00+07:00",
+   "unduh": "2026-12-19T16:31:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-19 16-31.xlsx",
    "validasi": "LOLOS",
-   "baru": 0,
-   "berubah": 3,
+   "baru": 1,
+   "berubah": 4,
    "hilang": 0
   }
  },
@@ -27859,6 +27859,32 @@
    "baru": false
   },
   {
+   "no": "EP-01MA1C9TSXE6Q62WSNE19J5CBD",
+   "uraian": "Pengadaan Benih Tebu untuk Kegiatan Bongkar Ratoon Kabupaten Kediri Tahap 29 seluas 186,74 Ha",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Bongkar Ratoon",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
+   "komoditas": "Tebu",
+   "provinsi": "JAWA TIMUR",
+   "kab": "Kediri",
+   "nilai": 1753824732,
+   "bayar": 0,
+   "sisa": 1753824732,
+   "volume": 186.74,
+   "satuan": "Ha",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 12,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
+   "baru": true
+  },
+  {
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "uraian": "PEGAWAI HONOR TIDAK TETAP",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
@@ -40201,6 +40227,12 @@
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
   {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG22Y2MZEPSTEKNYR5ZGXG8H",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KGERNW977YJ0C21CFB76FTAN",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
@@ -43482,13 +43514,13 @@
      "temuan": 490
     },
     {
-     "n": 1538,
-     "nilai": 4215769160296,
+     "n": 1539,
+     "nilai": 4217522985028,
      "bayar": 1569918757781,
-     "sisa": 2645850402515,
+     "sisa": 2647604227247,
      "selesai": 592,
      "terlambat": 146,
-     "temuan": 436
+     "temuan": 438
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -45048,7 +45080,7 @@
      "sisa": 588199050993,
      "selesai": 120,
      "terlambat": 37,
-     "temuan": 89
+     "temuan": 90
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -46107,7 +46139,15 @@
     },
     null,
     null,
-    null
+    {
+     "n": 1,
+     "nilai": 1753824732,
+     "bayar": 0,
+     "sisa": 1753824732,
+     "selesai": 0,
+     "terlambat": 0,
+     "temuan": 1
+    }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan": [
     null,
