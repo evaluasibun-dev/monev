@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-19T20:52:00+07:00",
+ "data_per": "2026-12-20T06:47:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2658,6 +2658,76 @@
   },
   {
    "tgl": "2026-12-19",
+   "unit": "Direktorat Hilirisasi Hasil Perkebunan",
+   "pagu": 15327183000,
+   "real": 5522467124,
+   "os": 9804220587
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Direktorat Pelindungan Perkebunan",
+   "pagu": 1059901000,
+   "real": 1055930519,
+   "os": 0
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Sekretariat Direktorat Jenderal Perkebunan",
+   "pagu": 47460456000,
+   "real": 46351293672,
+   "os": 87711593
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
+   "pagu": 10465806000,
+   "real": 8506875108,
+   "os": 1250806260
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
+   "pagu": 218140895000,
+   "real": 140382582885,
+   "os": 39398733348
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
+   "pagu": 308054057000,
+   "real": 172898444462,
+   "os": 88198851324
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
+   "pagu": 374877225000,
+   "real": 201889755153,
+   "os": 104867181079
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "pagu": 1685325294000,
+   "real": 752383029907,
+   "os": 586553295420
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "pagu": 2630440887000,
+   "real": 1031759266384,
+   "os": 1426202238822
+  },
+  {
+   "tgl": "2026-12-20",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "pagu": 774540063000,
+   "real": 298806092498,
+   "os": 381642271009
+  },
+  {
+   "tgl": "2026-12-20",
    "unit": "Direktorat Hilirisasi Hasil Perkebunan",
    "pagu": 15327183000,
    "real": 5522467124,
