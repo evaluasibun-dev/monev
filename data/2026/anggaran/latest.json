@@ -4,22 +4,22 @@
  "data_per": "2026-12-20T06:43:00+07:00",
  "sumber": {
   "myintress_unduh": "2026-12-20T06:43:00+07:00",
-  "kontrak_per": "2026-12-19T20:47:00+07:00",
-  "fa16_per": "2026-12-19"
+  "kontrak_per": "2026-12-20T06:42:00+07:00",
+  "fa16_per": "2026-12-20"
  },
- "tanggal": "2026-12-19",
+ "tanggal": "2026-12-20",
  "ref_keg": "REF_KEGIATAN",
  "total": {
   "pagu": 6036607962000,
-  "real": 2654991201899,
-  "pct": 43.98
+  "real": 2655657311487,
+  "pct": 43.99
  },
  "satker": [
   {
    "KODE_SATKER": "238830",
    "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
    "pagu": 4571523142000,
-   "real": 1972822068754
+   "real": 1973488178342
   },
   {
    "KODE_SATKER": "567338",
@@ -51,7 +51,7 @@
    "KDKEG": "1777",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 455735462000,
-   "real": 259886358681
+   "real": 259948908681
   },
   {
    "KDKEG": "1779",
@@ -81,7 +81,7 @@
    "KDKEG": "5890",
    "NAMA_KEGIATAN": "Penguatan Perbenihan Tanaman Perkebunan",
    "pagu": 3513584853000,
-   "real": 1336468800208
+   "real": 1337072359796
   }
  ],
  "kro": [
@@ -99,7 +99,7 @@
    "S05": "1777RAI",
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "pagu": 455378468000,
-   "real": 259543906692
+   "real": 259606456692
   },
   {
    "KDKEG": "1779",
@@ -251,7 +251,7 @@
    "S05": "5890RAG",
    "NAMA_KRO": "Sarana Bidang Pertanian, Kehutanan dan Lingkungan Hidup",
    "pagu": 3141062030000,
-   "real": 1252958245914
+   "real": 1253561805502
   },
   {
    "KDKEG": "5890",
@@ -287,7 +287,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Kelapa",
    "pagu": 449139032000,
-   "real": 254033614337
+   "real": 254096164337
   },
   {
    "KDKEG": "1777",
@@ -647,7 +647,7 @@
    "NAMA_KRO": "Sarana Bidang Pertanian, Kehutanan dan Lingkungan Hidup",
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "pagu": 3141062030000,
-   "real": 1252958245914
+   "real": 1253561805502
   },
   {
    "KDKEG": "5890",
@@ -755,7 +755,7 @@
    "NAMA_RO": "Kawasan Kelapa",
    "NAMA_KOMPONEN": "Pengawalan dan Pendampingan Kegiatan",
    "pagu": 11363955000,
-   "real": 9342394563
+   "real": 9404944563
   },
   {
    "KDKEG": "1777",
@@ -1555,7 +1555,7 @@
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "NAMA_KOMPONEN": "Pengawalan dan Pendampingan Kegiatan",
    "pagu": 96877635000,
-   "real": 68753000169
+   "real": 69356559757
   },
   {
    "KDKEG": "5890",
@@ -1889,13 +1889,13 @@
    "S03": "524111",
    "NAMA_AKUN": "Belanja Perjalanan Dinas Biasa",
    "pagu": 127491984000,
-   "real": 107418102405
+   "real": 108050551993
   },
   {
    "S03": "524113",
    "NAMA_AKUN": "Belanja Perjalanan Dinas Dalam Kota",
    "pagu": 33461081000,
-   "real": 24417470550
+   "real": 24451130550
   },
   {
    "S03": "524114",
@@ -1959,7 +1959,7 @@
    "KDKEG": "1777",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 218140895000,
-   "real": 141027037773
+   "real": 141089587773
   },
   {
    "KODE_SATKER": "238830",
@@ -1999,7 +1999,7 @@
    "KDKEG": "5890",
    "NAMA_KEGIATAN": "Penguatan Perbenihan Tanaman Perkebunan",
    "pagu": 2619040218000,
-   "real": 1031399241930
+   "real": 1032002801518
   },
   {
    "KODE_SATKER": "567338",
@@ -2167,7 +2167,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Kelapa",
    "pagu": 212662655000,
-   "real": 136156003515
+   "real": 136218553515
   },
   {
    "KODE_SATKER": "238830",
@@ -2530,7 +2530,7 @@
    "NAMA_KRO": "Sarana Bidang Pertanian, Kehutanan dan Lingkungan Hidup",
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "pagu": 2254168807000,
-   "real": 951810001919
+   "real": 952413561507
   },
   {
    "KODE_SATKER": "238830",
@@ -3390,7 +3390,7 @@
    "NAMA_RO": "Kawasan Kelapa",
    "NAMA_KOMPONEN": "Pengawalan dan Pendampingan Kegiatan",
    "pagu": 7124170000,
-   "real": 6613597669
+   "real": 6676147669
   },
   {
    "KODE_SATKER": "238830",
@@ -4116,7 +4116,7 @@
    "NAMA_RO": "Benih Komoditas Perkebunan Siap Salur",
    "NAMA_KOMPONEN": "Pengawalan dan Pendampingan Kegiatan",
    "pagu": 66973620000,
-   "real": 46326515862
+   "real": 46930075450
   },
   {
    "KODE_SATKER": "238830",
@@ -6402,7 +6402,7 @@
    "S15": "0A",
    "NAMA_SUBKOMPONEN": "Pengawalan dan Pendampingan Kegiatan Kawasan Kelapa",
    "pagu": 4454584000,
-   "real": 4348613764
+   "real": 4377503764
   },
   {
    "KODE_SATKER": "238830",
@@ -7183,7 +7183,7 @@
    "S15": "XG",
    "NAMA_SUBKOMPONEN": "Pengawalan dan Pendampingan Kegiatan Peremajaan Tanaman Kelapa Dalam Kab. Banggai",
    "pagu": 49025000,
-   "real": 35445000
+   "real": 48025000
   },
   {
    "KODE_SATKER": "238830",
@@ -7656,7 +7656,7 @@
    "S15": "ZG",
    "NAMA_SUBKOMPONEN": "Pengawalan dan Pendampingan Perluasan kelapa Kab. Tapanuli Selatan",
    "pagu": 26475000,
-   "real": 0
+   "real": 21080000
   },
   {
    "KODE_SATKER": "238830",
@@ -19058,7 +19058,7 @@
    "S15": "BH",
    "NAMA_SUBKOMPONEN": "Pengawalan, Pendampingan dan Monitoring Evaluasi Kegiatan Produksi Benih Kakao Pusat",
    "pagu": 2458416000,
-   "real": 2534221740
+   "real": 2548591080
   },
   {
    "KODE_SATKER": "238830",
@@ -19102,7 +19102,7 @@
    "S15": "BL",
    "NAMA_SUBKOMPONEN": "Pengawalan, Pendampingan dan Monitoring Evaluasi Kegiatan Produksi Benih Kelapa di 16 Provinsi",
    "pagu": 2231334000,
-   "real": 1754039257
+   "real": 1809692086
   },
   {
    "KODE_SATKER": "238830",
@@ -19124,7 +19124,7 @@
    "S15": "BN",
    "NAMA_SUBKOMPONEN": "Pengawalan, Pendampingan dan Monitoring Evaluasi Kegiatan Produksi Benih Kakao di 17 Provinsi",
    "pagu": 1791536000,
-   "real": 1524742252
+   "real": 1645461773
   },
   {
    "KODE_SATKER": "238830",
@@ -19146,7 +19146,7 @@
    "S15": "BQ",
    "NAMA_SUBKOMPONEN": "Koordinasi, monitoring, pembinaan dan Percepatan Kegiatan Perbenihan Hilirisasi Perkebunan",
    "pagu": 14915653000,
-   "real": 8351456683
+   "real": 8590119386
   },
   {
    "KODE_SATKER": "238830",
@@ -19190,7 +19190,7 @@
    "S15": "BU",
    "NAMA_SUBKOMPONEN": "Pengawalan, Pendampingan dan Monitoring Evaluasi Kegiatan Produksi Benih Komoditi Hilirisasi (Kelapa sawit dan Aneka Palma)",
    "pagu": 751600000,
-   "real": 657297247
+   "real": 735877882
   },
   {
    "KODE_SATKER": "238830",
@@ -19267,7 +19267,7 @@
    "S15": "CC",
    "NAMA_SUBKOMPONEN": "Pendampingan, Pelatihan, Kegiatan lapang sambung samping menggunakan varietas unggul dalam mendukung Penyediaan Benih Unggul Komoditas Perkebunan",
    "pagu": 1006100000,
-   "real": 205755237
+   "real": 301329797
   },
   {
    "KODE_SATKER": "238830",
@@ -28865,7 +28865,7 @@
   {
    "S06": "A000000001",
    "pagu": 6035426523000,
-   "real": 2654029678325
+   "real": 2654695787913
   },
   {
    "S06": "D000000001",
@@ -28877,7 +28877,7 @@
   {
    "S08": "1",
    "pagu": 4571523142000,
-   "real": 1972822068754
+   "real": 1973488178342
   },
   {
    "S08": "2",
@@ -29436,7 +29436,7 @@
    "KDKEG": "1777",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 8028288000,
-   "real": 6712632192
+   "real": 6741522192
   },
   {
    "S03": "524111",
@@ -29476,7 +29476,7 @@
    "KDKEG": "5890",
    "NAMA_KEGIATAN": "Penguatan Perbenihan Tanaman Perkebunan",
    "pagu": 75922028000,
-   "real": 62656634412
+   "real": 63260194000
   },
   {
    "S03": "524113",
@@ -29484,7 +29484,7 @@
    "KDKEG": "1777",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 2662180000,
-   "real": 2067599550
+   "real": 2101259550
   },
   {
    "S03": "524113",
@@ -30158,7 +30158,7 @@
    "NAMA_AKUN": "Belanja Perjalanan Dinas Biasa",
    "KDKEG": "1777",
    "pagu": 5044977000,
-   "real": 4921298782
+   "real": 4950188782
   },
   {
    "KODE_SATKER": "238830",
@@ -30198,7 +30198,7 @@
    "NAMA_AKUN": "Belanja Perjalanan Dinas Biasa",
    "KDKEG": "5890",
    "pagu": 52161263000,
-   "real": 44728717549
+   "real": 45332277137
   },
   {
    "KODE_SATKER": "238830",
@@ -30206,7 +30206,7 @@
    "NAMA_AKUN": "Belanja Perjalanan Dinas Dalam Kota",
    "KDKEG": "1777",
    "pagu": 1749110000,
-   "real": 1420340000
+   "real": 1454000000
   },
   {
    "KODE_SATKER": "238830",
