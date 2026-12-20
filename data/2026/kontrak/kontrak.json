@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-20T15:39:00+07:00",
+ "data_per": "2026-12-20T15:47:00+07:00",
  "hari_ini": "2026-12-20",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -18780,8 +18780,8 @@
    "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "PERLU KONFIRMASI",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
