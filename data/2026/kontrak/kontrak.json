@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-20T07:19:00+07:00",
+ "data_per": "2026-12-20T07:29:00+07:00",
  "hari_ini": "2026-12-20",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -2777,7 +2777,7 @@
    "kode_keg": "5890",
    "kro": "238830.139.521822.01805EC.5890RAG",
    "komoditas": "Kakao",
-   "provinsi": "Sulawesi Selatan",
+   "provinsi": "Sulawesi Tengah",
    "kab": "Wajo, Palopo, Pangkajene Kepulauan",
    "nilai": 11205000000,
    "bayar": 3361500000,
@@ -2803,7 +2803,7 @@
    "kode_keg": "5890",
    "kro": "238830.139.521822.01805EC.5890RAG",
    "komoditas": "Kakao",
-   "provinsi": "Sulawesi Selatan",
+   "provinsi": "Sulawesi Tengah",
    "kab": "Wajo",
    "nilai": 11214000000,
    "bayar": 3364200000,
@@ -28674,7 +28674,7 @@
    "kro": "567408.004.526115.01805EC.1777RAI",
    "komoditas": "Kelapa Dalam",
    "provinsi": "Sumatera Selatan",
-   "kab": "Banyuasin",
+   "kab": "Banyuasin, Bengkulu Utara",
    "nilai": 4027248720,
    "bayar": 1756481760,
    "sisa": 2270766960,
@@ -37878,7 +37878,7 @@
    "kro": "567717.061.521822.01805EC.5890RAG",
    "komoditas": "Kelapa Dalam",
    "provinsi": "Gorontalo",
-   "kab": "Pohuwato",
+   "kab": "Pohuwato, Gorontalo",
    "nilai": 1912680000,
    "bayar": 573804000,
    "sisa": 1338876000,
@@ -42741,6 +42741,24 @@
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
   {
+   "k": "11. Nama wilayah tidak cocok MASTER_LOKUS",
+   "no": "EP-01KRXAN3WD1F39EAA88SCR9XWM",
+   "d": "Kab/Kota Banyuasin, Bengkulu Utara bukan di Sumatera Selatan",
+   "tl": "Cek pasangan provinsi–kab/kota"
+  },
+  {
+   "k": "11. Nama wilayah tidak cocok MASTER_LOKUS",
+   "no": "EP-01KG5X5KCX1J1MKED0BKKY39HW",
+   "d": "Kab/Kota Wajo, Palopo, Pangkajene Kepulauan bukan di Sulawesi Tengah",
+   "tl": "Cek pasangan provinsi–kab/kota"
+  },
+  {
+   "k": "11. Nama wilayah tidak cocok MASTER_LOKUS",
+   "no": "EP-01KG5X826P5GFGQXPCCABRK42F",
+   "d": "Kab/Kota Wajo bukan di Sulawesi Tengah",
+   "tl": "Cek pasangan provinsi–kab/kota"
+  },
+  {
    "k": "12. Komoditas tidak baku",
    "no": "EP-01KSECF6M3NJEJWF6RE336B9EF",
    "d": "Tertulis: \"Kelapa Dalam, Kelapa Genjah\"",
@@ -42757,30 +42775,6 @@
    "no": "EP-01M6NWQQYY5H36TP3WSJ5CQWVV",
    "d": "Tertulis: \"Aren Genjah\"",
    "tl": "Pilih dari dropdown (sheet REFERENSI) atau tambahkan ke daftar"
-  },
-  {
-   "k": "14. Isian berbeda dengan uraian kontrak",
-   "no": "EP-01KMPNHVQ0N1K43NTMTAX4JDKP",
-   "d": "Kab/Kota: isian \"Pohuwato\", uraian \"Pohuwato, Gorontalo\" (belum diisi: Gorontalo)",
-   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
-  },
-  {
-   "k": "14. Isian berbeda dengan uraian kontrak",
-   "no": "EP-01KRXAN3WD1F39EAA88SCR9XWM",
-   "d": "Kab/Kota: isian \"Banyuasin\", uraian \"Banyuasin, Bengkulu Utara\" (belum diisi: Bengkulu Utara)",
-   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
-  },
-  {
-   "k": "14. Isian berbeda dengan uraian kontrak",
-   "no": "EP-01KG5X5KCX1J1MKED0BKKY39HW",
-   "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\"",
-   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
-  },
-  {
-   "k": "14. Isian berbeda dengan uraian kontrak",
-   "no": "EP-01KG5X826P5GFGQXPCCABRK42F",
-   "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\" (kontrak sudah diverifikasi)",
-   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
   }
  ],
  "histori": {
