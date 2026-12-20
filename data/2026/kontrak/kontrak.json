@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-20T15:47:00+07:00",
+ "data_per": "2026-12-20T16:15:00+07:00",
  "hari_ini": "2026-12-20",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-20T15:36:00+07:00",
-   "unduh": "2026-12-20T15:32:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-20 15-32.xlsx",
+   "waktu": "2026-12-20T16:15:00+07:00",
+   "unduh": "2026-12-20T16:04:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-20 16-04.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 6,
+   "baru": 0,
+   "berubah": 0,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-20T15:36:00+07:00",
-   "unduh": "2026-12-20T15:32:00+07:00",
-   "sumber": "Monitoring Data Kontrak_2026-12-20 15-32.xlsx",
+   "waktu": "2026-12-20T16:15:00+07:00",
+   "unduh": "2026-12-20T16:04:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-20 16-04.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 6,
+   "baru": 0,
+   "berubah": 0,
    "hilang": 0
   }
  },
@@ -43537,7 +43537,7 @@
      "sisa": 2639030896942,
      "selesai": 595,
      "terlambat": 145,
-     "temuan": 434
+     "temuan": 433
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -45925,10 +45925,10 @@
      "temuan": 223
     },
     {
-     "n": 445,
-     "nilai": 2408075528952,
+     "n": 446,
+     "nilai": 2409101116452,
      "bayar": 981873290130,
-     "sisa": 1426202238822,
+     "sisa": 1427227826322,
      "selesai": 166,
      "terlambat": 62,
      "temuan": 221
