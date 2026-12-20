@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-20T06:50:00+07:00",
+ "data_per": "2026-12-20T07:19:00+07:00",
  "hari_ini": "2026-12-20",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -1508,7 +1508,7 @@
    "nilai": 4591600000,
    "bayar": 3788070000,
    "sisa": 803530000,
-   "volume": 160,
+   "volume": 80,
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
@@ -5850,7 +5850,7 @@
    "nilai": 3387639800,
    "bayar": 1814759940,
    "sisa": 1572879860,
-   "volume": 100,
+   "volume": 56,
    "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
@@ -42772,12 +42772,6 @@
   },
   {
    "k": "14. Isian berbeda dengan uraian kontrak",
-   "no": "EP-01KFZGVJF6N58WN2CDTYJ551F2",
-   "d": "Volume: isian 160 Ha, uraian 80 Ha",
-   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
-  },
-  {
-   "k": "14. Isian berbeda dengan uraian kontrak",
    "no": "EP-01KG5X5KCX1J1MKED0BKKY39HW",
    "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\"",
    "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
@@ -42786,12 +42780,6 @@
    "k": "14. Isian berbeda dengan uraian kontrak",
    "no": "EP-01KG5X826P5GFGQXPCCABRK42F",
    "d": "Provinsi: isian \"Sulawesi Selatan\", uraian \"Sulawesi Tengah\" (kontrak sudah diverifikasi)",
-   "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
-  },
-  {
-   "k": "14. Isian berbeda dengan uraian kontrak",
-   "no": "EP-01KGM5SSA5S4HF60X8AQP3N1VF",
-   "d": "Volume: isian 100 Ha, uraian 56 Ha",
    "tl": "Cek dokumen kontrak: perbaiki isian, atau uraian di MyIntress/SAKTI; bila isian sudah benar, tulis \"sesuai dokumen\" di CATATAN"
   }
  ],
