@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-20T07:29:00+07:00",
+ "data_per": "2026-12-20T15:39:00+07:00",
  "hari_ini": "2026-12-20",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-20T06:50:00+07:00",
-   "unduh": "2026-12-20T06:42:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-20 06-42.xlsx",
+   "waktu": "2026-12-20T15:36:00+07:00",
+   "unduh": "2026-12-20T15:32:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-20 15-32.xlsx",
    "validasi": "LOLOS",
-   "baru": 0,
-   "berubah": 0,
+   "baru": 1,
+   "berubah": 6,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-20T06:50:00+07:00",
-   "unduh": "2026-12-20T06:42:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-20 06-42.xlsx",
+   "waktu": "2026-12-20T15:36:00+07:00",
+   "unduh": "2026-12-20T15:32:00+07:00",
+   "sumber": "Monitoring Data Kontrak_2026-12-20 15-32.xlsx",
    "validasi": "LOLOS",
-   "baru": 0,
-   "berubah": 0,
+   "baru": 1,
+   "berubah": 6,
    "hilang": 0
   }
  },
@@ -4840,8 +4840,8 @@
    "satuan": "Batang",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-23",
-   "sisa_hari": 3,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 11,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -4918,8 +4918,8 @@
    "satuan": "Batang",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-23",
-   "sisa_hari": 3,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 11,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -4944,8 +4944,8 @@
    "satuan": "Batang",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-23",
-   "sisa_hari": 3,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 11,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -5724,8 +5724,8 @@
    "satuan": "Batang",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-23",
-   "sisa_hari": 3,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 11,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -17970,8 +17970,8 @@
    "satuan": "Batang",
    "status": "BELUM SELESAI",
    "selesai": false,
-   "tgl_selesai": "2026-12-23",
-   "sisa_hari": 3,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 11,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -27857,6 +27857,32 @@
    "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": false,
    "baru": false
+  },
+  {
+   "no": "EP-01MA0VMDY0C5YVBRFEYQ01Q7BT",
+   "uraian": "PENGADAAN BENIH UNTUK PERMINTAAN KELP TANI/DINAS/AKADEMISI/KELP MASYARAKAT LAINNYA DI KABUPATEN NAGAN RAYA, PROVINSI ACEH",
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "satker": "Ditjenbun Pusat",
+   "kegiatan": "Pengadaan Benih",
+   "kode_keg": "5890",
+   "kro": "238830.139.521211.01805EC.5890RAG",
+   "komoditas": "",
+   "provinsi": "Aceh",
+   "kab": "Nagan Raya",
+   "nilai": 1025587500,
+   "bayar": 0,
+   "sisa": 1025587500,
+   "volume": null,
+   "satuan": "",
+   "status": "BELUM SELESAI",
+   "selesai": false,
+   "tgl_selesai": "2026-12-31",
+   "sisa_hari": 11,
+   "aktif": true,
+   "sumber": "MyIntress",
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
+   "baru": true
   },
   {
    "no": "EP-01MA1C9TSXE6Q62WSNE19J5CBD",
@@ -40227,6 +40253,12 @@
    "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
   },
   {
+   "k": "02. NRK belum terdaftar",
+   "no": "EP-01KG1DJD694093XB27YAWF97R2",
+   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
+   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
+  },
+  {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KGERNW977YJ0C21CFB76FTAN",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
@@ -43499,13 +43531,13 @@
      "temuan": 435
     },
     {
-     "n": 1539,
-     "nilai": 4217522985028,
+     "n": 1540,
+     "nilai": 4218548572528,
      "bayar": 1579517675586,
-     "sisa": 2638005309442,
+     "sisa": 2639030896942,
      "selesai": 595,
      "terlambat": 145,
-     "temuan": 435
+     "temuan": 434
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -45101,7 +45133,7 @@
      "sisa": 586553295420,
      "selesai": 121,
      "terlambat": 36,
-     "temuan": 88
+     "temuan": 89
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -45899,7 +45931,7 @@
      "sisa": 1426202238822,
      "selesai": 166,
      "terlambat": 62,
-     "temuan": 223
+     "temuan": 221
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
@@ -46187,7 +46219,15 @@
      "terlambat": 0,
      "temuan": 1
     },
-    null
+    {
+     "n": 1,
+     "nilai": 1025587500,
+     "bayar": 0,
+     "sisa": 1025587500,
+     "selesai": 0,
+     "terlambat": 0,
+     "temuan": 1
+    }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan": [
     null,
@@ -47383,7 +47423,7 @@
      "sisa": 104867181079,
      "selesai": 70,
      "terlambat": 2,
-     "temuan": 8
+     "temuan": 7
     }
    ],
    "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak": [
