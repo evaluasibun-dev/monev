@@ -185,7 +185,7 @@ Menu di atas pita: teks `--band-sub` tebal 600; menu aktif: latar `--band-isi`, 
 
 | Menu | Sub-tab |
 |---|---|
-| Anggaran | Realisasi anggaran · Rincian RO dan akun · Perbandingan harian · Penyebab perubahan · Target serapan · Detail item dan lokasi (login) |
+| Anggaran | Realisasi anggaran · Rincian RO dan akun · Perbandingan harian · Penyebab perubahan (login) · Target serapan · Detail item dan lokasi (login) |
 | Kontrak | Ringkasan · Validasi data · Temuan · Peringatan · Sandingan Sisbun · Database kontrak · Aktivitas |
 | Bantuan | Jejak komoditas · Rekap nasional · Rekap per provinsi |
 
@@ -205,7 +205,7 @@ Sub-tab berupa segmen di wadah `--surface-sunk`; yang aktif berlatar putih.
 
 **Target serapan › Proyeksi sampai akhir tahun** (mockup `AnggaranProyeksi` disetujui pemilik portal 16 Des 2026, revisi 1): di bawah 7 kartu angka Target serapan, subjudul "Proyeksi sampai 31 Des", 4 kartu (SP2D data terakhir · Proyeksi laju sekarang · Proyeksi semua kontrak dibayar · Kebutuhan per hari kerja = kartu Butuh per hari tanpa RPATA), seksi grafik (`Monev.grafik.garis`, sumbu %; Realisasi SP2D `--brand` 3 px, Proyeksi laju sekarang `--bad-fg` putus, Semua kontrak dibayar `--brand-mid` putus, Target RPATA `--export-ppt` dan tanpa RPATA `--info-fg` garis datar putus; persen akhir di legenda; segmen "Laju 10 hari kerja | Laju 5 hari kerja"), pasangan sama tinggi "OS kontrak menurut tanggal selesai" (kelompok relatif ke tanggal data kontrak: lewat batas waktu, 7 hari ke depan, sisanya sebelum akhir tahun, tanggal akhir tahun, tanpa tanggal selesai) | "Aturan penyusunan" (`.daftar-aturan`), lalu tabel "Proyeksi per unit kerja" (urut % semua kontrak dibayar menaik, baris unit bisa diklik untuk menyaring). Semua kontrak aktif dihitung dibayar sampai akhir tahun, termasuk yang lewat batas waktu dan tanpa tanggal. Proyeksi tidak mengubah target, rencana, atau GAP. Data: `target.json` (snaps per unit) + `kontrak.json` (`histori` pembayaran per unit, `kontrak[].tgl_selesai`, `sisa`); tanpa file baru. Bila `kontrak.json` tidak termuat, kartu dan garis Semua kontrak dibayar "–".
 
-**Penyebab perubahan** (mockup `AnggaranPerubahan` disetujui pemilik portal 21 Des 2026; data disusun Apps Script `Perubahan.gs`): filter bar (pilih laporan, unit kerja, tombol "Analisis sekarang" ke halaman kerja `?page=perubahan`, waktu sumber), 4 kartu (Perubahan SP2D · Perubahan SP2D + OS · Pembayaran kontrak · Realisasi di luar kontrak), pasangan sama tinggi "Uraian perubahan" (Pembayaran kontrak, Realisasi di luar kontrak, Adendum nilai, Kontrak baru, Kontrak keluar / dibatalkan, Selisih tak terurai, Jumlah; kolom SP2D, OS, SP2D + OS) | "Kesimpulan" (chip + kalimat dari aturan tetap), tabel Per unit kerja (unit tanpa perubahan diringkas satu baris), pasangan Per RO (FA16) | Per kegiatan dan akun (FA16), Akun bantuan per RO (bila ada), Pembayaran kontrak (cari, 20 per halaman), pasangan Adendum nilai, kontrak baru, dan kontrak keluar | Perubahan kontrak lain (adendum waktu, menjadi terlambat), Riwayat laporan (10 per halaman, klik untuk membuka), Aturan penyusunan. Laporan "tidak ada data baru" tampil sebagai banner. Laporan dengan data kontrak dan realisasi berbeda jam > 1 jam, OS tak terurai ≥ Rp 1 Jt, atau rentang FA16 beda diberi banner "Perlu dicek". Tampilan laporan satu sumber: `assets/js/perubahan-tampil.js` (salinan persis `monev-gas/gas/PerubahanTampil.html`). Data: `data/<ta>/anggaran/perubahan/indeks.json` + `YYYYMMDD-HHMM.json` (pukul 10.00 dan 22.00 WIB); hanya kolom kontrak yang sudah publik di `kontrak.json`. Belum ada laporan → keadaan kosong + tombol Analisis sekarang.
+**Penyebab perubahan** (mockup `AnggaranPerubahan` disetujui pemilik portal 21 Des 2026; keputusan pemilik 21 Des 2026: hanya di halaman kerja): sub-tab bergembok `#anggaran-perubahan` → `Monev.urlMasuk('perubahan')`, sama dengan Detail item dan lokasi. Laporan pukul 10.00 dan 22.00 WIB, riwayat, dan analisis manual ada di halaman kerja Apps Script `?page=perubahan` (susunan seksi mengikuti mockup); tidak ada file JSON publik. Istilah dan format angka mengikuti bagian ini dan §6.
 
 **Target serapan: satu jalur di tabel** (keputusan pemilik portal 17 Des 2026): tombol "RPATA | Tanpa RPATA" dihapus. Kartu, grafik rencana, dan Posisi per unit kerja tetap menampilkan kedua target; Rekap mingguan dan Kebutuhan serapan harian selalu memakai target RPATA (judul Rekap mingguan dan kolom Butuh menyebut "RPATA"); CSV mingguan dan harian tetap memuat keduanya.
 
@@ -217,14 +217,15 @@ Tahun dibaca dari `data/tahun.json`; tahun yang dipilih disimpan di `localStorag
 | Alamat | Halaman | Login |
 |---|---|---|
 | `#beranda` | Beranda | Tidak |
-| `#anggaran`, `#anggaran-rincian`, `#anggaran-harian`, `#anggaran-perubahan`, `#anggaran-target` | Anggaran | Tidak |
+| `#anggaran`, `#anggaran-rincian`, `#anggaran-harian`, `#anggaran-target` | Anggaran | Tidak |
 | `#kontrak`, `#kontrak-temuan`, `#kontrak-peringatan`, `#kontrak-sisbun` | Kontrak (data ringkas; Sandingan Sisbun = kontrak 5888·526115 dan 5890·521822 yang belum masuk Sisbun, hanya tahun berjalan) | Tidak |
 | `#bantuan`, `#bantuan-nasional`, `#bantuan-provinsi` | Bantuan | Tidak |
 | `#laporan` | Pengalih ke halaman kerja Laporan harian (tidak tampil di menu) | — |
 | `#tentang` | Tentang data dan rumus | Tidak |
 | `#tahun` | Pilih tahun anggaran | Tidak |
 | `#anggaran-detail` | Pengalih ke halaman kerja Detail item dan lokasi | Ya |
-| Web app Apps Script | Unggah, validasi, detail item dan lokasi, analisis perubahan realisasi (manual), verifikasi, database kontrak lengkap, laporan harian (susun, terbitkan, lihat, unduh), paparan realisasi (PPT), panel admin | Ya |
+| `#anggaran-perubahan` | Pengalih ke halaman kerja Penyebab perubahan realisasi | Ya |
+| Web app Apps Script | Unggah, validasi, detail item dan lokasi, penyebab perubahan realisasi (laporan 10.00/22.00 dan analisis manual), verifikasi, database kontrak lengkap, laporan harian (susun, terbitkan, lihat, unduh), paparan realisasi (PPT), panel admin | Ya |
 
 ---
 
