@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-21T16:15:00+07:00",
+ "data_per": "2026-12-21T16:18:00+07:00",
  "hari_ini": "2026-12-21",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-21T16:14:00+07:00",
-   "unduh": "2026-12-21T16:03:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-21 16-03.xlsx",
+   "waktu": "2026-12-21T16:18:00+07:00",
+   "unduh": "2026-12-21T16:12:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-21 16-12.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 98,
+   "baru": 0,
+   "berubah": 0,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-21T16:14:00+07:00",
-   "unduh": "2026-12-21T16:03:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-21 16-03.xlsx",
+   "waktu": "2026-12-21T16:18:00+07:00",
+   "unduh": "2026-12-21T16:12:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-21 16-12.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 98,
+   "baru": 0,
+   "berubah": 0,
    "hilang": 0
   }
  },
