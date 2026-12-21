@@ -1536,6 +1536,7 @@
 
   function isiTab(el, r, ta) {
     var tab = r.sub && r.sub.id ? r.sub.id : "";
+    if (tab === "perubahan") { Monev.anggaranPerubahan.isi(el, ta); return; }
     var ctx = { ta: ta };
 
     function gagal(err, apa) {

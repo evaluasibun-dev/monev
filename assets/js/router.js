@@ -14,6 +14,8 @@
         { id: "", nama: "Realisasi anggaran" },
         { id: "rincian", nama: "Rincian RO dan akun" },
         { id: "harian", nama: "Perbandingan harian" },
+        /* Penyebab perubahan (pemilik portal 21 Des 2026): laporan 10.00 dan 22.00 dari Apps Script (Perubahan.gs). */
+        { id: "perubahan", nama: "Penyebab perubahan" },
         { id: "target", nama: "Target serapan" },
         /* Detail item dan lokasi (pemilik portal 16 Des 2026): data per item hanya di halaman kerja ?page=detail, tidak ada file JSON publik. */
         { id: "detail", nama: "Detail item dan lokasi", login: true, page: "detail" }
