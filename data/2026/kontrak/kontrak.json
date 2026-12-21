@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-21T16:18:00+07:00",
+ "data_per": "2026-12-21T16:27:00+07:00",
  "hari_ini": "2026-12-21",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -27913,27 +27913,27 @@
   {
    "no": "EP-01MA3FSA077ZA7AD8Q2XGPBK7N",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Perluasan Tebu Kab. Jombang Tahap II Seluas 13,60",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Perluasan Tebu",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Jombang",
    "nilai": 134521680,
    "bayar": 0,
    "sisa": 134521680,
-   "volume": null,
-   "satuan": "",
+   "volume": 13.6,
+   "satuan": "Ha",
    "status": "BELUM SELESAI",
    "selesai": false,
    "tgl_selesai": "2026-12-31",
    "sisa_hari": 10,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -41203,12 +41203,6 @@
    "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
   },
   {
-   "k": "06. KRO kosong",
-   "no": "EP-01MA3FSA077ZA7AD8Q2XGPBK7N",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
@@ -42045,12 +42039,6 @@
   {
    "k": "09. Volume/satuan kosong (akun bantuan)",
    "no": "EP-01M8FY590FPPBXYMESNSY62PZR",
-   "d": "Akun 526115 | kosong: Volume, Satuan",
-   "tl": "Lengkapi volume & satuan dari kontrak/BAST"
-  },
-  {
-   "k": "09. Volume/satuan kosong (akun bantuan)",
-   "no": "EP-01MA3FSA077ZA7AD8Q2XGPBK7N",
    "d": "Akun 526115 | kosong: Volume, Satuan",
    "tl": "Lengkapi volume & satuan dari kontrak/BAST"
   },
