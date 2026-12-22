@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-22T16:18:00+07:00",
+ "data_per": "2026-12-22T16:27:00+07:00",
  "hari_ini": "2026-12-22",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -11152,8 +11152,8 @@
    "provinsi": "DKI Jakarta",
    "kab": "",
    "nilai": 2829840000,
-   "bayar": 0,
-   "sisa": 2829840000,
+   "bayar": 1414920000,
+   "sisa": 1414920000,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -39980,8 +39980,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567717.061.526115.01805EC.5890RDK",
    "komoditas": "",
    "provinsi": "GORONTALO",
    "kab": "Gorontalo",
@@ -39996,7 +39996,7 @@
    "sisa_hari": 9,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -40006,8 +40006,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567717.061.526115.01805EC.5890RDK",
    "komoditas": "",
    "provinsi": "PAPUA BARAT",
    "kab": "",
@@ -40022,7 +40022,7 @@
    "sisa_hari": 9,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -41027,7 +41027,7 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
-   "d": "47 hari sejak 05/11/2026 | bayar -",
+   "d": "47 hari sejak 05/11/2026 | bayar 50%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
@@ -41091,24 +41091,6 @@
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
-   "k": "04. Nilai pembayaran kosong",
-   "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
-   "d": "",
-   "tl": "Isi 0 bila belum ada pembayaran"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "9688/PL.030/E.9/12/2026",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "9689/PL.030/E.9/12/2026",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
    "k": "06. KRO kosong",
    "no": "9691/PL.030/E.9/12/2026",
    "d": "",
@@ -41147,13 +41129,13 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "9688/PL.030/E.9/12/2026",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
    "k": "08. Kegiatan kosong",
    "no": "9689/PL.030/E.9/12/2026",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
