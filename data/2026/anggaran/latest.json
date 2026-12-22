@@ -33072,25 +33072,18 @@
   "s2": {
    "pagu": 6065691767000,
    "realMyIntress": 3557392237837,
-   "manualBayar": 1414920000,
+   "manualBayar": 0,
    "manualBayarKontrak": 3626309999,
-   "tambahan": {
-    "1777": 0,
-    "1779": 0,
-    "1780": 0,
-    "5888": 0,
-    "5889": 1414920000,
-    "5890": 0
-   },
-   "real": 3558807157837,
+   "tambahan": {},
+   "real": 3557392237837,
    "os": 1825264025566,
-   "realOs": 5384071183403,
+   "realOs": 5382656263403,
    "blokir": 14253000000,
-   "pctReal": 58.67108475901228,
+   "pctReal": 58.64775815333645,
    "pctOs": 30.091605305370607,
-   "pctRealOs": 88.7626900643829,
-   "sisa": 667367583597,
-   "pctSisa": 11.237309935617105,
+   "pctRealOs": 88.73936345870706,
+   "sisa": 668782503597,
+   "pctSisa": 11.26063654129294,
    "jenis": [
     {
      "nama": "Belanja Pegawai",
@@ -33101,8 +33094,8 @@
     {
      "nama": "Belanja Barang",
      "pagu": 6001738589000,
-     "real": 3495253970414,
-     "pct": 58.23735770198505
+     "real": 3493839050414,
+     "pct": 58.213782533239886
     },
     {
      "nama": "Belanja Modal",
@@ -33115,8 +33108,8 @@
     {
      "nama": "Kantor Pusat",
      "pagu": 4597754616000,
-     "real": 2752688571245,
-     "pct": 59.87028019428777
+     "real": 2751273651245,
+     "pct": 59.839506042159776
     },
     {
      "nama": "Kantor Daerah",
@@ -33197,12 +33190,12 @@
      "nama": "5889  |  Hilirisasi Hasil Perkebunan",
      "pagu": 15327183000,
      "blokir": 0,
-     "real": 5522467124,
-     "pct": 36.030542102876964,
+     "real": 4107547124,
+     "pct": 26.799100160805807,
      "os": 9804220587,
-     "realOs": 15326687711,
-     "pct2": 99.99676855818842,
-     "sisa": 495289,
+     "realOs": 13911767711,
+     "pct2": 90.76532661611726,
+     "sisa": 1415415289,
      "kode": "5889",
      "kunci": "5889"
     }
@@ -33211,12 +33204,12 @@
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 3558807157837,
-    "pct": 58.67108475901228,
+    "real": 3557392237837,
+    "pct": 58.64775815333645,
     "os": 1825264025566,
-    "realOs": 5384071183403,
-    "pct2": 88.7626900643829,
-    "sisa": 667367583597,
+    "realOs": 5382656263403,
+    "pct2": 88.73936345870706,
+    "sisa": 668782503597,
     "total": true
    }
   },
@@ -33334,12 +33327,12 @@
      "nama": "Direktorat Hilirisasi Hasil Perkebunan",
      "pagu": 15327183000,
      "blokir": 0,
-     "real": 5522467124,
-     "pct": 36.030542102876964,
+     "real": 4107547124,
+     "pct": 26.799100160805807,
      "os": 9804220587,
-     "realOs": 15326687711,
-     "pct2": 99.99676855818842,
-     "sisa": 495289,
+     "realOs": 13911767711,
+     "pct2": 90.76532661611726,
+     "sisa": 1415415289,
      "kunci": "Direktorat Hilirisasi Hasil Perkebunan"
     }
    ],
@@ -33347,16 +33340,16 @@
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 3558807157837,
-    "pct": 58.67108475901228,
+    "real": 3557392237837,
+    "pct": 58.64775815333645,
     "os": 1825264025566,
-    "realOs": 5384071183403,
-    "pct2": 88.7626900643829,
-    "sisa": 667367583597,
+    "realOs": 5382656263403,
+    "pct2": 88.73936345870706,
+    "sisa": 668782503597,
     "total": true
    },
    "notes": [
-    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 9.804.220.587,- dan realisasi termasuk pembayaran hibah Rp 1.414.920.000,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS."
+    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 9.804.220.587,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS."
    ]
   },
   "kontrak_aktif": 1548
