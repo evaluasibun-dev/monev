@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-22T15:47:00+07:00",
+ "data_per": "2026-12-22T15:49:00+07:00",
  "hari_ini": "2026-12-22",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -39980,8 +39980,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "5888",
-   "kro": "567717.061.521211.01805EC.5888RAI",
+   "kode_keg": "5890",
+   "kro": "567717.061.521211.01805EC.5890RAG",
    "komoditas": "",
    "provinsi": "Papua",
    "kab": "",
@@ -41219,7 +41219,7 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "EP-01MA3NRV4XH02A2AREFTNME33Z",
-   "d": "Kode keg: 5888",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
