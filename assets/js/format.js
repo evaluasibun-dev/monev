@@ -50,6 +50,8 @@
     /** 48.7 → "48,7%" (masukan sudah dalam persen) */
     persen: function (p) {
       if (!sah(p)) return "–";
+      // Belum penuh tidak pernah tampil 100,0% (mis. 99,997% → 99,9%)
+      if (Math.abs(p) < 100 && Math.abs(p) >= 99.95) return tanda(p) + "99,9%";
       return tanda(p) + angka(p, 1) + "%";
     },
     /** Rasio a/b dalam persen; b nol → "–" */

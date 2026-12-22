@@ -342,7 +342,7 @@ Tiga kotak sejajar: nomor dalam lingkaran 30 px, judul, keterangan. Selesai = li
 | Rupiah ringkas | Rp + miliar 1 desimal | Rp 812,4 M |
 | Rupiah juta | Rp + juta tanpa desimal | Rp 420 Jt |
 | Rupiah lengkap (rekonsiliasi) | titik ribuan | Rp 3.977.315.566.857 |
-| Persen | 1 desimal | 48,7% |
+| Persen | 1 desimal; di bawah 100 tidak pernah dibulatkan ke 100,0 (99,97% → 99,9%) | 48,7% |
 | Selisih | tanda + atau − (minus sejati) | +Rp 12 Jt · −0,3 poin |
 | Luas | ha, titik ribuan | 1.250 ha |
 | Benih | batang atau mata, titik ribuan | 137.500 batang |
@@ -353,7 +353,7 @@ Tiga kotak sejajar: nomor dalam lingkaran 30 px, judul, keterangan. Selesai = li
 
 **PDF rekap Bantuan** (keputusan pemilik portal 18 Nov 2026): PDF rekap nasional, per provinsi, dan semua provinsi memakai rupiah murni (rupiah utuh bertitik ribuan, satuan "(Rp)" di kepala kolom), sama dengan tabel di layar. Setiap kolom angka selebar isi terpanjangnya (tidak terpotong baris), huruf sebesar mungkin sampai 10 pt selama tabel muat lebar A4 lanskap (tabel nasional 16 kolom ± 6,6 pt), sisa lebar untuk kolom kegiatan lalu dibagi rata. Kartu angka Rekap nasional dan Rekap per provinsi tetap Rp ringkas. Sumber: `assets/js/rekap-dokumen.js`.
 
-Istilah baku: SP2D, outstanding (OS), SP2D + OS, pagu, blokir, CPCL, SK penetapan, HOK, RPATA, KRO, RO, unit kerja, satker, Reguler, ABT, proyeksi laju sekarang, proyeksi semua kontrak dibayar, kebutuhan per hari kerja, penyebab perubahan, pembayaran kontrak, realisasi di luar kontrak, adendum nilai, kontrak keluar, selisih tak terurai, titik pembanding, belum terkontrak, bantuan barang, pengadaan lain, di luar lingkup, harga satuan, kelompok barang, harga DIPA, rata-rata tertimbang, pagar Tukey, menyimpang.
+Istilah baku: SP2D, outstanding (OS), SP2D + OS, pagu, blokir, CPCL, SK penetapan, HOK, RPATA, KRO, RO, unit kerja, satker, Reguler, ABT, proyeksi laju sekarang, proyeksi semua kontrak dibayar, kebutuhan per hari kerja, penyebab perubahan, pembayaran kontrak, realisasi di luar kontrak, asal perubahan SP2D, akun kontrak belum tercatat dibayar, beda waktu pencatatan, adendum nilai, kontrak keluar, selisih tak terurai, titik pembanding, belum terkontrak, bantuan barang, pengadaan lain, di luar lingkup, harga satuan, kelompok barang, harga DIPA, rata-rata tertimbang, pagar Tukey, menyimpang.
 Nama unit kerja: Sekretariat, Dit. Sawit dan Aneka Palma, Dit. Pelindungan, Dit. Semusim dan Tahunan, Dit. Hilirisasi, Dit. Perbenihan, BBPPTP Medan, BBPPTP Surabaya, BBPPTP Ambon, BPTP Pontianak.
 Urutan komoditas: Kelapa, Kopi, Kakao, Pala, Lada, Jambu mete, Tebu.
 

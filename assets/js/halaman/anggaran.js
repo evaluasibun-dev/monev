@@ -872,7 +872,7 @@
 
   function unduhBantuan(jenis, ctx) {
     var f = Monev.unduhCSV, ta = ctx.ta, B = bantuanData(ctx.j, ctx.rw);
-    var bulat = function (p) { return p == null ? "" : +p.toFixed(1); };
+    var bulat = function (p) { return p == null ? "" : (Math.abs(p) < 100 && Math.abs(p) >= 99.95 ? (p < 0 ? -99.9 : 99.9) : +p.toFixed(1)); };
     var kolNaik = "Selisih SP2D vs FA16 per " + (B.lalu ? B.lalu.tanggal : "–") + " (Rp)";
     if (jenis === "bantuan-ro" || jenis === "bantuan-satker") {
       var satker = jenis === "bantuan-satker", out = [];
@@ -1444,7 +1444,7 @@
   /* ================= CSV ================= */
   function unduh(jenis, ctx) {
     var f = Monev.unduhCSV, ta = ctx.ta, j = ctx.j;
-    var bulat = function (p) { return p == null ? "" : +p.toFixed(1); };
+    var bulat = function (p) { return p == null ? "" : (Math.abs(p) < 100 && Math.abs(p) >= 99.95 ? (p < 0 ? -99.9 : 99.9) : +p.toFixed(1)); };
     var baris = function (r) { return [r.unmapped ? 0 : r.pagu, r.blokir == null ? "" : r.blokir, r.real, bulat(r.pct), r.os, r.realOs, bulat(r.pct2), r.blokir == null ? "" : r.sisa]; };
     var kepalaUang = ["Pagu (Rp)", "Blokir (Rp)", "Realisasi SP2D (Rp)", "% SP2D", "Outstanding (Rp)", "SP2D + OS (Rp)", "% SP2D + OS", "Sisa (Rp)"];
     if (/^bantuan-/.test(jenis)) { unduhBantuan(jenis, ctx); return; }
