@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-22T09:11:00+07:00",
+ "data_per": "2026-12-22T16:19:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2814,15 +2814,15 @@
    "tgl": "2026-12-22",
    "unit": "Sekretariat Direktorat Jenderal Perkebunan",
    "pagu": 47460456000,
-   "real": 46556138269,
-   "os": 52999996
+   "real": 46558078269,
+   "os": 0
   },
   {
    "tgl": "2026-12-22",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "pagu": 374877225000,
    "real": 307447388243,
-   "os": 4690103855
+   "os": 4747381855
   },
   {
    "tgl": "2026-12-22",
@@ -2835,43 +2835,43 @@
    "tgl": "2026-12-22",
    "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 218140895000,
-   "real": 147783088285,
-   "os": 32229918948
+   "real": 171673960332,
+   "os": 8339046901
   },
   {
    "tgl": "2026-12-22",
    "unit": "Direktorat Perbenihan Perkebunan",
    "pagu": 2630440887000,
-   "real": 1657340609018,
-   "os": 803807050922
+   "real": 1918180355291,
+   "os": 598900382972
   },
   {
    "tgl": "2026-12-22",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "pagu": 308054057000,
    "real": 186018762382,
-   "os": 77202163304
+   "os": 76926524304
   },
   {
    "tgl": "2026-12-22",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1685325294000,
-   "real": 894430338030,
-   "os": 515192961558
+   "real": 959185824730,
+   "os": 471449712768
   },
   {
    "tgl": "2026-12-22",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "pagu": 774540063000,
    "real": 304145560859,
-   "os": 380193800136
+   "os": 362658849222
   },
   {
    "tgl": "2026-12-22",
    "unit": "Direktorat Hilirisasi Hasil Perkebunan",
    "pagu": 15327183000,
-   "real": 5522467124,
-   "os": 9804220587
+   "real": 4107547124,
+   "os": 11219140587
   }
  ]
 }
