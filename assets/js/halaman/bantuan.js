@@ -800,7 +800,7 @@
 
   function aksi(r) {
     var t = tabDari(r);
-    if (t === "jejak" && !Monev.tahun.berjalan()) return "";
+    if (t === "jejak" && !Monev.tahun.adaSisbun()) return "";
     if (t === "jejak") return '<button type="button" class="tombol tombol-sekunder" data-bantuan-aksi="perbarui">Perbarui dari Sisbun</button>' +
       '<button type="button" class="tombol tombol-utama" data-bantuan-aksi="slide">Tampilkan sebagai slide</button>';
     if (t === "nasional") return '<button type="button" class="tombol tombol-pdf" data-bantuan-aksi="pdf-nasional">Unduh PDF</button>' +
@@ -914,6 +914,14 @@
       clearTimeout(timerAuto);
       el.innerHTML = Monev.data.tampil.kosong("Jejak komoditas hanya untuk tahun berjalan",
         "Data Sisbun selalu memuat program tahun berjalan, jadi tidak dipakai untuk TA " + ta + ". Capaian fisik TA " + ta + " ada di Rekap nasional dari hasil integrasi.",
+        { label: "Buka Rekap nasional", href: "#bantuan-nasional" });
+      return;
+    }
+    if (tab === "jejak" && !Monev.tahun.adaSisbun(ta)) {
+      /* Tahun berjalan tanpa API Sisbun (config.js SISBUN_API; mis. TA 2027 sebelum API baru tersedia, 22 Des 2026). */
+      clearTimeout(timerAuto);
+      el.innerHTML = Monev.data.tampil.kosong("Sisbun TA " + ta + " belum tersedia",
+        "Jejak komoditas TA " + ta + " tampil setelah API Sisbun TA " + ta + " tersedia. Rekap anggaran bantuan ada di Rekap nasional.",
         { label: "Buka Rekap nasional", href: "#bantuan-nasional" });
       return;
     }

@@ -46,12 +46,12 @@
   function muat(daftar, segar) {
     daftar.forEach(function (t) {
       if (t.status === "belum_dimulai" || (DATA[t.ta] && !segar)) return;
-      var d = DATA[t.ta] = { j: undefined, K: undefined, rekap: undefined, Sb: t.status === "berjalan" ? undefined : { nonaktif: true } };
+      var d = DATA[t.ta] = { j: undefined, K: undefined, rekap: undefined, Sb: Monev.tahun.adaSisbun(t.ta) ? undefined : { nonaktif: true } };
       var set = function (k) { return function (v) { d[k] = v; gambarUlang(); }; };
       opsional(Monev.data.muatTahun("anggaran/latest.json", t.ta)).then(set("j"));
       opsional(Monev.menu.kontrak._muat(t.ta)).then(set("K"));
       opsional(Monev.data.muatTahun("integrasi/rekap.json", t.ta)).then(set("rekap"));
-      if (t.status === "berjalan") window.Sisbun.ambilBersama(false).then(function (o) { return o; }, function () { return { gagal: true }; }).then(set("Sb"));
+      if (Monev.tahun.adaSisbun(t.ta)) window.Sisbun.ambilBersama(false, t.ta).then(function (o) { return o; }, function () { return { gagal: true }; }).then(set("Sb"));
     });
   }
 
@@ -123,21 +123,20 @@
   }
 
   function langkahBaru(daftar) {
-    var berjalan = daftar.filter(function (t) { return t.status === "berjalan"; })[0];
     var baru = daftar.filter(function (t) { return t.status === "belum_dimulai"; })[0];
     if (!baru) return seksiPolos("Membuka tahun baru (admin)", '<p class="paragraf-kecil">Semua tahun di data/tahun.json sudah dibuka.</p>');
-    var n = baru.ta, lama = berjalan ? berjalan.ta : n - 1;
+    var n = baru.ta, lama = n - 1;   /* dua tahun bisa berjalan bersamaan (Jan–Mar 2027), jadi sumber = tahun tepat sebelumnya */
     var L = [
-      "Buat folder data TA " + n + " di repo monev (data/" + n + ") dan di Shared Drive.",
-      "Buat Spreadsheet database kontrak TA " + n + " dari templat yang sama, dimulai kosong.",
-      "Isi target serapan, blokir, dan daftar kegiatan atau unit kerja bila ada perubahan struktur.",
-      "Master Lokus, pengguna, dan peran dipakai bersama, tidak perlu diisi ulang.",
-      "Di data/tahun.json: ubah status TA " + n + " menjadi \"berjalan\" dan jadikan " + n + " tahun bawaan (\"bawaan\": " + n + ").",
-      "Tutup TA " + lama + ": ubah statusnya menjadi \"ditutup\". Unggahan berikutnya ditolak; data tetap bisa dibuka sebagai arsip."
+      "Buat folder TA " + n + " di Drive (subfolder 00_DARI_" + lama + " sampai 04_OUTPUT) dan folder data/" + n + " di repo monev.",
+      "Buat Spreadsheet kosong \"Monitoring Data Kontrak TA " + n + "\" beserta Apps Script dengan kode yang sama, lalu jalankan menu Siapkan tahun anggaran (referensi dan Master Lokus disalin dari TA " + lama + ").",
+      "Isi Script Properties proyek TA " + n + " (TA, alamat halaman kerja, Pengguna bersama, folder Drive, token GitHub), buat deployment login, lalu isi target serapan, blokir, dan hari libur.",
+      "Pengguna dan peran dipakai bersama semua tahun lewat satu Spreadsheet Pengguna, tidak perlu diisi ulang.",
+      "Di data/tahun.json: beri TA " + n + " status \"berjalan\" dengan tanggal \"mulai\" dan \"ganti_bawaan\"; portal beralih sendiri pada tanggal itu.",
+      "Tutup TA " + lama + " setelah pemantauan selesai: status \"ditutup\" di tahun.json dan Script Properties TA_DITUTUP = 1. Unggahan berikutnya ditolak; data tetap bisa dibuka sebagai arsip."
     ];
     return '<section class="seksi" id="tahun-baru" tabindex="-1"><h2>Membuka tahun baru (admin)</h2><ol class="langkah-tahun isi-rata">' +
       L.map(function (x, i) { return '<li><span class="langkah-nomor" aria-hidden="true">' + (i + 1) + "</span><span>" + e(x) + "</span></li>"; }).join("") + "</ol>" +
-      '<div class="baris-alat">' + tombolMasuk("Siapkan TA " + n) + '<span class="catatan">Langkah di atas dikerjakan admin secara manual (RENCANA Tahap 8); belum ada tombol otomatis di halaman kerja.</span></div></section>';
+      '<div class="baris-alat">' + tombolMasuk("Siapkan TA " + n) + '<span class="catatan">Langkah di atas dikerjakan admin (panduan lengkap: monev-gas/docs/TA-BARU.md); tidak ada tombol otomatis di halaman kerja.</span></div></section>';
   }
   function seksiPolos(judul, isi) { return '<section class="seksi"><h2>' + e(judul) + "</h2>" + isi + "</section>"; }
 

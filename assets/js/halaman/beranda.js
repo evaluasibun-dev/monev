@@ -31,6 +31,8 @@
   /* Sisbun hanya untuk tahun berjalan (API tanpa pilihan tahun). */
   function nonaktif(x) { return x && x.nonaktif; }
   var TEKS_SISBUN = "Sisbun hanya memuat tahun berjalan";
+  /* Tahun berjalan tanpa API Sisbun (config.js SISBUN_API, mis. TA 2027 sebelum API baru tersedia). */
+  function teksSisbun() { return D.Sb && D.Sb.teks ? D.Sb.teks : TEKS_SISBUN; }
   function siap(x) { return x && !x.gagal && !x.nonaktif; }
   function opsional404(p) {
     return p.catch(function (err) { if (err && err.status === 404) return null; return { gagal: true }; });
@@ -54,6 +56,7 @@
     }).then(ulang(set("harian")));
     MK()._muat(ta).then(function (j) { return j; }, function (err) { return err && err.status === 404 ? null : { gagal: true }; }).then(ulang(set("K")));
     if (!Monev.tahun.berjalan(ta)) D.Sb = { nonaktif: true };
+    else if (!Monev.tahun.adaSisbun(ta)) D.Sb = { nonaktif: true, teks: "Sisbun TA " + ta + " belum tersedia", chip: "belum tersedia" };
     else S().ambilBersama(false).then(function (o) { return o; }, function () { return { gagal: true }; }).then(ulang(set("Sb")));
     opsional404(muat("integrasi/rekap.json")).then(ulang(set("rekap")));
   }
@@ -96,7 +99,7 @@
     var daftar = [
       ["SP2D MyIntress", v(D.j, function () { return m.dataPer; }), { kosong: kosong(D.j) }],
       ["Kontrak MyIntress", v(D.K, function (K) { return K.data_per; }), { kosong: kosong(D.K) }],
-      ["Sisbun", v(D.Sb, function (s) { return s.asof; }), { lama: siap(D.Sb) && D.Sb.lama, kosong: nonaktif(D.Sb) ? "hanya tahun berjalan" : kosong(D.Sb) }],
+      ["Sisbun", v(D.Sb, function (s) { return s.asof; }), { lama: siap(D.Sb) && D.Sb.lama, kosong: nonaktif(D.Sb) ? (D.Sb.chip || "hanya tahun berjalan") : kosong(D.Sb) }],
       ["Integrasi SAKTI–SAT 3", v(D.rekap, function (r) { return r.data_per; }), { kosong: kosong(D.rekap) }]
     ];
     return '<section class="baris-sumber" aria-label="Status sumber data">' + daftar.map(function (d) { return chipSumber(d[0], d[1], d[2]); }).join("") + "</section>";
@@ -142,7 +145,7 @@
     }
     /* Bantuan: angka utama Jejak */
     if (D.Sb === undefined) html += kartu({ memuat: true, label: "Lahan sasaran ditanam" });
-    else if (!siap(D.Sb)) html += kartu({ label: "Lahan sasaran ditanam", nilai: "–", ket: nonaktif(D.Sb) ? TEKS_SISBUN : "Sisbun gagal dibaca", tautan: nonaktif(D.Sb) ? "Rekap nasional" : "Jejak bantuan",
+    else if (!siap(D.Sb)) html += kartu({ label: "Lahan sasaran ditanam", nilai: "–", ket: nonaktif(D.Sb) ? teksSisbun() : "Sisbun gagal dibaca", tautan: nonaktif(D.Sb) ? "Rekap nasional" : "Jejak bantuan",
       href: nonaktif(D.Sb) ? "#bantuan-nasional" : "#bantuan" });
     else {
       var H = headline();
@@ -172,7 +175,7 @@
     var H = adaB ? headline() : null, O = adaB ? olahKom() : null;
     var langkah = function (nama, nilai, p, ket, opsi) { L.push({ nama: nama, nilai: nilai, p: p, ket: ket, o: opsi || {} }); };
     var belumR = muatR ? "memuat…" : gagal(D.rekap) ? "rekap gagal dimuat" : "hasil integrasi belum terbit";
-    var belumB = muatB ? "memuat…" : nonaktif(D.Sb) ? TEKS_SISBUN : "Sisbun gagal dibaca";
+    var belumB = muatB ? "memuat…" : nonaktif(D.Sb) ? teksSisbun() : "Sisbun gagal dibaca";
 
     if (K && K.pagu) langkah("Pagu", "100%", 100, rpM(K.pagu) + " pagu bantuan · SAKTI");
     else langkah("Pagu", "–", 0, belumR === "memuat…" ? belumR : K ? "pagu bantuan belum ada" : belumR);
@@ -273,7 +276,7 @@
   function jejakKomoditas() {
     var kanan = '<a class="tautan-kecil" href="#bantuan-provinsi">Rekap per provinsi</a>';
     if (D.Sb === undefined) return seksi("Jejak tujuh komoditas", memuatKecil(2), kanan);
-    if (nonaktif(D.Sb)) return seksi("Jejak tujuh komoditas", '<p class="paragraf-kecil">' + e(TEKS_SISBUN) + ", jadi status komoditas TA " + e(D.ta) + " tidak ditampilkan. Capaian fisik tahun ini ada di Rekap nasional.</p>", '<a class="tautan-kecil" href="#bantuan-nasional">Rekap nasional</a>');
+    if (nonaktif(D.Sb)) return seksi("Jejak tujuh komoditas", '<p class="paragraf-kecil">' + e(teksSisbun()) + ", jadi status komoditas TA " + e(D.ta) + " tidak ditampilkan. Capaian fisik tahun ini ada di Rekap nasional.</p>", '<a class="tautan-kecil" href="#bantuan-nasional">Rekap nasional</a>');
     if (!siap(D.Sb)) return seksi("Jejak tujuh komoditas", '<p class="paragraf-kecil">Data Sisbun gagal dibaca. <button type="button" class="tautan-sel" data-beranda-ulang>Coba lagi</button></p>', kanan);
     var O = olahKom();
     var isi = '<div class="grid-komoditas-beranda">' + MB().KOMODITAS.map(function (k) {

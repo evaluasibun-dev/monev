@@ -139,9 +139,11 @@
   function siapkanMasuk() {
     var a = document.getElementById("tombol-masuk");
     var url = Monev.urlMasuk("unggah");
+    /* Dipanggil lagi setelah tahun.json terbaca dan saat tahun diganti: alamat halaman kerja per TA (config.js MASUK_URL_TA). */
     if (url) {
       a.href = url;
       a.rel = "noopener";
+      a.removeAttribute("role"); a.removeAttribute("aria-disabled"); a.removeAttribute("title"); a.removeAttribute("aria-label");
     } else {
       a.removeAttribute("href");
       a.setAttribute("role", "link");
@@ -165,8 +167,8 @@
     });
 
     Monev.tahun.siapkan().then(function () {
-      perbaruiStatusData();
-      Monev.tahun.saatBerubah(function () { perbaruiStatusData(); render(); });
+      perbaruiStatusData(); siapkanMasuk();
+      Monev.tahun.saatBerubah(function () { perbaruiStatusData(); siapkanMasuk(); render(); });
       window.addEventListener("hashchange", render);
       render();
     }).catch(function () {

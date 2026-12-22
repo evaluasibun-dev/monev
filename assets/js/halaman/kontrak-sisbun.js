@@ -9,12 +9,14 @@
 (function () {
   "use strict";
 
-  var API = "https://hilirisasibun.sisbun.com/api/realisasi-benih/summary-kawasan/data";
+  /* Alamat API per tahun anggaran (config.js SISBUN_API, 22 Des 2026). */
+  function api() { var a = Monev.sisbunApi(); if (!a) throw new Error("API Sisbun TA " + Monev.tahun.aktif() + " belum tersedia"); return a; }
   var KOM = { Kelapa: "KELAPA", Kopi: "KOPI", Kakao: "KAKAO", Pala: "PALA", Lada: "LADA", "Jambu mete": "JAMBU METE", Tebu: "TEBU" };
   var NAMA = { KELAPA: "Kelapa", KOPI: "Kopi", KAKAO: "Kakao", PALA: "Pala", LADA: "Lada", "JAMBU METE": "Jambu mete", TEBU: "Tebu" };
   var BTG_HA = { KELAPA: 110, "JAMBU METE": 110, KOPI: 1000, KAKAO: 1000, PALA: 120, LADA: 1600 };   // Keputusan 11
   var CAKUPAN = [["5888", "526115"], ["5890", "521822"]];
-  var CACHE = "monev-kontrak-sisbun-v1", UMUR = 29 * 60 * 1000;
+  var CACHE_DASAR = "monev-kontrak-sisbun-v1", UMUR = 29 * 60 * 1000;
+  function kunciCache() { var ta = Monev.tahun.aktif(); return ta === 2026 ? CACHE_DASAR : CACHE_DASAR + "-" + ta; }
   var ST = [
     ["belum", "Belum masuk Sisbun", "bad"], ["kurang", "Volume Sisbun kurang", "warn"], ["cek", "Perlu dicek", "neutral"],
     ["tercatat", "Tercatat di Sisbun", "ok"], ["luar", "Di luar cakupan Sisbun", "neutral"]
@@ -48,7 +50,7 @@
   function url(where, lengkap) {
     var q = { where: JSON.stringify(where), fuzzy: "false", perPage: "500" };
     if (lengkap) q.compact = "false";
-    return API + "?" + new URLSearchParams(q);
+    return api() + "?" + new URLSearchParams(q);
   }
   function ambil(where, lengkap) {
     var coba = function (n) {
@@ -84,7 +86,7 @@
   function muatSisbun(kemajuan, paksa) {
     if (!paksa) {
       try {
-        var c = JSON.parse(localStorage.getItem(CACHE) || "null");
+        var c = JSON.parse(localStorage.getItem(kunciCache()) || "null");
         if (c && c.K && Date.now() - new Date(c.diambil).getTime() < UMUR) return Promise.resolve(c);
       } catch (er) { /* abaikan */ }
     }
@@ -109,7 +111,7 @@
         });
       });
       return antre(tugas, 6, kemajuan).then(function () {
-        try { localStorage.setItem(CACHE, JSON.stringify(out)); } catch (er) { /* penyimpanan penuh */ }
+        try { localStorage.setItem(kunciCache(), JSON.stringify(out)); } catch (er) { /* penyimpanan penuh */ }
         return out;
       });
     });
@@ -450,6 +452,11 @@
       if (!Monev.tahun.berjalan(ta)) {
         el.innerHTML = Monev.data.tampil.kosong("Sandingan Sisbun hanya untuk tahun berjalan",
           "Sisbun Hilirisasi hanya menyediakan data tahun berjalan, jadi kontrak TA " + ta + " tidak bisa disandingkan.");
+        return;
+      }
+      if (!Monev.tahun.adaSisbun(ta)) {
+        el.innerHTML = Monev.data.tampil.kosong("Sisbun TA " + ta + " belum tersedia",
+          "Sandingan kontrak dengan Sisbun tampil setelah API Sisbun TA " + ta + " tersedia.");
         return;
       }
       if (!el.dataset.sbPasang) { pasang(el); el.dataset.sbPasang = "1"; }

@@ -8,7 +8,10 @@
 (function () {
   "use strict";
 
-  var API = "https://hilirisasibun.sisbun.com/api/realisasi-benih/summary-kawasan/data";
+  /* Alamat API per tahun anggaran (config.js SISBUN_API, 22 Des 2026). ta kosong = tahun aktif. */
+  function taDari(ta) { return ta || Monev.tahun.aktif(); }
+  function api(ta) { ta = taDari(ta); var a = Monev.sisbunApi(ta); if (!a) throw new Error("API Sisbun TA " + ta + " belum tersedia"); return a; }
+  var API = Monev.config.SISBUN_API[2026];   /* hanya untuk ekspor lama Monev.sisbun.API */
   var KOM = [["Kelapa", "KELAPA"], ["Kopi", "KOPI"], ["Kakao", "KAKAO"], ["Pala", "PALA"], ["Lada", "LADA"], ["Jambu mete", "JAMBU METE"], ["Tebu", "TEBU"]];
   var BTG_PER_HA = { KELAPA: 110 };
   var SATKER = [["DKI JAKARTA", "Ditjenbun Pusat"], ["BBPPTP MEDAN", "BBPPTP Medan"], ["BBPPTP SURABAYA", "BBPPTP Surabaya"],
@@ -16,7 +19,9 @@
   var TANPA_PUPUK = ["Tebu", "Kopi", "Kakao"];
   var BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
   var BULAN_KEY = BULAN.map(function (b) { return b.toLowerCase(); });
-  var CACHE = "monev-bantuan-sisbun-v1";
+  var CACHE_DASAR = "monev-bantuan-sisbun-v1";
+  /* TA 2026 tetap memakai kunci lama supaya cache yang ada terbaca; tahun lain kuncinya sendiri. */
+  function kunciCache(ta) { ta = taDari(ta); return ta === 2026 ? CACHE_DASAR : CACHE_DASAR + "-" + ta; }
   var TAHAP = ["CPCL terdata", "SK penetapan", "Kontrak benih", "Persemaian", "Salur benih", "Tanam (HOK)"];
   var STATUS = {
     sesuai: { label: "Sesuai jadwal", chip: "ok" }, cepat: { label: "Perlu dipercepat", chip: "warn" },
@@ -36,20 +41,22 @@
       .replace(/\bDki\b/, "DKI").replace(/^Daerah Istimewa Yogyakarta$/, "DIY");
   }
 
-  function url(where) {
-    return API + "?" + new URLSearchParams({ where: JSON.stringify(where), fuzzy: "false", perPage: "500" });
+  function url(where, ta) {
+    return api(ta) + "?" + new URLSearchParams({ where: JSON.stringify(where), fuzzy: "false", perPage: "500" });
   }
-  function ambilJSON(where, batas) {
+  function ambilJSON(where, batas, ta) {
+    var alamat;
+    try { alamat = url(where, ta); } catch (er) { return Promise.reject(er); }
     var ctl = window.AbortController ? new AbortController() : null;
     var t = ctl ? setTimeout(function () { ctl.abort(); }, batas || 30000) : null;
-    return fetch(url(where), { signal: ctl ? ctl.signal : undefined, headers: { Accept: "application/json" } })
+    return fetch(alamat, { signal: ctl ? ctl.signal : undefined, headers: { Accept: "application/json" } })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
       .finally(function () { if (t) clearTimeout(t); });
   }
 
   /** Satu komoditas → {nama, kom, asof, t, c, v, vb, r, rb, provs, plan} (ha, btg/mata) */
-  function ambil(nama, kom) {
-    return ambilJSON({ komoditas: kom }).then(function (d) {
+  function ambil(nama, kom, ta) {
+    return ambilJSON({ komoditas: kom }, 0, ta).then(function (d) {
       var T = d.regional_summary.totals || {}, per = BTG_PER_HA[kom];
       var vol = function (x) { return per ? n(x.volume_kontrak_btg) / per : n(x.jumlah_benih_ha); };
       var cs = ((d.commodity_summary || {}).rows || []).filter(function (x) { return x.komoditas === kom; })[0] || {};
@@ -64,30 +71,33 @@
     });
   }
 
-  function bacaCache() { try { return JSON.parse(localStorage.getItem(CACHE) || "null"); } catch (e) { return null; } }
+  function bacaCache(ta) { try { return JSON.parse(localStorage.getItem(kunciCache(ta)) || "null"); } catch (e) { return null; } }
 
   /** Tujuh komoditas sekaligus → {S: {Kelapa: …}, asof, diambil (ISO), lama: bool}. Gagal → cache terakhir (lama: true). */
-  function ambilSemua() {
-    return Promise.all(KOM.map(function (k) { return ambil(k[0], k[1]); })).then(function (hasil) {
+  function ambilSemua(ta) {
+    ta = taDari(ta);
+    return Promise.all(KOM.map(function (k) { return ambil(k[0], k[1], ta); })).then(function (hasil) {
       var S = {}; hasil.forEach(function (s) { S[s.nama] = s; });
       var o = { S: S, asof: hasil[0].asof, diambil: new Date().toISOString(), lama: false };
-      try { localStorage.setItem(CACHE, JSON.stringify(o)); } catch (e) { /* penyimpanan penuh atau dimatikan */ }
+      try { localStorage.setItem(kunciCache(ta), JSON.stringify(o)); } catch (e) { /* penyimpanan penuh atau dimatikan */ }
       return o;
     }).catch(function (err) {
-      var c = bacaCache();
+      var c = bacaCache(ta);
       if (c && c.S) { c.lama = true; c.galat = err && err.message; return c; }
       throw err;
     });
   }
 
   /** Dipakai bersama Beranda dan Bantuan: hasil yang berhasil ditarik < 29 menit lalu dipakai ulang (pembaruan otomatis Jejak tiap 30 menit). */
-  var bersama = null;
-  function ambilBersama(paksa) {
-    if (!paksa && bersama && Date.now() - bersama.waktu < 29 * 60 * 1000) return bersama.janji;
-    var janji = ambilSemua();
+  var bersama = {};   /* per tahun anggaran */
+  function ambilBersama(paksa, ta) {
+    ta = taDari(ta);
+    var b = bersama[ta];
+    if (!paksa && b && Date.now() - b.waktu < 29 * 60 * 1000) return b.janji;
+    var janji = ambilSemua(ta);
     var catat = { janji: janji, waktu: Date.now() };
-    bersama = catat;
-    janji.then(function (o) { if (o.lama && bersama === catat) bersama = null; }, function () { if (bersama === catat) bersama = null; });
+    bersama[ta] = catat;
+    janji.then(function (o) { if (o.lama && bersama[ta] === catat) delete bersama[ta]; }, function () { if (bersama[ta] === catat) delete bersama[ta]; });
     return janji;
   }
 
