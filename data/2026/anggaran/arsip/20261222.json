@@ -32737,10 +32737,10 @@
    {
     "KDKEG": "",
     "NAMA_KEGIATAN": "",
-    "jml_kontrak": 3,
-    "nilai_kontrak": 119808000,
+    "jml_kontrak": 1,
+    "nilai_kontrak": 36584000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 119808000
+    "sisa_kontrak": 36584000
    },
    {
     "KDKEG": "1777",
@@ -32785,10 +32785,10 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 759,
-    "nilai_kontrak": 3196526158588,
+    "jml_kontrak": 761,
+    "nilai_kontrak": 3196609382588,
     "realisasi_kontrak": 1989849215506,
-    "sisa_kontrak": 1206676943082
+    "sisa_kontrak": 1206760167082
    }
   ],
   "by_seg5": [
@@ -33039,10 +33039,10 @@
     "KODE_SATKER": "567717",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 134220000,
+    "jml_kontrak": 3,
+    "nilai_kontrak": 217444000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 134220000
+    "sisa_kontrak": 217444000
    },
    {
     "KODE_SATKER": "567717",
@@ -33057,10 +33057,10 @@
     "KODE_SATKER": "567717",
     "KDKEG": "",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 3,
-    "nilai_kontrak": 119808000,
+    "jml_kontrak": 1,
+    "nilai_kontrak": 36584000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 119808000
+    "sisa_kontrak": 36584000
    }
   ]
  },
@@ -33190,10 +33190,10 @@
      "blokir": 14191000000,
      "real": 2063921676198,
      "pct": 58.50489833255288,
-     "os": 1206676943082,
-     "realOs": 3270598619280,
-     "pct2": 92.70993270444612,
-     "sisa": 242986233720,
+     "os": 1206760167082,
+     "realOs": 3270681843280,
+     "pct2": 92.71229181124508,
+     "sisa": 242903009720,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -33224,15 +33224,15 @@
      "kunci": "5889"
     },
     {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 3 kontrak",
+     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 1 kontrak",
      "pagu": 0,
      "blokir": 0,
      "real": 0,
      "pct": 0,
-     "os": 119808000,
-     "realOs": 119808000,
+     "os": 36584000,
+     "realOs": 36584000,
      "pct2": 0,
-     "sisa": -119808000,
+     "sisa": -36584000,
      "kode": "",
      "unmapped": true
     }
