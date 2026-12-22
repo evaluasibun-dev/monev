@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-22T09:37:00+07:00",
+ "data_per": "2026-12-22T15:30:00+07:00",
  "hari_ini": "2026-12-22",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -11152,8 +11152,8 @@
    "provinsi": "DKI Jakarta",
    "kab": "",
    "nilai": 2829840000,
-   "bayar": 1414920000,
-   "sisa": 1414920000,
+   "bayar": 0,
+   "sisa": 2829840000,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -41063,7 +41063,7 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
-   "d": "47 hari sejak 05/11/2026 | bayar 50%",
+   "d": "47 hari sejak 05/11/2026 | bayar -",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
@@ -41179,6 +41179,12 @@
    "no": "EP-01M8TSTRJR6DQS5XH1KS22Q70B",
    "d": "7 hari sejak 15/12/2026 | bayar 0%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
+  },
+  {
+   "k": "04. Nilai pembayaran kosong",
+   "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
+   "d": "",
+   "tl": "Isi 0 bila belum ada pembayaran"
   },
   {
    "k": "07. Akun di KRO ≠ KODE COA",
