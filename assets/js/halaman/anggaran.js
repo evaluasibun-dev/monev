@@ -237,7 +237,7 @@
       kartu("SP2D + outstanding", persen(r.pct2), rpM(r.realOs) + " · potensi serapan") +
       kartu("Sisa anggaran", r.blokir == null ? "–" : rpM(r.sisa), "Pagu − blokir − (SP2D + OS)") +
       "</section>";
-    if (!m.lengkap) html += '<p class="catatan">Data ini masih bentuk lama (FA16 Segmen): blokir dan tambahan realisasi hibah belum tercatat, unit kerja Pusat diturunkan dari kode kegiatan. Angka slide 4 dan 5 tampil setelah data realisasi diterbitkan dari halaman kerja.</p>';
+    if (!m.lengkap) html += '<p class="catatan">Data ini masih bentuk lama (FA16 Segmen): blokir belum tercatat, unit kerja Pusat diturunkan dari kode kegiatan. Angka slide 4 dan 5 tampil setelah data realisasi diterbitkan dari halaman kerja.</p>';
     if (STATE.unit || STATE.kegiatan) html += '<p class="catatan">Kartu angka mengikuti saringan; tabel di bawah tetap utuh seperti paparan, baris terpilih ditandai.</p>';
 
     /* grafik batang, urutan baku */
@@ -250,14 +250,14 @@
 
     /* slide 4 */
     html += seksi("Realisasi kegiatan Ditjen Perkebunan",
-      '<span class="seksi-keterangan">' + (m.lengkap ? "Sama dengan slide 4 paparan" : "Diturunkan dari FA16 Segmen") + " · blokir dan tambahan hibah diubah admin</span>" +
+      '<span class="seksi-keterangan">' + (m.lengkap ? "Sama dengan slide 4 paparan" : "Diturunkan dari FA16 Segmen") + " · blokir diubah admin</span>" +
       tabelAnggaran(m.keg, m.totalKeg, ["Kode", "Kegiatan"], {
         pilih: function (x) { return STATE.kegiatan && x.kode === STATE.kegiatan; },
         sel: function (x) {
           return '<td class="mono">' + e(x.kode || "–") + "</td><td>" + e(x.nama) + (x.ket ? ' <span class="teks-redup">' + e(x.ket) + "</span>" : "") + "</td>";
         }
       }) +
-      '<p class="catatan">Realisasi SP2D = realisasi MyIntress + tambahan realisasi hibah yang belum tercatat di MyIntress. Outstanding = sisa semua kontrak aktif, termasuk kontrak selesai yang belum lunas. Baris diurutkan dari % realisasi SP2D tertinggi, seperti paparan.</p>',
+      '<p class="catatan">Realisasi SP2D = realisasi MyIntress. Outstanding = sisa semua kontrak aktif, termasuk kontrak selesai yang belum lunas. Baris diurutkan dari % realisasi SP2D tertinggi, seperti paparan.</p>',
       { kanan: tombolCSV("kegiatan") });
 
     /* slide 5 */
@@ -397,7 +397,7 @@
         [s("SP2D + OS (Rp)"), f("B5+B7", t.realOs)],
         [s("% SP2D + OS"), f("IF(B3=0,0,B8/B3)", bagi(t.realOs, t.pagu), PC)],
         [s("Sisa anggaran (Rp)"), f("B3-B4-B8", t.pagu - (t.blokir || 0) - t.realOs)],
-        [s("Sisa anggaran = pagu − blokir − (SP2D + OS). Realisasi SP2D termasuk tambahan realisasi hibah."), s("")]
+        [s("Sisa anggaran = pagu − blokir − (SP2D + OS). Realisasi SP2D = realisasi MyIntress."), s("")]
       ]);
       ring["!cols"] = [{ wch: 34 }, { wch: 24 }];
       ring["!views"] = [{ state: "frozen", ySplit: 1 }];
@@ -606,7 +606,7 @@
       (badan || '<tr><td colspan="7">Tidak ada anggaran untuk saringan ini.</td></tr>') +
       '<tr class="jumlah"><td></td><td>Jumlah</td><td></td>' + td(rpL(P.total.pagu), 1) + td(rpL(P.total.real), 1) + td(persen(pct(P.total.real, P.total.pagu)), 1) + td(rpL(P.total.pagu - P.total.real), 1) + "</tr>" +
       "</tbody></table></div>" +
-      '<p class="catatan">Sisa di tabel ini = pagu − realisasi SP2D (tanpa blokir dan outstanding, karena keduanya tidak tercatat per RO). Pagu dan realisasi di sini dari FA16 Segmen: realisasi belum termasuk tambahan realisasi hibah, dan pagu FA16 sudah dikurangi blokir dan tidak memuat sumber dana di luar FA16 (mis. hibah luar negeri), sehingga lebih kecil dari pagu di tab Realisasi anggaran; rinciannya di Rekonsiliasi pagu di bawah. Saringan Reguler/ABT dan komoditas tampil setelah data FA16 memuat kolom itu.</p>',
+      '<p class="catatan">Sisa di tabel ini = pagu − realisasi SP2D (tanpa blokir dan outstanding, karena keduanya tidak tercatat per RO). Pagu dan realisasi di sini dari FA16 Segmen: realisasi hanya sumber dana di FA16 (realisasi hibah luar negeri 5889 tidak ikut), dan pagu FA16 sudah dikurangi blokir dan tidak memuat sumber dana di luar FA16 (mis. hibah luar negeri), sehingga lebih kecil dari pagu di tab Realisasi anggaran; rinciannya di Rekonsiliasi pagu di bawah. Saringan Reguler/ABT dan komoditas tampil setelah data FA16 memuat kolom itu.</p>',
       { kanan: tombolCSV("rincian") });
 
     html += rekonSeksi(j);
@@ -1698,7 +1698,7 @@
     aksi: function (r) {
       if (r.sub && r.sub.id) return "";
       return '<a class="tombol tombol-sekunder" href="#unggah">Unggah data realisasi</a>' +
-        tombolMasuk("Blokir dan tambahan hibah", false, "realisasi") +
+        tombolMasuk("Blokir", false, "realisasi") +
         '<button type="button" class="tombol tombol-utama" data-anggaran-excel>Unduh Excel realisasi</button>';
     },
     isi: function (el, r) { isiTab(el, r, Monev.tahun.aktif()); },

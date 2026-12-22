@@ -8,7 +8,7 @@
     ["MyIntress — realisasi", "Realisasi per kegiatan, per kegiatan satker pusat, per satker; FA16 segmen", "Unggah data (operator) → Apps Script → data/<tahun>/anggaran/", "Setiap hari kerja", "Beranda, Anggaran, Laporan harian"],
     ["MyIntress — kontrak", "Data kontrak, divalidasi V01–V14", "Unggah data (operator) → database kontrak → ringkasan tanpa nama supplier dan NRK", "Setiap hari kerja", "Beranda, Kontrak, Anggaran (OS)"],
     ["Kontrak manual HIBAH", "Kontrak di luar MyIntress, divalidasi M01–M12", "Unggah data (operator) → database kontrak", "Bila ada kontrak baru", "Kontrak, Anggaran (OS)"],
-    ["Spreadsheet anggaran", "Blokir, tambahan realisasi hibah (PAGU_BLOKIR), target serapan (TARGET_SERAPAN)", "Diisi admin di halaman kerja Apps Script", "Bila berubah", "Beranda, Anggaran"],
+    ["Spreadsheet anggaran", "Blokir (PAGU_BLOKIR), target serapan (TARGET_SERAPAN)", "Diisi admin di halaman kerja Apps Script", "Bila berubah", "Beranda, Anggaran"],
     ["RAW SAKTI", "Pagu dan struktur anggaran: kegiatan, KRO, RO, komponen, lokus, akun", "Aplikasi integrasi → Unggah data (admin) → data/<tahun>/integrasi/", "Mingguan", "Anggaran, Bantuan"],
     ["RAW SAT 3", "Target fisik (kolom volume)", "Aplikasi integrasi → data/<tahun>/integrasi/", "Mingguan", "Bantuan"],
     ["Hilirisasi", "Luas tanam desa, diagregasi ke kabupaten", "Aplikasi integrasi → data/<tahun>/integrasi/", "Mingguan", "Bantuan, Beranda"],
@@ -20,7 +20,7 @@
   var RUMUS = [
     ["Anggaran terbayar (bantuan, BANPER)", "SP2D akun 526, hanya dari sheet 7_Gabungan_Anggaran_Fisik hasil integrasi", "Produksi Benih dan KBD Tebu (sheet 16) tidak dimasukkan; outstanding kontrak tidak termasuk."],
     ["Rekap Semua akun", "Pagu dan realisasi SP2D semua akun belanja (51, 52, 53) per lokus, hanya dari sheet 17_Gabungan_Semua_Akun", "Pilihan di Rekap nasional dan per provinsi; anggaran tanpa lokus tidak masuk provinsi mana pun."],
-    ["Realisasi SP2D", "Realisasi MyIntress + tambahan realisasi hibah", "Tambahan hibah hanya pembayaran yang belum tercatat di MyIntress."],
+    ["Realisasi SP2D", "Realisasi MyIntress", "Pembayaran hibah yang belum tercatat di MyIntress tidak ditambahkan; hanya mengurangi outstanding kontrak manual HIBAH."],
     ["Outstanding (OS)", "Nilai kontrak − pembayaran, semua kontrak aktif", "Termasuk kontrak selesai yang belum lunas; kontrak dikeluarkan tidak dihitung."],
     ["Sisa anggaran", "Pagu − Blokir − (Realisasi SP2D + OS)", "% sisa = 100% − % (SP2D + OS)."],
     ["Capaian fisik", "Luas tanam desa (Hilirisasi) ÷ target fisik (SAT 3)", "Luas HOK tidak dihitung; persen nasional di luar tebu selama data tebu belum ada."],
