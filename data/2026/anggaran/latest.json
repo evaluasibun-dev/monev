@@ -32761,10 +32761,10 @@
    {
     "KDKEG": "5888",
     "NAMA_KEGIATAN": "Bongkar Ratoon",
-    "jml_kontrak": 542,
-    "nilai_kontrak": 831978459017,
+    "jml_kontrak": 541,
+    "nilai_kontrak": 829826589017,
     "realisasi_kontrak": 279961734220,
-    "sisa_kontrak": 552016724797
+    "sisa_kontrak": 549864854797
    },
    {
     "KDKEG": "5889",
@@ -32777,10 +32777,10 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 762,
-    "nilai_kontrak": 3196645966588,
+    "jml_kontrak": 763,
+    "nilai_kontrak": 3198797836588,
     "realisasi_kontrak": 1989849215506,
-    "sisa_kontrak": 1206796751082
+    "sisa_kontrak": 1208948621082
    }
   ],
   "by_seg5": [
@@ -33022,19 +33022,19 @@
     "KODE_SATKER": "567717",
     "KDKEG": "5888",
     "KDKRO_SUFFIX": "RAI",
-    "jml_kontrak": 27,
-    "nilai_kontrak": 10166186141,
+    "jml_kontrak": 26,
+    "nilai_kontrak": 8014316141,
     "realisasi_kontrak": 8014316141,
-    "sisa_kontrak": 2151870000
+    "sisa_kontrak": 0
    },
    {
     "KODE_SATKER": "567717",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RAG",
-    "jml_kontrak": 42,
-    "nilai_kontrak": 155763148772,
+    "jml_kontrak": 43,
+    "nilai_kontrak": 157915018772,
     "realisasi_kontrak": 153344722917,
-    "sisa_kontrak": 2418425855
+    "sisa_kontrak": 4570295855
    },
    {
     "KODE_SATKER": "567717",
@@ -33166,10 +33166,10 @@
      "blokir": 14191000000,
      "real": 2063921676198,
      "pct": 58.50489833255288,
-     "os": 1206796751082,
-     "realOs": 3270718427280,
-     "pct2": 92.71332883858253,
-     "sisa": 242866425720,
+     "os": 1208948621082,
+     "realOs": 3272870297280,
+     "pct2": 92.77432676162717,
+     "sisa": 240714555720,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -33179,10 +33179,10 @@
      "blokir": 0,
      "real": 1114028888145,
      "pct": 56.429661200242066,
-     "os": 552016724797,
-     "realOs": 1666045612942,
-     "pct2": 84.39133893467755,
-     "sisa": 308144670058,
+     "os": 549864854797,
+     "realOs": 1663893742942,
+     "pct2": 84.28233880340703,
+     "sisa": 310296540058,
      "kode": "5888",
      "kunci": "5888"
     },
