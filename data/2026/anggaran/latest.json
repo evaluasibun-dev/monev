@@ -33067,7 +33067,7 @@
   "unduh": {
    "KEG": "2026-12-22 18:50:10",
    "KP": "2026-12-22 18:50:46",
-   "SATKER": "2026-12-22 15:50:05"
+   "SATKER": "2026-12-22 18:49:58"
   },
   "s2": {
    "pagu": 6065691767000,
@@ -33108,14 +33108,14 @@
     {
      "nama": "Kantor Pusat",
      "pagu": 4597754616000,
-     "real": 3100761696265,
-     "pct": 67.4407826262514
+     "real": 3229280668621,
+     "pct": 70.23603776902826
     },
     {
      "nama": "Kantor Daerah",
      "pagu": 1467937151000,
-     "real": 881507585991,
-     "pct": 60.05077161447221
+     "real": 962742094724,
+     "pct": 65.58469441747918
     }
    ]
   },
@@ -33240,28 +33240,28 @@
      "kunci": "Sekretariat Direktorat Jenderal Perkebunan"
     },
     {
-     "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
-     "pagu": 374877225000,
-     "blokir": 0,
-     "real": 308826262766,
-     "pct": 82.38064149295813,
-     "os": 4747381855,
-     "realOs": 313573644621,
-     "pct2": 83.64702460145452,
-     "sisa": 61303580379,
-     "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon"
-    },
-    {
      "nama": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
      "pagu": 10465806000,
      "blokir": 0,
-     "real": 8506875108,
-     "pct": 81.28256063603702,
+     "real": 9757681368,
+     "pct": 93.23392166833592,
      "os": 1250806260,
-     "realOs": 9757681368,
-     "pct2": 93.23392166833592,
-     "sisa": 708124632,
+     "realOs": 11008487628,
+     "pct2": 105.18528270063482,
+     "sisa": -542681628,
      "kunci": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak"
+    },
+    {
+     "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
+     "pagu": 374877225000,
+     "blokir": 0,
+     "real": 311424077539,
+     "pct": 83.0736189799207,
+     "os": 4747381855,
+     "realOs": 316171459394,
+     "pct2": 84.34000208841708,
+     "sisa": 58705765606,
+     "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon"
     },
     {
      "nama": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
@@ -33291,12 +33291,12 @@
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
      "pagu": 308054057000,
      "blokir": 352331000,
-     "real": 189558729801,
-     "pct": 61.53424228430142,
+     "real": 194271986615,
+     "pct": 63.06425193906795,
      "os": 76926524304,
-     "realOs": 266485254105,
-     "pct2": 86.50600375147795,
-     "sisa": 41216471895,
+     "realOs": 271198510919,
+     "pct2": 88.03601340624448,
+     "sisa": 36503215081,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan"
     },
     {
@@ -33315,12 +33315,12 @@
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
      "pagu": 774540063000,
      "blokir": 2500000000,
-     "real": 374615718316,
-     "pct": 48.36621579844605,
+     "real": 447288349202,
+     "pct": 57.748897774187824,
      "os": 362658849222,
-     "realOs": 737274567538,
-     "pct2": 95.18869362061649,
-     "sisa": 34765495462,
+     "realOs": 809947198424,
+     "pct2": 104.57137559635828,
+     "sisa": -37907135424,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya"
     },
     {
@@ -33340,12 +33340,12 @@
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 4110788254612,
-    "pct": 67.77113662412711,
+    "real": 4192022763345,
+    "pct": 69.1103822016052,
     "os": 1534076924869,
-    "realOs": 5644865179481,
-    "pct2": 93.06218311638452,
-    "sisa": 406573587519,
+    "realOs": 5726099688214,
+    "pct2": 94.40142869386261,
+    "sisa": 325339078786,
     "total": true
    },
    "notes": [
