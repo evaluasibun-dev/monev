@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-22T09:29:00+07:00",
+ "data_per": "2026-12-22T09:37:00+07:00",
  "hari_ini": "2026-12-22",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -39928,8 +39928,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567717.061.526115.01805EC.5890",
    "komoditas": "",
    "provinsi": "MALUKU",
    "kab": "",
@@ -39944,7 +39944,7 @@
    "sisa_hari": 9,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -39954,8 +39954,8 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
    "kegiatan": "(belum diisi)",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5890",
+   "kro": "567717.061.526115.01805EC.5890",
    "komoditas": "",
    "provinsi": "MALUKU",
    "kab": "",
@@ -39970,7 +39970,7 @@
    "sisa_hari": 9,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
+   "verifikasi": "TERVERIFIKASI",
    "perlu_verifikasi": true,
    "baru": true
   },
@@ -41181,18 +41181,6 @@
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
-   "k": "06. KRO kosong",
-   "no": "9681/PL.030/E.9/12/2026",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "9685/PL.030/E.9/12/2026",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
-  },
-  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
@@ -41213,13 +41201,13 @@
   {
    "k": "08. Kegiatan kosong",
    "no": "9681/PL.030/E.9/12/2026",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
    "k": "08. Kegiatan kosong",
    "no": "9685/PL.030/E.9/12/2026",
-   "d": "Kode keg: -",
+   "d": "Kode keg: 5890",
    "tl": "Isi nama kegiatan"
   },
   {
