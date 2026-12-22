@@ -32735,14 +32735,6 @@
   ],
   "by_kegiatan": [
    {
-    "KDKEG": "",
-    "NAMA_KEGIATAN": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 36584000,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 36584000
-   },
-   {
     "KDKEG": "1777",
     "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
     "jml_kontrak": 168,
@@ -32785,10 +32777,10 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 761,
-    "nilai_kontrak": 3196609382588,
+    "jml_kontrak": 762,
+    "nilai_kontrak": 3196645966588,
     "realisasi_kontrak": 1989849215506,
-    "sisa_kontrak": 1206760167082
+    "sisa_kontrak": 1206796751082
    }
   ],
   "by_seg5": [
@@ -33039,10 +33031,10 @@
     "KODE_SATKER": "567717",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "",
-    "jml_kontrak": 3,
-    "nilai_kontrak": 217444000,
+    "jml_kontrak": 4,
+    "nilai_kontrak": 254028000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 217444000
+    "sisa_kontrak": 254028000
    },
    {
     "KODE_SATKER": "567717",
@@ -33052,15 +33044,6 @@
     "nilai_kontrak": 155628928772,
     "realisasi_kontrak": 153344722917,
     "sisa_kontrak": 2284205855
-   },
-   {
-    "KODE_SATKER": "567717",
-    "KDKEG": "",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 36584000,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 36584000
    }
   ]
  },
@@ -33190,10 +33173,10 @@
      "blokir": 14191000000,
      "real": 2063921676198,
      "pct": 58.50489833255288,
-     "os": 1206760167082,
-     "realOs": 3270681843280,
-     "pct2": 92.71229181124508,
-     "sisa": 242903009720,
+     "os": 1206796751082,
+     "realOs": 3270718427280,
+     "pct2": 92.71332883858253,
+     "sisa": 242866425720,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -33222,19 +33205,6 @@
      "sisa": 495289,
      "kode": "5889",
      "kunci": "5889"
-    },
-    {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 1 kontrak",
-     "pagu": 0,
-     "blokir": 0,
-     "real": 0,
-     "pct": 0,
-     "os": 36584000,
-     "realOs": 36584000,
-     "pct2": 0,
-     "sisa": -36584000,
-     "kode": "",
-     "unmapped": true
     }
    ],
    "total": {
