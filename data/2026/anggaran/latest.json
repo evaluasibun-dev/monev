@@ -33030,15 +33030,6 @@
    {
     "KODE_SATKER": "567717",
     "KDKEG": "5890",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 2,
-    "nilai_kontrak": 83224000,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 83224000
-   },
-   {
-    "KODE_SATKER": "567717",
-    "KDKEG": "5890",
     "KDKRO_SUFFIX": "RAG",
     "jml_kontrak": 42,
     "nilai_kontrak": 155763148772,
@@ -33049,10 +33040,10 @@
     "KODE_SATKER": "567717",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RDK",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 36584000,
+    "jml_kontrak": 3,
+    "nilai_kontrak": 119808000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 36584000
+    "sisa_kontrak": 119808000
    }
   ]
  },
