@@ -9,7 +9,7 @@ Monev.config = {
   /* Satu Spreadsheet + satu proyek Apps Script per tahun anggaran (22 Des 2026): alamat halaman kerja per TA.
      Tahun yang tidak tercantum memakai MASUK_URL di atas (TA 2026). Kosong = tombol Halaman kerja nonaktif. */
   MASUK_URL_TA: {
-    2027: ""          /* diisi alamat /exec deployment login proyek TA 2027 setelah dibuat */
+    2027: "https://script.google.com/macros/s/AKfycbzvFgaeumGPHG7eeaHHhvLPy9kSbzYsyV9aynLTk0xyGEdDNSYTzFb2kjfLA_8HKyx1/exec"   /* deployment login proyek TA 2027 (22 Des 2026) */
   },
 
   /* API Sisbun per tahun anggaran (API tanpa pilihan tahun; tiap tahun alamatnya sendiri). Kosong/tidak ada = Jejak,
