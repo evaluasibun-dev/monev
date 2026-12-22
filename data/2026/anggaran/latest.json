@@ -32735,14 +32735,6 @@
   ],
   "by_kegiatan": [
    {
-    "KDKEG": "",
-    "NAMA_KEGIATAN": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 2230000,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 2230000
-   },
-   {
     "KDKEG": "1777",
     "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
     "jml_kontrak": 168,
@@ -32785,10 +32777,10 @@
    {
     "KDKEG": "5890",
     "NAMA_KEGIATAN": "Produksi Benih (Lanjutan)",
-    "jml_kontrak": 765,
-    "nilai_kontrak": 3198852884588,
+    "jml_kontrak": 766,
+    "nilai_kontrak": 3198855114588,
     "realisasi_kontrak": 2213347743270,
-    "sisa_kontrak": 985505141318
+    "sisa_kontrak": 985507371318
    }
   ],
   "by_seg5": [
@@ -33048,19 +33040,10 @@
     "KODE_SATKER": "567717",
     "KDKEG": "5890",
     "KDKRO_SUFFIX": "RDK",
-    "jml_kontrak": 5,
-    "nilai_kontrak": 174856000,
+    "jml_kontrak": 6,
+    "nilai_kontrak": 177086000,
     "realisasi_kontrak": 0,
-    "sisa_kontrak": 174856000
-   },
-   {
-    "KODE_SATKER": "567717",
-    "KDKEG": "",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 2230000,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 2230000
+    "sisa_kontrak": 177086000
    }
   ]
  },
@@ -33183,10 +33166,10 @@
      "blokir": 14191000000,
      "real": 2379351549648,
      "pct": 67.44622245839722,
-     "os": 985505141318,
-     "realOs": 3364856690966,
-     "pct2": 95.38181650924747,
-     "sisa": 148728162034,
+     "os": 985507371318,
+     "realOs": 3364858920966,
+     "pct2": 95.3818797218804,
+     "sisa": 148725932034,
      "kode": "5890",
      "kunci": "5890"
     },
@@ -33215,19 +33198,6 @@
      "sisa": 1415415289,
      "kode": "5889",
      "kunci": "5889"
-    },
-    {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 1 kontrak",
-     "pagu": 0,
-     "blokir": 0,
-     "real": 0,
-     "pct": 0,
-     "os": 2230000,
-     "realOs": 2230000,
-     "pct2": 0,
-     "sisa": -2230000,
-     "kode": "",
-     "unmapped": true
     }
    ],
    "total": {
