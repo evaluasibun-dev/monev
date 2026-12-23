@@ -32687,9 +32687,9 @@
   "summary": {
    "jml_kontrak": 1552,
    "nilai_kontrak": 4222511022192,
-   "realisasi_kontrak": 3093902283639,
-   "sisa_kontrak": 1128608738553,
-   "pct_realisasi": 73.27
+   "realisasi_kontrak": 3102104573638,
+   "sisa_kontrak": 1120406448554,
+   "pct_realisasi": 73.47
   },
   "by_satker": [
    {
@@ -32697,8 +32697,8 @@
     "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
     "jml_kontrak": 1071,
     "nilai_kontrak": 3298517761011,
-    "realisasi_kontrak": 2485124268116,
-    "sisa_kontrak": 813393492895
+    "realisasi_kontrak": 2493326558115,
+    "sisa_kontrak": 805191202896
    },
    {
     "KODE_SATKER": "567338",
@@ -32771,8 +32771,8 @@
     "NAMA_KEGIATAN": "FOLUR",
     "jml_kontrak": 8,
     "nilai_kontrak": 13430530586,
-    "realisasi_kontrak": 3626309999,
-    "sisa_kontrak": 9804220587
+    "realisasi_kontrak": 11828599998,
+    "sisa_kontrak": 1601930588
    },
    {
     "KDKEG": "5890",
@@ -32835,8 +32835,8 @@
     "KDKRO_SUFFIX": "ABR",
     "jml_kontrak": 8,
     "nilai_kontrak": 13430530586,
-    "realisasi_kontrak": 3626309999,
-    "sisa_kontrak": 9804220587
+    "realisasi_kontrak": 11828599998,
+    "sisa_kontrak": 1601930588
    },
    {
     "KODE_SATKER": "238830",
@@ -33061,7 +33061,7 @@
   "kegiatan_count": 6,
   "akun_count": 52,
   "kontrak_count": 1552,
-  "kontrak_sisa_total": 1128608738553
+  "kontrak_sisa_total": 1120406448554
  },
  "realisasi": {
   "unduh": {
@@ -33073,17 +33073,17 @@
    "pagu": 6065691767000,
    "realMyIntress": 4326178625566,
    "manualBayar": 0,
-   "manualBayarKontrak": 3626309999,
+   "manualBayarKontrak": 11828599998,
    "tambahan": {},
    "real": 4326178625566,
-   "os": 1128608738553,
-   "realOs": 5454787364119,
+   "os": 1120406448554,
+   "realOs": 5446585074120,
    "blokir": 14253000000,
    "pctReal": 71.32209798562947,
-   "pctOs": 18.606430756886166,
-   "pctRealOs": 89.92852874251565,
-   "sisa": 596651402881,
-   "pctSisa": 10.071471257484347,
+   "pctOs": 18.471206444242654,
+   "pctRealOs": 89.79330442987214,
+   "sisa": 604853692880,
+   "pctSisa": 10.206695570127863,
    "jenis": [
     {
      "nama": "Belanja Pegawai",
@@ -33153,10 +33153,10 @@
      "blokir": 0,
      "real": 12309837123,
      "pct": 80.31376100226638,
-     "os": 9804220587,
-     "realOs": 22114057710,
-     "pct2": 144.27998745757782,
-     "sisa": -6786874710,
+     "os": 1601930588,
+     "realOs": 13911767711,
+     "pct2": 90.76532661611726,
+     "sisa": 1415415289,
      "kode": "5889",
      "kunci": "5889"
     },
@@ -33206,10 +33206,10 @@
     "blokir": 14253000000,
     "real": 4326178625566,
     "pct": 71.32209798562947,
-    "os": 1128608738553,
-    "realOs": 5454787364119,
-    "pct2": 89.92852874251565,
-    "sisa": 596651402881,
+    "os": 1120406448554,
+    "realOs": 5446585074120,
+    "pct2": 89.79330442987214,
+    "sisa": 604853692880,
     "total": true
    }
   },
@@ -33269,10 +33269,10 @@
      "blokir": 0,
      "real": 12309837123,
      "pct": 80.31376100226638,
-     "os": 9804220587,
-     "realOs": 22114057710,
-     "pct2": 144.27998745757782,
-     "sisa": -6786874710,
+     "os": 1601930588,
+     "realOs": 13911767711,
+     "pct2": 90.76532661611726,
+     "sisa": 1415415289,
      "kunci": "Direktorat Hilirisasi Hasil Perkebunan"
     },
     {
@@ -33342,14 +33342,14 @@
     "blokir": 14253000000,
     "real": 4326178625566,
     "pct": 71.32209798562947,
-    "os": 1128608738553,
-    "realOs": 5454787364119,
-    "pct2": 89.92852874251565,
-    "sisa": 596651402881,
+    "os": 1120406448554,
+    "realOs": 5446585074120,
+    "pct2": 89.79330442987214,
+    "sisa": 604853692880,
     "total": true
    },
    "notes": [
-    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 9.804.220.587,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS."
+    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 1.601.930.588,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS."
    ]
   },
   "kontrak_aktif": 1552
