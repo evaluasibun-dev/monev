@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-23T21:00:00+07:00",
+ "data_per": "2026-12-23T21:01:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2896,9 +2896,16 @@
   },
   {
    "tgl": "2026-12-23",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "pagu": 774540063000,
+   "real": 702755553065,
+   "os": 3355170000
+  },
+  {
+   "tgl": "2026-12-23",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "pagu": 374877225000,
-   "real": 314283262539,
+   "real": 317459035493,
    "os": 18
   },
   {
@@ -2924,16 +2931,9 @@
   },
   {
    "tgl": "2026-12-23",
-   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
-   "pagu": 774540063000,
-   "real": 568782798171,
-   "os": 3355170000
-  },
-  {
-   "tgl": "2026-12-23",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "pagu": 308054057000,
-   "real": 214398868639,
+   "real": 214644424214,
    "os": 52311947777
   },
   {
