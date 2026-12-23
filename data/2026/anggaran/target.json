@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-23T15:39:00+07:00",
+ "data_per": "2026-12-23T20:58:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -2912,14 +2912,14 @@
    "tgl": "2026-12-23",
    "unit": "Direktorat Perbenihan Perkebunan",
    "pagu": 2630440887000,
-   "real": 2109555484038,
-   "os": 390871195301
+   "real": 2110600500079,
+   "os": 354900161711
   },
   {
    "tgl": "2026-12-23",
    "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 218140895000,
-   "real": 171749616332,
+   "real": 171856536332,
    "os": 8339046901
   },
   {
@@ -2927,7 +2927,7 @@
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "pagu": 774540063000,
    "real": 568782798171,
-   "os": 258814013863
+   "os": 170713704894
   },
   {
    "tgl": "2026-12-23",
@@ -2940,8 +2940,8 @@
    "tgl": "2026-12-23",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1685325294000,
-   "real": 1078208441290,
-   "os": 404379030106
+   "real": 1129233625886,
+   "os": 370193155527
   }
  ]
 }
