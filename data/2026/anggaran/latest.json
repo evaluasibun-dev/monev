@@ -33067,7 +33067,7 @@
   "unduh": {
    "KEG": "2026-12-22 18:50:10",
    "KP": "2026-12-23 08:40:42",
-   "SATKER": "2026-12-22 18:49:58"
+   "SATKER": "2026-12-23 08:39:42"
   },
   "s2": {
    "pagu": 6065691767000,
@@ -33108,14 +33108,14 @@
     {
      "nama": "Kantor Pusat",
      "pagu": 4597754616000,
-     "real": 3229280668621,
-     "pct": 70.23603776902826
+     "real": 3345083855642,
+     "pct": 72.75472779693905
     },
     {
      "nama": "Kantor Daerah",
      "pagu": 1467937151000,
-     "real": 962742094724,
-     "pct": 65.58469441747918
+     "real": 981094769924,
+     "pct": 66.83493017774302
     }
    ]
   },
@@ -33303,12 +33303,12 @@
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
      "pagu": 308054057000,
      "blokir": 352331000,
-     "real": 194271986615,
-     "pct": 63.06425193906795,
+     "real": 212616301815,
+     "pct": 69.01915328938519,
      "os": 72282370977,
-     "realOs": 266554357592,
-     "pct2": 86.52843601147573,
-     "sisa": 41147368408,
+     "realOs": 284898672792,
+     "pct2": 92.48333736179296,
+     "sisa": 22803053208,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan"
     },
     {
@@ -33327,12 +33327,12 @@
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
      "pagu": 774540063000,
      "blokir": 2500000000,
-     "real": 447288349202,
-     "pct": 57.748897774187824,
+     "real": 447296709202,
+     "pct": 57.7499771244241,
      "os": 258814013863,
-     "realOs": 706102363065,
-     "pct2": 91.16408521595093,
-     "sisa": 65937699935,
+     "realOs": 706110723065,
+     "pct2": 91.1651645661872,
+     "sisa": 65929339935,
      "kunci": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya"
     }
    ],
@@ -33340,12 +33340,12 @@
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 4307825950366,
-    "pct": 71.01953273990027,
+    "real": 4326178625566,
+    "pct": 71.32209798562947,
     "os": 1292041876299,
-    "realOs": 5599867826665,
-    "pct2": 92.32034929850401,
-    "sisa": 451570940335,
+    "realOs": 5618220501865,
+    "pct2": 92.62291454423321,
+    "sisa": 433218265135,
     "total": true
    },
    "notes": [
