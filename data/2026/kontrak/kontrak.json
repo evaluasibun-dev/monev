@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-23T09:08:00+07:00",
+ "data_per": "2026-12-23T09:57:00+07:00",
  "hari_ini": "2026-12-23",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -11022,8 +11022,8 @@
    "provinsi": "DKI Jakarta",
    "kab": "",
    "nilai": 4422779998,
-   "bayar": 2211389999,
-   "sisa": 2211389999,
+   "bayar": 4422779998,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -11048,8 +11048,8 @@
    "provinsi": "Aceh",
    "kab": "Aceh Tengah",
    "nilai": 649700000,
-   "bayar": 0,
-   "sisa": 649700000,
+   "bayar": 649700000,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -11100,8 +11100,8 @@
    "provinsi": "Kalimantan Barat",
    "kab": "Sanggau",
    "nilai": 600600000,
-   "bayar": 0,
-   "sisa": 600600000,
+   "bayar": 600600000,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -11152,8 +11152,8 @@
    "provinsi": "DKI Jakarta",
    "kab": "",
    "nilai": 2829840000,
-   "bayar": 1414920000,
-   "sisa": 1414920000,
+   "bayar": 2829840000,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -11334,8 +11334,8 @@
    "provinsi": "Sumatera Utara",
    "kab": "Mandailing Natal",
    "nilai": 1543200000,
-   "bayar": 0,
-   "sisa": 1543200000,
+   "bayar": 1543200000,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -11360,8 +11360,8 @@
    "provinsi": "Sulawesi Selatan",
    "kab": "Luwu",
    "nilai": 1782480000,
-   "bayar": 0,
-   "sisa": 1782480000,
+   "bayar": 1782480000,
+   "sisa": 0,
    "volume": null,
    "satuan": "",
    "status": "BELUM SELESAI TERLAMBAT",
@@ -40945,37 +40945,37 @@
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQVQ4ZHK0C097AJX225FFXMH",
-   "d": "78 hari sejak 06/10/2026 | bayar 50%",
+   "d": "78 hari sejak 06/10/2026 | bayar 100%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQ77BME89P3B6KPKSPXTA5CC",
-   "d": "162 hari sejak 14/07/2026 | bayar 0%",
+   "d": "162 hari sejak 14/07/2026 | bayar 100%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQC1BK8PEQSE7S1964V7XCZX",
-   "d": "162 hari sejak 14/07/2026 | bayar 0%",
+   "d": "162 hari sejak 14/07/2026 | bayar 100%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
-   "d": "48 hari sejak 05/11/2026 | bayar 50%",
+   "d": "48 hari sejak 05/11/2026 | bayar 100%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQYA5DNQEH3JA1YR77P5F24B",
-   "d": "147 hari sejak 29/07/2026 | bayar 0%",
+   "d": "147 hari sejak 29/07/2026 | bayar 100%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KQYB5TMW7QDP6XCZQ5XZFQ28",
-   "d": "147 hari sejak 29/07/2026 | bayar 0%",
+   "d": "147 hari sejak 29/07/2026 | bayar 100%",
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
