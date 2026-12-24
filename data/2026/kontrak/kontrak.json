@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-24T09:16:00+07:00",
-   "unduh": "2026-12-24T09:05:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-24 09-05.xlsx",
+   "waktu": "2026-12-24T09:47:00+07:00",
+   "unduh": "2026-12-24T09:43:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-24 09-43.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 23,
+   "baru": 0,
+   "berubah": 0,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-24T09:16:00+07:00",
-   "unduh": "2026-12-24T09:05:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-24 09-05.xlsx",
+   "waktu": "2026-12-24T09:47:00+07:00",
+   "unduh": "2026-12-24T09:43:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-24 09-43.xlsx",
    "validasi": "LOLOS",
-   "baru": 1,
-   "berubah": 23,
+   "baru": 0,
+   "berubah": 0,
    "hilang": 0
   }
  },
@@ -43575,7 +43575,7 @@
      "sisa": 723943946520,
      "selesai": 1188,
      "terlambat": 63,
-     "temuan": 374
+     "temuan": 373
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -45309,13 +45309,13 @@
      "temuan": 87
     },
     {
-     "n": 488,
-     "nilai": 777980261459,
+     "n": 489,
+     "nilai": 780284131895,
      "bayar": 460211569760,
-     "sisa": 317768691699,
+     "sisa": 320072562135,
      "selesai": 275,
      "terlambat": 32,
-     "temuan": 84
+     "temuan": 85
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
