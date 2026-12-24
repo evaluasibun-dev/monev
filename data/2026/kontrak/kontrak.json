@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-24T09:16:00+07:00",
+ "data_per": "2026-12-24T09:47:00+07:00",
  "hari_ini": "2026-12-24",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -27887,11 +27887,11 @@
   {
    "no": "EP-01MA12N5PD77YBASR8DYTJVJRN",
    "uraian": "Pengadaan Benih Tebu untuk Kegiatan Bongkar Ratoon Kabupaten Kediri Tahap 30 Seluas 232,60 Ha",
-   "unit": "Ditjenbun Pusat (kode kegiatan belum diisi)",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "satker": "Ditjenbun Pusat",
    "kegiatan": "Bongkar Ratoon",
-   "kode_keg": "",
-   "kro": "",
+   "kode_keg": "5888",
+   "kro": "238830.139.526115.01805EC.5888RAI",
    "komoditas": "Tebu",
    "provinsi": "JAWA TIMUR",
    "kab": "Kediri",
@@ -27906,8 +27906,8 @@
    "sisa_hari": 7,
    "aktif": true,
    "sumber": "MyIntress",
-   "verifikasi": "",
-   "perlu_verifikasi": true,
+   "verifikasi": "TERVERIFIKASI",
+   "perlu_verifikasi": false,
    "baru": true
   },
   {
@@ -40985,12 +40985,6 @@
    "no": "EP-01M86EFBN9JGTW5XWVF5FV02HR",
    "d": "BELUM SELESAI TERLAMBAT TERMIN",
    "tl": "Konfirmasi progres fisik/pembayaran termin"
-  },
-  {
-   "k": "06. KRO kosong",
-   "no": "EP-01MA12N5PD77YBASR8DYTJVJRN",
-   "d": "",
-   "tl": "Isi KRO lengkap dari SAKTI"
   },
   {
    "k": "07. Akun di KRO ≠ KODE COA",
