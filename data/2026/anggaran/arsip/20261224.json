@@ -32735,14 +32735,6 @@
   ],
   "by_kegiatan": [
    {
-    "KDKEG": "",
-    "NAMA_KEGIATAN": "Bongkar Ratoon",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 2303870436,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 2303870436
-   },
-   {
     "KDKEG": "1777",
     "NAMA_KEGIATAN": "Pengadaan Pupuk Organik",
     "jml_kontrak": 168,
@@ -32769,10 +32761,10 @@
    {
     "KDKEG": "5888",
     "NAMA_KEGIATAN": "Bongkar Ratoon",
-    "jml_kontrak": 542,
-    "nilai_kontrak": 829855929017,
+    "jml_kontrak": 543,
+    "nilai_kontrak": 832159799453,
     "realisasi_kontrak": 512087237318,
-    "sisa_kontrak": 317768691699
+    "sisa_kontrak": 320072562135
    },
    {
     "KDKEG": "5889",
@@ -32832,10 +32824,10 @@
     "KODE_SATKER": "238830",
     "KDKEG": "5888",
     "KDKRO_SUFFIX": "RAI",
-    "jml_kontrak": 488,
-    "nilai_kontrak": 777980261459,
+    "jml_kontrak": 489,
+    "nilai_kontrak": 780284131895,
     "realisasi_kontrak": 460211569760,
-    "sisa_kontrak": 317768691699
+    "sisa_kontrak": 320072562135
    },
    {
     "KODE_SATKER": "238830",
@@ -32863,15 +32855,6 @@
     "nilai_kontrak": 304544518368,
     "realisasi_kontrak": 73709460665,
     "sisa_kontrak": 230835057703
-   },
-   {
-    "KODE_SATKER": "238830",
-    "KDKEG": "",
-    "KDKRO_SUFFIX": "",
-    "jml_kontrak": 1,
-    "nilai_kontrak": 2303870436,
-    "realisasi_kontrak": 0,
-    "sisa_kontrak": 2303870436
    },
    {
     "KODE_SATKER": "567338",
@@ -33083,7 +33066,7 @@
  "realisasi": {
   "unduh": {
    "KEG": "2026-12-24 09:04:44",
-   "KP": "2026-12-24 09:05:28",
+   "KP": "2026-12-24 09:44:54",
    "SATKER": "2026-12-24 09:05:05"
   },
   "s2": {
@@ -33209,25 +33192,12 @@
      "blokir": 0,
      "real": 1428933699274,
      "pct": 72.38074827835631,
-     "os": 317768691699,
-     "realOs": 1746702390973,
-     "pct2": 88.47690144228109,
-     "sisa": 227487892027,
+     "os": 320072562135,
+     "realOs": 1749006261409,
+     "pct2": 88.59360095477686,
+     "sisa": 225184021591,
      "kode": "5888",
      "kunci": "5888"
-    },
-    {
-     "nama": "Belum terpetakan (KRO/kode kegiatan kontrak kosong/tidak valid) – 1 kontrak",
-     "pagu": 0,
-     "blokir": 0,
-     "real": 0,
-     "pct": 0,
-     "os": 2303870436,
-     "realOs": 2303870436,
-     "pct2": 0,
-     "sisa": -2303870436,
-     "kode": "",
-     "unmapped": true
     }
    ],
    "total": {
@@ -33359,23 +33329,11 @@
      "blokir": 0,
      "real": 1153151908333,
      "pct": 68.4231057611481,
-     "os": 317768691699,
-     "realOs": 1470920600032,
-     "pct2": 87.27814180850953,
-     "sisa": 214404693968,
+     "os": 320072562135,
+     "realOs": 1473224470468,
+     "pct2": 87.41484363362318,
+     "sisa": 212100823532,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
-    },
-    {
-     "nama": "Ditjenbun Pusat (kode kegiatan belum diisi) – 1 kontrak",
-     "pagu": 0,
-     "blokir": 0,
-     "real": 0,
-     "pct": 0,
-     "os": 2303870436,
-     "realOs": 2303870436,
-     "pct2": 0,
-     "sisa": -2303870436,
-     "unmapped": true
     }
    ],
    "total": {
@@ -33391,8 +33349,7 @@
     "total": true
    },
    "notes": [
-    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 1.601.930.588,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS.",
-    "Outstanding Rp 2.303.870.436,- berasal dari kontrak Kantor Pusat yang KRO/kode kegiatannya belum diisi; lengkapi melalui Dashboard › Verifikasi."
+    "Realisasi Outstanding (OS) Direktorat Hilirisasi Hasil Perkebunan termasuk dana hibah luar negeri sebesar Rp 1.601.930.588,- di input secara manual karena tidak muncul dalam aplikasi MyIntress DJPB, KPPN khusus hibah dan pinjaman tidak mencantumkan catatan untuk OS."
    ]
   },
   "kontrak_aktif": 1553
