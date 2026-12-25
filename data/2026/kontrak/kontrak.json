@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-25T00:06:00+07:00",
+ "data_per": "2026-12-25T10:59:00+07:00",
  "hari_ini": "2026-12-25",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-24T20:50:00+07:00",
-   "unduh": "2026-12-24T20:45:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-24 20-45.xlsx",
+   "waktu": "2026-12-25T10:58:00+07:00",
+   "unduh": "2026-12-25T10:55:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-25 10-55.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 24,
+   "berubah": 5,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-24T20:50:00+07:00",
-   "unduh": "2026-12-24T20:45:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-24 20-45.xlsx",
+   "waktu": "2026-12-25T10:58:00+07:00",
+   "unduh": "2026-12-25T10:55:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-25 10-55.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 24,
+   "berubah": 5,
    "hilang": 0
   }
  },
@@ -28234,14 +28234,14 @@
    "provinsi": "Sumatera Barat",
    "kab": "Lima Puluh Kota",
    "nilai": 10589001110,
-   "bayar": 3176700333,
-   "sisa": 7412300777,
+   "bayar": 10589001110,
+   "sisa": 0,
    "volume": 1000000,
    "satuan": "Batang",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 6,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "",
@@ -29248,14 +29248,14 @@
    "provinsi": "SUMATERA BARAT",
    "kab": "Kepulauan Mentawai",
    "nilai": 120806850,
-   "bayar": 0,
-   "sisa": 120806850,
+   "bayar": 120806850,
+   "sisa": 0,
    "volume": 115,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 6,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -29274,14 +29274,14 @@
    "provinsi": "SUMATERA BARAT",
    "kab": "Tanah Datar",
    "nilai": 96459000,
-   "bayar": 0,
-   "sisa": 96459000,
+   "bayar": 96459000,
+   "sisa": 0,
    "volume": 100,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 6,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -29300,14 +29300,14 @@
    "provinsi": "SUMATERA BARAT",
    "kab": "Agam",
    "nilai": 110340660,
-   "bayar": 0,
-   "sisa": 110340660,
+   "bayar": 110340660,
+   "sisa": 0,
    "volume": 114,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 6,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -29326,14 +29326,14 @@
    "provinsi": "SUMATERA BARAT",
    "kab": "Agam",
    "nilai": 116448990,
-   "bayar": 0,
-   "sisa": 116448990,
+   "bayar": 116448990,
+   "sisa": 0,
    "volume": 121,
    "satuan": "Ha",
-   "status": "BELUM SELESAI",
-   "selesai": false,
+   "status": "SELESAI TEPAT WAKTU",
+   "selesai": true,
    "tgl_selesai": "2026-12-31",
-   "sisa_hari": 6,
+   "sisa_hari": null,
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
@@ -42567,7 +42567,8 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "seri": {
    "Ditjenbun Pusat": [
@@ -42580,6 +42581,7 @@
      "terlambat": 113,
      "temuan": 343
     },
+    null,
     null,
     null,
     null,
@@ -42686,6 +42688,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BBPPTP Surabaya": [
@@ -42698,6 +42701,7 @@
      "terlambat": 17,
      "temuan": 75
     },
+    null,
     null,
     null,
     null,
@@ -42804,6 +42808,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "BPTP Pontianak": [
@@ -42816,6 +42821,7 @@
      "terlambat": 0,
      "temuan": 5
     },
+    null,
     null,
     null,
     null,
@@ -43306,6 +43312,15 @@
      "selesai": 1320,
      "terlambat": 50,
      "temuan": 354
+    },
+    {
+     "n": 1552,
+     "nilai": 4222511022192,
+     "bayar": 3748248506539,
+     "sisa": 474262515653,
+     "selesai": 1325,
+     "terlambat": 50,
+     "temuan": 354
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -43741,6 +43756,15 @@
      "selesai": 95,
      "terlambat": 0,
      "temuan": 3
+    },
+    {
+     "n": 95,
+     "nilai": 90336023186,
+     "bayar": 90336023186,
+     "sisa": 0,
+     "selesai": 95,
+     "terlambat": 0,
+     "temuan": 3
     }
    ],
    "Direktorat Pelindungan Perkebunan": [
@@ -43834,6 +43858,15 @@
      "selesai": 12,
      "terlambat": 0,
      "temuan": 16
+    },
+    {
+     "n": 12,
+     "nilai": 318808658,
+     "bayar": 318808658,
+     "sisa": 0,
+     "selesai": 12,
+     "terlambat": 0,
+     "temuan": 14
     },
     {
      "n": 12,
@@ -44611,6 +44644,15 @@
      "selesai": 20,
      "terlambat": 0,
      "temuan": 2
+    },
+    {
+     "n": 20,
+     "nilai": 6511020670,
+     "bayar": 6511020670,
+     "sisa": 0,
+     "selesai": 20,
+     "terlambat": 0,
+     "temuan": 2
     }
    ],
    "Direktorat Tanaman Semusim dan Tahunan": [
@@ -45046,6 +45088,15 @@
      "selesai": 374,
      "terlambat": 26,
      "temuan": 76
+    },
+    {
+     "n": 488,
+     "nilai": 777980261459,
+     "bayar": 617995119222,
+     "sisa": 159985142237,
+     "selesai": 374,
+     "terlambat": 26,
+     "temuan": 76
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -45460,6 +45511,15 @@
      "nilai": 13430530586,
      "bayar": 3626309999,
      "sisa": 9804220587,
+     "selesai": 0,
+     "terlambat": 8,
+     "temuan": 8
+    },
+    {
+     "n": 8,
+     "nilai": 13430530586,
+     "bayar": 11828599998,
+     "sisa": 1601930588,
      "selesai": 0,
      "terlambat": 8,
      "temuan": 8
@@ -45916,6 +45976,15 @@
      "selesai": 349,
      "terlambat": 14,
      "temuan": 175
+    },
+    {
+     "n": 448,
+     "nilai": 2409941116452,
+     "bayar": 2104169330651,
+     "sisa": 305771785801,
+     "selesai": 349,
+     "terlambat": 14,
+     "temuan": 175
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
@@ -46239,7 +46308,8 @@
      "selesai": 0,
      "terlambat": 0,
      "temuan": 2
-    }
+    },
+    null
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan": [
     null,
@@ -46672,6 +46742,15 @@
      "bayar": 161519959227,
      "sisa": 11404843286,
      "selesai": 48,
+     "terlambat": 2,
+     "temuan": 7
+    },
+    {
+     "n": 56,
+     "nilai": 172924802513,
+     "bayar": 169376315504,
+     "sisa": 3548487009,
+     "selesai": 53,
      "terlambat": 2,
      "temuan": 7
     }
@@ -47109,6 +47188,15 @@
      "selesai": 298,
      "terlambat": 0,
      "temuan": 41
+    },
+    {
+     "n": 300,
+     "nilai": 552256932618,
+     "bayar": 548901762618,
+     "sisa": 3355170000,
+     "selesai": 298,
+     "terlambat": 0,
+     "temuan": 41
     }
    ],
    "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon": [
@@ -47524,6 +47612,15 @@
      "bayar": 194726032170,
      "sisa": 2463176018,
      "selesai": 101,
+     "terlambat": 0,
+     "temuan": 25
+    },
+    {
+     "n": 110,
+     "nilai": 197189208188,
+     "bayar": 197189208170,
+     "sisa": 18,
+     "selesai": 109,
      "terlambat": 0,
      "temuan": 25
     },
@@ -47979,6 +48076,15 @@
      "selesai": 15,
      "terlambat": 0,
      "temuan": 3
+    },
+    {
+     "n": 15,
+     "nilai": 1622317862,
+     "bayar": 1622317862,
+     "sisa": 0,
+     "selesai": 15,
+     "terlambat": 0,
+     "temuan": 3
     }
    ],
    "undefined": [
@@ -48048,6 +48154,7 @@
      "terlambat": 2,
      "temuan": 2
     },
+    null,
     null,
     null,
     null,
