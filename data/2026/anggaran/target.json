@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-25T21:19:00+07:00",
+ "data_per": "2026-12-26T07:40:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -3078,6 +3078,76 @@
   },
   {
    "tgl": "2026-12-25",
+   "unit": "Direktorat Hilirisasi Hasil Perkebunan",
+   "pagu": 15327183000,
+   "real": 12319307123,
+   "os": 1601930588
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Direktorat Pelindungan Perkebunan",
+   "pagu": 1059901000,
+   "real": 1055930519,
+   "os": 0
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Sekretariat Direktorat Jenderal Perkebunan",
+   "pagu": 47460456000,
+   "real": 46558078269,
+   "os": 0
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
+   "pagu": 10465806000,
+   "real": 9757681368,
+   "os": 0
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "pagu": 774540063000,
+   "real": 702755553065,
+   "os": 3355170000
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "pagu": 2630440887000,
+   "real": 2326182929849,
+   "os": 160735417567
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
+   "pagu": 308054057000,
+   "real": 263432117772,
+   "os": 3548487009
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
+   "pagu": 374877225000,
+   "real": 317459035493,
+   "os": 18
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "pagu": 1685325294000,
+   "real": 1424884408899,
+   "os": 87911720712
+  },
+  {
+   "tgl": "2026-12-26",
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
+   "pagu": 218140895000,
+   "real": 180195583233,
+   "os": 0
+  },
+  {
+   "tgl": "2026-12-26",
    "unit": "Direktorat Hilirisasi Hasil Perkebunan",
    "pagu": 15327183000,
    "real": 12319307123,
