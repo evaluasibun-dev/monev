@@ -33066,7 +33066,7 @@
  "realisasi": {
   "unduh": {
    "KEG": "2026-12-28 12:59:45",
-   "KP": "2026-12-28 13:00:44",
+   "KP": "2026-12-28 15:35:01",
    "SATKER": "2026-12-28 12:59:55"
   },
   "s2": {
@@ -33240,6 +33240,18 @@
      "kunci": "Sekretariat Direktorat Jenderal Perkebunan"
     },
     {
+     "nama": "Direktorat Perbenihan Perkebunan",
+     "pagu": 2630440887000,
+     "blokir": 11400669000,
+     "real": 2456009627060,
+     "pct": 93.3687443499657,
+     "os": 13395618000,
+     "realOs": 2469405245060,
+     "pct2": 93.8779980673255,
+     "sisa": 149634972940,
+     "kunci": "Direktorat Perbenihan Perkebunan"
+    },
+    {
      "nama": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
      "pagu": 10465806000,
      "blokir": 0,
@@ -33250,18 +33262,6 @@
      "pct2": 93.23392166833592,
      "sisa": 708124632,
      "kunci": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak"
-    },
-    {
-     "nama": "Direktorat Perbenihan Perkebunan",
-     "pagu": 2630440887000,
-     "blokir": 11400669000,
-     "real": 2434398106754,
-     "pct": 92.54715126977875,
-     "os": 13395618000,
-     "realOs": 2447793724754,
-     "pct2": 93.05640498713856,
-     "sisa": 171246493246,
-     "kunci": "Direktorat Perbenihan Perkebunan"
     },
     {
      "nama": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
@@ -33279,12 +33279,12 @@
      "nama": "Direktorat Tanaman Semusim dan Tahunan",
      "pagu": 1685325294000,
      "blokir": 0,
-     "real": 1510805566544,
-     "pct": 89.64474525616419,
+     "real": 1522856177704,
+     "pct": 90.3597770190471,
      "os": 7210247155,
-     "realOs": 1518015813699,
-     "pct2": 90.0725705063203,
-     "sisa": 167309480301,
+     "realOs": 1530066424859,
+     "pct2": 90.78760226920323,
+     "sisa": 155258869141,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
@@ -33315,12 +33315,12 @@
      "nama": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
      "pagu": 218140895000,
      "blokir": 0,
-     "real": 180195583233,
-     "pct": 82.60513611306123,
+     "real": 180204797233,
+     "pct": 82.60935998864404,
      "os": 0,
-     "realOs": 180195583233,
-     "pct2": 82.60513611306123,
-     "sisa": 37945311767,
+     "realOs": 180204797233,
+     "pct2": 82.60935998864404,
+     "sisa": 37936097767,
      "kunci": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma"
     },
     {
@@ -33340,12 +33340,12 @@
     "nama": "Jumlah",
     "pagu": 6065691767000,
     "blokir": 14253000000,
-    "real": 5478790148640,
-    "pct": 90.32424262714765,
+    "real": 5512461494106,
+    "pct": 90.8793540103074,
     "os": 25708053270,
-    "realOs": 5504498201910,
-    "pct2": 90.74806985506358,
-    "sisa": 546940565090,
+    "realOs": 5538169547376,
+    "pct2": 91.3031812382233,
+    "sisa": 513269219624,
     "total": true
    },
    "notes": [
