@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-28T13:07:00+07:00",
+ "data_per": "2026-12-28T15:42:00+07:00",
  "hari_ini": "2026-12-28",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-28T13:06:00+07:00",
-   "unduh": "2026-12-28T13:01:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-28 13-01.xlsx",
+   "waktu": "2026-12-28T15:42:00+07:00",
+   "unduh": "2026-12-28T15:35:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-28 15-35.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 15,
+   "berubah": 8,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-28T13:06:00+07:00",
-   "unduh": "2026-12-28T13:01:00+07:00",
-   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-28 13-01.xlsx",
+   "waktu": "2026-12-28T15:42:00+07:00",
+   "unduh": "2026-12-28T15:35:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-28 15-35.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 15,
+   "berubah": 8,
    "hilang": 0
   }
  },
@@ -3846,8 +3846,8 @@
    "provinsi": "Riau",
    "kab": "Kepulauan Meranti",
    "nilai": 6860425000,
-   "bayar": 0,
-   "sisa": 6860425000,
+   "bayar": 6860425000,
+   "sisa": 0,
    "volume": 275000,
    "satuan": "Batang",
    "status": "SELESAI TEPAT WAKTU",
@@ -6498,8 +6498,8 @@
    "provinsi": "Sulawesi Utara",
    "kab": "Minahasa Utara",
    "nilai": 3036000000,
-   "bayar": 910800000,
-   "sisa": 2125200000,
+   "bayar": 3036000000,
+   "sisa": 0,
    "volume": 66000,
    "satuan": "Batang",
    "status": "SELESAI TEPAT WAKTU",
@@ -9332,8 +9332,8 @@
    "provinsi": "Sumatera Selatan",
    "kab": "Banyuasin",
    "nilai": 9136774779,
-   "bayar": 2741032433,
-   "sisa": 6395742346,
+   "bayar": 9136774779,
+   "sisa": 0,
    "volume": 339350,
    "satuan": "Batang",
    "status": "SELESAI TEPAT WAKTU",
@@ -10710,8 +10710,8 @@
    "provinsi": "Lampung",
    "kab": "Tulang Bawang Barat",
    "nilai": 1571152960,
-   "bayar": 0,
-   "sisa": 1571152960,
+   "bayar": 1571152960,
+   "sisa": 0,
    "volume": 26,
    "satuan": "Ha",
    "status": "SELESAI TEPAT WAKTU",
@@ -14428,8 +14428,8 @@
    "provinsi": "Lampung",
    "kab": "Lampung Tengah",
    "nilai": 3895200000,
-   "bayar": 1168560000,
-   "sisa": 2726640000,
+   "bayar": 3895200000,
+   "sisa": 0,
    "volume": 400,
    "satuan": "Ha",
    "status": "SELESAI TEPAT WAKTU",
@@ -22254,8 +22254,8 @@
    "provinsi": "NUSA TENGGARA BARAT",
    "kab": "Bima",
    "nilai": 1705631160,
-   "bayar": 0,
-   "sisa": 1705631160,
+   "bayar": 1705631160,
+   "sisa": 0,
    "volume": 173.02,
    "satuan": "Ha",
    "status": "SELESAI TEPAT WAKTU",
@@ -25218,8 +25218,8 @@
    "provinsi": "JAWA TIMUR",
    "kab": "Probolinggo",
    "nilai": 2851500000,
-   "bayar": 0,
-   "sisa": 2851500000,
+   "bayar": 2851500000,
+   "sisa": 0,
    "volume": 50,
    "satuan": "Ha",
    "status": "SELESAI TEPAT WAKTU",
@@ -26804,8 +26804,8 @@
    "provinsi": "BANTEN",
    "kab": "Lebak",
    "nilai": 417810000,
-   "bayar": 0,
-   "sisa": 417810000,
+   "bayar": 417810000,
+   "sisa": 0,
    "volume": 42,
    "satuan": "Ha",
    "status": "SELESAI TEPAT WAKTU",
@@ -40453,54 +40453,6 @@
    "tl": "Konfirmasi progres fisik, BAST, atau addendum waktu"
   },
   {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01KG7MVB5382G4MJ1G0CY3MHFZ",
-   "d": "Sisa: 6.860.425.000",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01KH3V5HWC371QQRM1M9A1K9NY",
-   "d": "Sisa: 2.125.200.000",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01KNKZ76Y5Y78NTT1RP6TVEPTD",
-   "d": "Sisa: 6.395.742.346",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01KPSKKYPGZK55XWVXQ7A2MM92",
-   "d": "Sisa: 1.571.152.960",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01KSRVD4CZDA16PJEHTWZRTE3B",
-   "d": "Sisa: 2.726.640.000",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01M65KEGZKDTA4MCPXZCSWQVEH",
-   "d": "Sisa: 1.705.631.160",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01M7YD4AQF37FTVKWHK557868Z",
-   "d": "Sisa: 2.851.500.000",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
-   "k": "05. Status selesai tapi masih ada sisa kontrak",
-   "no": "EP-01M8DYFH4D5RN3J0N7GKA2A3MJ",
-   "d": "Sisa: 417.810.000",
-   "tl": "Cek kemungkinan kelebihan pagu/kontrak belum ditutup"
-  },
-  {
    "k": "07. Akun di KRO ≠ KODE COA",
    "no": "EP-01KDSG226JD2J0MADSR8218A4M",
    "d": "KRO: 567408.004.525113.01805WA.1780EBA | COA: 522191,525113",
@@ -43145,11 +43097,11 @@
     {
      "n": 1552,
      "nilai": 4222511022192,
-     "bayar": 4172148867456,
-     "sisa": 50362154736,
+     "bayar": 4196802968922,
+     "sisa": 25708053270,
      "selesai": 1531,
      "terlambat": 9,
-     "temuan": 318
+     "temuan": 310
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -45029,11 +44981,11 @@
     {
      "n": 488,
      "nilai": 777980261459,
-     "bayar": 765919933144,
-     "sisa": 12060328315,
+     "bayar": 770770014304,
+     "sisa": 7210247155,
      "selesai": 480,
      "terlambat": 2,
-     "temuan": 55
+     "temuan": 52
     }
    ],
    "Direktorat Hilirisasi Hasil Perkebunan": [
@@ -45971,11 +45923,11 @@
     {
      "n": 448,
      "nilai": 2409941116452,
-     "bayar": 2376741478146,
-     "sisa": 33199638306,
+     "bayar": 2396545498452,
+     "sisa": 13395618000,
      "selesai": 440,
      "terlambat": 3,
-     "temuan": 168
+     "temuan": 163
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
