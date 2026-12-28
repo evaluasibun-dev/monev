@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-28T13:08:00+07:00",
+ "data_per": "2026-12-28T15:50:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -3239,17 +3239,17 @@
   },
   {
    "tgl": "2026-12-28",
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "pagu": 2630440887000,
+   "real": 2456009627060,
+   "os": 13395618000
+  },
+  {
+   "tgl": "2026-12-28",
    "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
    "pagu": 10465806000,
    "real": 9757681368,
    "os": 0
-  },
-  {
-   "tgl": "2026-12-28",
-   "unit": "Direktorat Perbenihan Perkebunan",
-   "pagu": 2630440887000,
-   "real": 2434398106754,
-   "os": 33199638306
   },
   {
    "tgl": "2026-12-28",
@@ -3262,8 +3262,8 @@
    "tgl": "2026-12-28",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1685325294000,
-   "real": 1510805566544,
-   "os": 12060328315
+   "real": 1522856177704,
+   "os": 7210247155
   },
   {
    "tgl": "2026-12-28",
@@ -3283,7 +3283,7 @@
    "tgl": "2026-12-28",
    "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 218140895000,
-   "real": 180195583233,
+   "real": 180204797233,
    "os": 0
   },
   {
