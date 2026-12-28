@@ -207,6 +207,8 @@ Sub-tab berupa segmen di wadah `--surface-sunk`; yang aktif berlatar putih.
 
 **Penyebab perubahan** (mockup `AnggaranPerubahan` disetujui pemilik portal 21 Des 2026; keputusan pemilik 21 Des 2026: hanya di halaman kerja): sub-tab bergembok `#anggaran-perubahan` → `Monev.urlMasuk('perubahan')`, sama dengan Detail item dan lokasi. Laporan pukul 10.00 dan 22.00 WIB, riwayat, dan analisis manual ada di halaman kerja Apps Script `?page=perubahan` (susunan seksi mengikuti mockup); tidak ada file JSON publik. Istilah dan format angka mengikuti bagian ini dan §6.
 
+**Pemantauan Bank Garansi (BG)** (mockup `KontrakBankGaransi` revisi 1 disetujui pemilik portal 29 Des 2026): halaman kerja `?page=bg` (login; operator berjenis data KONTRAK dan admin), tanpa sub-tab dan tanpa JSON publik. Saldo awal BG = kolom SALDO RPATA per 1 Januari; dipantau sampai 31 Maret. Urutan: saringan satker/unit kerja dan KRO, 4 kartu (saldo awal · dibayar · penihilan · sisa), grafik penurunan | posisi dan laju, grafik kecil per satker (skala 0–100% yang sama; Per satker | Per unit kerja), resume (Per satker | Per KRO | Per RO | Satker × RO), Perlu perhatian | Riwayat unggahan, daftar kontrak 20 per halaman, aturan. Garis putus-putus `--info-fg` = penurunan merata sampai habis 31 Maret. Chip: Saldo habis · Lebih cepat · Sedikit lambat (sampai 10 poin persen di atas garis) · Tertinggal (lebih dari 10) · Belum habis (setelah 31 Maret). SP2D dan OS tidak diubah. File diunggah lewat menu Unggah data, bukan di halaman ini.
+
 **Target serapan: satu jalur di tabel** (keputusan pemilik portal 17 Des 2026): tombol "RPATA | Tanpa RPATA" dihapus. Kartu, grafik rencana, dan Posisi per unit kerja tetap menampilkan kedua target; Rekap mingguan dan Kebutuhan serapan harian selalu memakai target RPATA (judul Rekap mingguan dan kolom Butuh menyebut "RPATA"); CSV mingguan dan harian tetap memuat keduanya.
 
 ### 4.3 Alamat halaman
@@ -225,7 +227,7 @@ Tahun dibaca dari `data/tahun.json`; tahun yang dipilih disimpan di `localStorag
 | `#tahun` | Pilih tahun anggaran | Tidak |
 | `#anggaran-detail` | Pengalih ke halaman kerja Detail item dan lokasi | Ya |
 | `#anggaran-perubahan` | Pengalih ke halaman kerja Penyebab perubahan realisasi | Ya |
-| Web app Apps Script | Unggah, validasi, detail item dan lokasi, penyebab perubahan realisasi (laporan 10.00/22.00 dan analisis manual), verifikasi, database kontrak lengkap, laporan harian (susun, terbitkan, lihat, unduh), paparan realisasi (PPT), panel admin | Ya |
+| Web app Apps Script | Unggah, validasi, detail item dan lokasi, penyebab perubahan realisasi (laporan 10.00/22.00 dan analisis manual), pemantauan bank garansi, verifikasi, database kontrak lengkap, laporan harian (susun, terbitkan, lihat, unduh), paparan realisasi (PPT), panel admin | Ya |
 
 ---
 
@@ -353,7 +355,7 @@ Tiga kotak sejajar: nomor dalam lingkaran 30 px, judul, keterangan. Selesai = li
 
 **PDF rekap Bantuan** (keputusan pemilik portal 18 Nov 2026): PDF rekap nasional, per provinsi, dan semua provinsi memakai rupiah murni (rupiah utuh bertitik ribuan, satuan "(Rp)" di kepala kolom), sama dengan tabel di layar. Setiap kolom angka selebar isi terpanjangnya (tidak terpotong baris), huruf sebesar mungkin sampai 10 pt selama tabel muat lebar A4 lanskap (tabel nasional 16 kolom ± 6,6 pt), sisa lebar untuk kolom kegiatan lalu dibagi rata. Kartu angka Rekap nasional dan Rekap per provinsi tetap Rp ringkas. Sumber: `assets/js/rekap-dokumen.js`.
 
-Istilah baku: SP2D, outstanding (OS), SP2D + OS, pagu, blokir, CPCL, SK penetapan, HOK, RPATA, KRO, RO, unit kerja, satker, Reguler, ABT, proyeksi laju sekarang, proyeksi semua kontrak dibayar, kebutuhan per hari kerja, penyebab perubahan, pembayaran kontrak, realisasi di luar kontrak, asal perubahan SP2D, akun kontrak belum tercatat dibayar, beda waktu pencatatan, adendum nilai, kontrak keluar, selisih tak terurai, titik pembanding, belum terkontrak, bantuan barang, pengadaan lain, di luar lingkup, harga satuan, kelompok barang, harga DIPA, rata-rata tertimbang, pagar Tukey, menyimpang.
+Istilah baku: SP2D, outstanding (OS), SP2D + OS, pagu, blokir, CPCL, SK penetapan, HOK, RPATA, bank garansi (BG), saldo awal BG, penihilan, sisa saldo, penurunan merata, KRO, RO, unit kerja, satker, Reguler, ABT, proyeksi laju sekarang, proyeksi semua kontrak dibayar, kebutuhan per hari kerja, penyebab perubahan, pembayaran kontrak, realisasi di luar kontrak, asal perubahan SP2D, akun kontrak belum tercatat dibayar, beda waktu pencatatan, adendum nilai, kontrak keluar, selisih tak terurai, titik pembanding, belum terkontrak, bantuan barang, pengadaan lain, di luar lingkup, harga satuan, kelompok barang, harga DIPA, rata-rata tertimbang, pagar Tukey, menyimpang.
 Nama unit kerja: Sekretariat, Dit. Sawit dan Aneka Palma, Dit. Pelindungan, Dit. Semusim dan Tahunan, Dit. Hilirisasi, Dit. Perbenihan, BBPPTP Medan, BBPPTP Surabaya, BBPPTP Ambon, BPTP Pontianak.
 Urutan komoditas: Kelapa, Kopi, Kakao, Pala, Lada, Jambu mete, Tebu.
 
