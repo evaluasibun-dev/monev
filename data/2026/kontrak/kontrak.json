@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-29T06:30:00+07:00",
+ "data_per": "2026-12-29T09:05:00+07:00",
  "hari_ini": "2026-12-29",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-29T06:30:00+07:00",
-   "unduh": "2026-12-29T06:28:00+07:00",
-   "sumber": "Unggah data: UNIT_Monitoring Data Kontrak_2026-12-29 06-27-44.xlsx",
+   "waktu": "2026-12-29T09:04:00+07:00",
+   "unduh": "2026-12-29T08:54:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-29 08-54.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 6,
+   "berubah": 1,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-29T06:30:00+07:00",
-   "unduh": "2026-12-29T06:28:00+07:00",
-   "sumber": "Unggah data: UNIT_Monitoring Data Kontrak_2026-12-29 06-27-44.xlsx",
+   "waktu": "2026-12-29T09:04:00+07:00",
+   "unduh": "2026-12-29T08:54:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-29 08-54.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 6,
+   "berubah": 1,
    "hilang": 0
   }
  },
@@ -40393,12 +40393,6 @@
  ],
  "temuan": [
   {
-   "k": "02. NRK belum terdaftar",
-   "no": "EP-01KN6Y7YNW83YGT7NYP4MSNBSP",
-   "d": "NRK SPAN/SAKTI belum lengkap atau belum sesuai",
-   "tl": "Cek kesesuaian NRK SPAN vs SAKTI"
-  },
-  {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
    "d": "BELUM SELESAI TERLAMBAT",
@@ -43104,7 +43098,7 @@
      "sisa": 15263376831,
      "selesai": 1537,
      "terlambat": 7,
-     "temuan": 308
+     "temuan": 307
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -45984,7 +45978,7 @@
      "sisa": 6852268000,
      "selesai": 443,
      "terlambat": 3,
-     "temuan": 163
+     "temuan": 162
     }
    ],
    "Ditjenbun Pusat (kode kegiatan belum diisi)": [
