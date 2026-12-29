@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-29T15:46:00+07:00",
+ "data_per": "2026-12-29T20:24:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -3318,7 +3318,7 @@
    "tgl": "2026-12-29",
    "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "pagu": 183048501000,
-   "real": 180211522233,
+   "real": 180249846233,
    "os": 0
   },
   {
@@ -3339,14 +3339,14 @@
    "tgl": "2026-12-29",
    "unit": "Direktorat Perbenihan Perkebunan",
    "pagu": 2567908123000,
-   "real": 2460745477060,
+   "real": 2464553127060,
    "os": 6852268000
   },
   {
    "tgl": "2026-12-29",
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "pagu": 1631897501000,
-   "real": 1529508189022,
+   "real": 1533218140532,
    "os": 6809178225
   },
   {
@@ -3360,7 +3360,7 @@
    "tgl": "2026-12-29",
    "unit": "Direktorat Hilirisasi Hasil Perkebunan",
    "pagu": 15327183000,
-   "real": 12319307123,
+   "real": 13921237711,
    "os": 1601930588
   }
  ]
