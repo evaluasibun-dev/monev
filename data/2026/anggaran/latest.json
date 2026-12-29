@@ -32512,7 +32512,7 @@
  "realisasi": {
   "unduh": {
    "KEG": "2026-12-29 15:42:33",
-   "KP": "2026-12-29 15:43:20",
+   "KP": "2026-12-29 20:23:16",
    "SATKER": "2026-12-29 15:42:45"
   },
   "s2": {
@@ -32701,12 +32701,12 @@
      "nama": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
      "pagu": 183048501000,
      "blokir": 0,
-     "real": 180211522233,
-     "pct": 98.4501491399812,
+     "real": 180249846233,
+     "pct": 98.47108566761767,
      "os": 0,
-     "realOs": 180211522233,
-     "pct2": 98.4501491399812,
-     "sisa": 2836978767,
+     "realOs": 180249846233,
+     "pct2": 98.47108566761767,
+     "sisa": 2798654767,
      "kunci": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma"
     },
     {
@@ -32737,24 +32737,24 @@
      "nama": "Direktorat Perbenihan Perkebunan",
      "pagu": 2567908123000,
      "blokir": 11400669000,
-     "real": 2460745477060,
-     "pct": 95.82685046321652,
+     "real": 2464553127060,
+     "pct": 95.97512874334251,
      "os": 6852268000,
-     "realOs": 2467597745060,
-     "pct2": 96.09369287625404,
-     "sisa": 88909708940,
+     "realOs": 2471405395060,
+     "pct2": 96.24197115638003,
+     "sisa": 85102058940,
      "kunci": "Direktorat Perbenihan Perkebunan"
     },
     {
      "nama": "Direktorat Tanaman Semusim dan Tahunan",
      "pagu": 1631897501000,
      "blokir": 0,
-     "real": 1529508189022,
-     "pct": 93.72575104041415,
+     "real": 1533218140532,
+     "pct": 93.95309077883073,
      "os": 6809178225,
-     "realOs": 1536317367247,
-     "pct2": 94.14300630435245,
-     "sisa": 95580133753,
+     "realOs": 1540027318757,
+     "pct2": 94.37034604276901,
+     "sisa": 91870182243,
      "kunci": "Direktorat Tanaman Semusim dan Tahunan"
     },
     {
@@ -32773,12 +32773,12 @@
      "nama": "Direktorat Hilirisasi Hasil Perkebunan",
      "pagu": 15327183000,
      "blokir": 0,
-     "real": 12319307123,
-     "pct": 80.375546654594,
+     "real": 13921237711,
+     "pct": 90.82711226844489,
      "os": 1601930588,
-     "realOs": 13921237711,
-     "pct2": 90.82711226844489,
-     "sisa": 1405945289,
+     "realOs": 15523168299,
+     "pct2": 101.27867788229578,
+     "sisa": -195985299,
      "kunci": "Direktorat Hilirisasi Hasil Perkebunan"
     }
    ],
@@ -32786,12 +32786,12 @@
     "nama": "Jumlah",
     "pagu": 5787075492000,
     "blokir": 14253000000,
-    "real": 5531823424426,
-    "pct": 95.58927358167595,
+    "real": 5540981280524,
+    "pct": 95.74752028349728,
     "os": 15263376831,
-    "realOs": 5547086801257,
-    "pct2": 95.85302298069624,
-    "sisa": 225735690743,
+    "realOs": 5556244657355,
+    "pct2": 96.01126968251756,
+    "sisa": 216577834645,
     "total": true
    },
    "notes": [
