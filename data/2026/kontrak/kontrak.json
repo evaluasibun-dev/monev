@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-30T10:37:00+07:00",
+ "data_per": "2026-12-30T16:04:00+07:00",
  "hari_ini": "2026-12-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -19,21 +19,21 @@
  ],
  "import_terakhir": {
   "terakhir": {
-   "waktu": "2026-12-30T08:50:00+07:00",
-   "unduh": "2026-12-30T08:02:00+07:00",
-   "sumber": "Unggah data: UNIT_Monitoring Data Kontrak_2026-12-30 08-01-39_KOREKSI.xlsx",
+   "waktu": "2026-12-30T16:03:00+07:00",
+   "unduh": "2026-12-30T15:49:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-30 15-49.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 3,
+   "berubah": 0,
    "hilang": 0
   },
   "myintress": {
-   "waktu": "2026-12-30T08:50:00+07:00",
-   "unduh": "2026-12-30T08:02:00+07:00",
-   "sumber": "Unggah data: UNIT_Monitoring Data Kontrak_2026-12-30 08-01-39_KOREKSI.xlsx",
+   "waktu": "2026-12-30T16:03:00+07:00",
+   "unduh": "2026-12-30T15:49:00+07:00",
+   "sumber": "Unggah data: Monitoring Data Kontrak_2026-12-30 15-49.xlsx",
    "validasi": "LOLOS",
    "baru": 0,
-   "berubah": 3,
+   "berubah": 0,
    "hilang": 0
   }
  },
@@ -42233,6 +42233,54 @@
    "no": "EP-01M6NWQQYY5H36TP3WSJ5CQWVV",
    "d": "Tertulis: \"Aren Genjah\"",
    "tl": "Pilih dari dropdown (sheet REFERENSI) atau tambahkan ke daftar"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01KQVQ4ZHK0C097AJX225FFXMH",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01KQ77BME89P3B6KPKSPXTA5CC",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01KQC1BK8PEQSE7S1964V7XCZX",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01KQS5EC5G1EGPW61CWV88PYWG",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01KQYA5DNQEH3JA1YR77P5F24B",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
+  },
+  {
+   "k": "13. Kontrak manual belum diperbarui",
+   "no": "EP-01KQYB5TMW7QDP6XCZQ5XZFQ28",
+   "d": "MANUAL - HIBAH LUAR NEGERI | update terakhir 15/12/2026 (15 hari)",
+   "tl": "Minta data progres/pembayaran terbaru ke PPK, lalu upload ulang lewat menu Upload kontrak manual"
   }
  ],
  "histori": {
@@ -43109,11 +43157,11 @@
     {
      "n": 1552,
      "nilai": 4222511022192,
-     "bayar": 4213937885842,
-     "sisa": 8573136350,
+     "bayar": 4215539816430,
+     "sisa": 6971205762,
      "selesai": 1540,
      "terlambat": 7,
-     "temuan": 307
+     "temuan": 315
     }
    ],
    "Direktorat Tanaman Kelapa Sawit dan Aneka Palma": [
@@ -45554,11 +45602,11 @@
     {
      "n": 8,
      "nilai": 13430530586,
-     "bayar": 11828599998,
-     "sisa": 1601930588,
+     "bayar": 13430530586,
+     "sisa": 0,
      "selesai": 6,
      "terlambat": 2,
-     "temuan": 2
+     "temuan": 10
     }
    ],
    "Direktorat Perbenihan Perkebunan": [
