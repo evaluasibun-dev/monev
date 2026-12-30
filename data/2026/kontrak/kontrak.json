@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-30T16:04:00+07:00",
+ "data_per": "2026-12-30T16:37:00+07:00",
  "hari_ini": "2026-12-30",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -54,8 +54,8 @@
    "sisa": 0,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI TERLAMBAT",
-   "selesai": false,
+   "status": "SELESAI",
+   "selesai": true,
    "tgl_selesai": "",
    "sisa_hari": null,
    "aktif": true,
@@ -80,8 +80,8 @@
    "sisa": 0,
    "volume": null,
    "satuan": "",
-   "status": "BELUM SELESAI TERLAMBAT",
-   "selesai": false,
+   "status": "SELESAI",
+   "selesai": true,
    "tgl_selesai": "",
    "sisa_hari": null,
    "aktif": true,
@@ -40392,18 +40392,6 @@
   }
  ],
  "temuan": [
-  {
-   "k": "03. Melewati tanggal selesai",
-   "no": "EP-01M63YPZ8EE9WVKNGQVTXP3K66",
-   "d": "BELUM SELESAI TERLAMBAT",
-   "tl": "Konfirmasi progres fisik/pembayaran termin"
-  },
-  {
-   "k": "03. Melewati tanggal selesai",
-   "no": "EP-01M63Z94CNHRT2JC9YWXF8ST3Q",
-   "d": "BELUM SELESAI TERLAMBAT",
-   "tl": "Konfirmasi progres fisik/pembayaran termin"
-  },
   {
    "k": "03. Melewati tanggal selesai",
    "no": "EP-01KGM6TJ5PP25E2506MKW1P8HF",
