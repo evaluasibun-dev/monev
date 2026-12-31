@@ -11,15 +11,15 @@
  "ref_keg": "REF_KEGIATAN",
  "total": {
   "pagu": 5757991687000,
-  "real": 5529553482712,
-  "pct": 96.03
+  "real": 5534994746432,
+  "pct": 96.13
  },
  "satker": [
   {
    "KODE_SATKER": "238830",
    "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
    "pagu": 4420470191000,
-   "real": 4227928171588
+   "real": 4233369435308
   },
   {
    "KODE_SATKER": "567338",
@@ -69,7 +69,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 1915639150000,
-   "real": 1810516515033
+   "real": 1815957778753
   },
   {
    "KDKEG": "5889",
@@ -179,7 +179,7 @@
    "S05": "5888RAI",
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "pagu": 1909085287000,
-   "real": 1805013942260
+   "real": 1810455205980
   },
   {
    "KDKEG": "5889",
@@ -521,7 +521,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Tebu",
    "pagu": 1018044792000,
-   "real": 974988739908
+   "real": 980430003628
   },
   {
    "KDKEG": "5888",
@@ -1235,7 +1235,7 @@
    "NAMA_RO": "Kawasan Tebu",
    "NAMA_KOMPONEN": "Bongkar Ratoon",
    "pagu": 822903856000,
-   "real": 789607917438
+   "real": 795049181158
   },
   {
    "KDKEG": "5888",
@@ -1937,7 +1937,7 @@
    "S03": "526115",
    "NAMA_AKUN": "Belanja Barang Fisik Lainnya Untuk Diserahkan Kepada Masyarakat/Pemda",
    "pagu": 1092578329000,
-   "real": 999830349789
+   "real": 1005271613509
   },
   {
    "S03": "526312",
@@ -1983,7 +1983,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 1631897501000,
-   "real": 1534050901347
+   "real": 1539492165067
   },
   {
    "KODE_SATKER": "238830",
@@ -2398,7 +2398,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Tebu",
    "pagu": 1018044792000,
-   "real": 974988739908
+   "real": 980430003628
   },
   {
    "KODE_SATKER": "238830",
@@ -3819,7 +3819,7 @@
    "NAMA_RO": "Kawasan Tebu",
    "NAMA_KOMPONEN": "Bongkar Ratoon",
    "pagu": 822903856000,
-   "real": 789607917438
+   "real": 795049181158
   },
   {
    "KODE_SATKER": "238830",
@@ -10739,7 +10739,7 @@
    "S15": "0B",
    "NAMA_SUBKOMPONEN": "Bongkar Ratoon Kab. Kediri 4951,9 Ha",
    "pagu": 74593864000,
-   "real": 71188901152
+   "real": 73492771588
   },
   {
    "KODE_SATKER": "238830",
@@ -10750,7 +10750,7 @@
    "S15": "0C",
    "NAMA_SUBKOMPONEN": "Bongkar Ratoon Kab. Way Kanan 5808 Ha",
    "pagu": 78408000000,
-   "real": 72519870429
+   "real": 75657263713
   },
   {
    "KODE_SATKER": "238830",
@@ -28329,7 +28329,7 @@
   {
    "S06": "A000000001",
    "pagu": 5756810248000,
-   "real": 5528532478738
+   "real": 5533973742458
   },
   {
    "S06": "D000000001",
@@ -28341,7 +28341,7 @@
   {
    "S08": "1",
    "pagu": 4420470191000,
-   "real": 4227928171588
+   "real": 4233369435308
   },
   {
    "S08": "2",
@@ -29116,7 +29116,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 910071281000,
-   "real": 829797218673
+   "real": 835238482393
   },
   {
    "S03": "526115",
@@ -29830,7 +29830,7 @@
    "NAMA_AKUN": "Belanja Barang Fisik Lainnya Untuk Diserahkan Kepada Masyarakat/Pemda",
    "KDKEG": "5888",
    "pagu": 858107928000,
-   "real": 777921551115
+   "real": 783362814835
   },
   {
    "KODE_SATKER": "238830",
@@ -31712,7 +31712,7 @@
    "S05": "5888RAI",
    "S13": "004",
    "pagu": 571084159000,
-   "real": 542058278465
+   "real": 547499542185
   },
   {
    "KODE_SATKER": "238830",
