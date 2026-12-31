@@ -1008,10 +1008,11 @@
 
   /**
    * Turunan tgEngine() Dashboard.html: seri realisasi kumulatif dan rencana untuk sekumpulan unit kerja.
-   * Aturan pemilik portal (15 Nov 2026): kekurangan/kelebihan realisasi tiap hari dijumlah kembali lalu
-   * dibagi sisa hari s.d. akhir tahun. Jadi kebutuhan hari d = (target − realisasi s.d. kemarin) ÷ sisa hari,
-   * rencana kumulatif = posisi awal + Σ kebutuhan harian, dan GAP = realisasi − rencana kumulatif itu
-   * (= Σ realisasi hari − kebutuhan hari). Dashboard lama memakai rencana rata dari posisi awal untuk GAP.
+   * Kebutuhan harian (aturan pemilik portal 15 Nov 2026): kekurangan/kelebihan realisasi tiap hari dibagi ulang,
+   * jadi kebutuhan hari d = (target − realisasi s.d. kemarin) ÷ sisa hari.
+   * GAP (keputusan pemilik portal 31 Des 2026) = realisasi − rencana rata dari posisi awal ke target akhir periode,
+   * jadi GAP di akhir periode = realisasi − target. Kebutuhan harian tidak boleh dijumlah menjadi rencana:
+   * kekurangan yang sudah dibagi ulang akan terhitung berkali-kali.
    */
   function mesinTarget(T, units, s5rows) {
     var cfg = T.cfg, keys = {};
@@ -1040,13 +1041,13 @@
     for (var q = 0; q < days.length; q++) if (days[q] > last) { futIdx = q; break; }
     var remFut = futIdx < 0 ? 0 : N - futIdx;
     var needNow1 = remFut ? Math.max(0, t1 - lastReal) / remFut : 0, needNow2 = remFut ? Math.max(0, t2 - lastReal) / remFut : 0;
-    var jml1 = B0, jml2 = B0;
+    var laju1 = N ? (t1 - B0) / N : 0, laju2 = N ? (t2 - B0) / N : 0; // rencana rata per hari dihitung
     var rows = days.map(function (d, i) {
       var past = d <= last, prev = past ? before(d) : lastReal;
       if (prev == null) prev = B0;
       var rem = N - i;
       var need1 = past ? Math.max(0, t1 - prev) / rem : needNow1, need2 = past ? Math.max(0, t2 - prev) / rem : needNow2;
-      jml1 += need1; jml2 += need2;
+      var jml1 = B0 + laju1 * (i + 1), jml2 = B0 + laju2 * (i + 1);
       // realisasi hari d = s.d. sebelum hari dihitung berikutnya, jadi realisasi Sabtu/Minggu/libur ikut ke hari kerja sebelumnya
       // (sama dengan realisasi yang dikurangkan saat menghitung kebutuhan hari berikutnya)
       var akhirD = i + 1 < N ? before(days[i + 1]) : at(d);
@@ -1073,8 +1074,8 @@
     W.forEach(function (w, k) {
       var f = w.rows[0], l = w.rows[w.rows.length - 1];
       w.no = k + 1; w.from = f.d; w.to = l.d; w.n = w.rows.length;
-      // target minggu = jumlah kebutuhan harian di minggu itu (hari lewat: dihitung ulang dari realisasi; hari depan: butuh/hari sekarang)
-      w.tw1 = w.rows.reduce(function (a, r) { return a + r.need1; }, 0); w.tw2 = w.rows.reduce(function (a, r) { return a + r.need2; }, 0);
+      // target minggu = rencana rata per hari x jumlah hari dihitung di minggu itu, jadi jumlah semua minggu = target - posisi awal
+      w.tw1 = laju1 * w.n; w.tw2 = laju2 * w.n;
       w.cum1 = l.plan1; w.cum2 = l.plan2;
       var realStart = before(f.d);
       if (realStart == null || f.d <= bDate) realStart = B0;
@@ -1304,7 +1305,7 @@
         return "<tr" + (G.unit === x.u.unit ? ' class="terpilih"' : "") + '><td><button type="button" class="tautan-sel" data-t-unit="' + e(x.u.unit) + '">' + e(I().unit(x.u.unit)) + "</button></td>" +
           td(persen((x.lastReal / p) * 100), 1) + td(e(rpL(x.needNow1)), 1) + td(gapTeks(x.gapNow1), 1) + td(e(rpL(x.needNow2)), 1) + td(gapTeks(x.gapNow2), 1) + "</tr>";
       }).join("") + "</tbody></table></div>" +
-      '<p class="catatan">Butuh/hari = sisa target ÷ sisa hari setelah data terakhir · GAP = realisasi − jumlah kebutuhan harian s.d. data terakhir (kekurangan/kelebihan tiap hari dibagi ulang ke sisa hari). Klik unit kerja untuk melihat rinciannya.</p>';
+      '<p class="catatan">Butuh/hari = sisa target ÷ sisa hari setelah data terakhir · GAP = realisasi − rencana s.d. data terakhir; rencana naik rata tiap hari dihitung dari posisi awal ke target akhir periode. Klik unit kerja untuk melihat rinciannya.</p>';
 
     html += '<div class="grid-dua">' +
       seksi("Realisasi kumulatif vs rencana",
@@ -1325,7 +1326,7 @@
           td(e(rpL(w["tw" + k])), 1) + td(w.realWeek == null ? "–" : e(rpL(w.realWeek)), 1) + td(gapTeks(w["gap" + k]), 1) + "<td>" + stMinggu[w.status] + "</td></tr>";
       }).join("") +
       '<tr class="jumlah"><td>Jumlah</td>' + td(e(rpL(tw("tw" + k))), 1) + td(e(rpL(E.lastReal - E.B0)), 1) + td(gapTeks(E["gapNow" + k]), 1) + "<td></td></tr></tbody></table></div>" +
-      '<p class="catatan">Minggu Senin–Minggu. Target minggu = jumlah kebutuhan harian (' + namaJalur + ") di minggu itu: hari yang sudah lewat memakai kebutuhan hari itu, hari mendatang memakai butuh/hari sekarang. Kekurangan atau kelebihan realisasi dibagi ulang ke sisa hari s.d. akhir tahun, jadi target minggu mendatang ikut berubah. Minggu berjalan dihitung s.d. data terakhir.</p>";
+      '<p class="catatan">Minggu Senin–Minggu. Target minggu = rencana rata per hari (' + namaJalur + ") × jumlah hari dihitung di minggu itu. GAP kumulatif = realisasi − rencana s.d. akhir minggu. Kekurangan yang dibagi ulang ke sisa hari ada di Kebutuhan serapan harian. Minggu berjalan dihitung s.d. data terakhir.</p>";
 
     var hariIni = dISO(new Date());
     var tabHari = '<div class="wadah-tabel"><table class="tabel tabel-kecil"><thead><tr><th scope="col">Tanggal</th><th scope="col" class="angka">Sisa hari</th>' +
