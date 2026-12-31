@@ -5,13 +5,13 @@
  "sumber": {
   "myintress_unduh": "2026-12-30T15:47:00+07:00",
   "kontrak_per": "2026-12-30T15:49:00+07:00",
-  "fa16_per": "2026-12-30"
+  "fa16_per": "2026-12-31"
  },
- "tanggal": "2026-12-30",
+ "tanggal": "2026-12-31",
  "ref_keg": "REF_KEGIATAN",
  "total": {
   "pagu": 5757991687000,
-  "real": 5529324721712,
+  "real": 5529553482712,
   "pct": 96.03
  },
  "satker": [
@@ -19,7 +19,7 @@
    "KODE_SATKER": "238830",
    "DESKRIPSI_SATKER": "DIREKTORAT JENDERAL PERKEBUNAN",
    "pagu": 4420470191000,
-   "real": 4227699410588
+   "real": 4227928171588
   },
   {
    "KODE_SATKER": "567338",
@@ -69,7 +69,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 1915639150000,
-   "real": 1810287754033
+   "real": 1810516515033
   },
   {
    "KDKEG": "5889",
@@ -179,7 +179,7 @@
    "S05": "5888RAI",
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "pagu": 1909085287000,
-   "real": 1804785181260
+   "real": 1805013942260
   },
   {
    "KDKEG": "5889",
@@ -539,7 +539,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Kakao",
    "pagu": 285869075000,
-   "real": 277805240060
+   "real": 278034001060
   },
   {
    "KDKEG": "5888",
@@ -1295,7 +1295,7 @@
    "NAMA_RO": "Kawasan Kakao",
    "NAMA_KOMPONEN": "Perluasan Tanaman Kakao",
    "pagu": 118462277000,
-   "real": 114047625043
+   "real": 114248579043
   },
   {
    "KDKEG": "5888",
@@ -1305,7 +1305,7 @@
    "NAMA_RO": "Kawasan Kakao",
    "NAMA_KOMPONEN": "Peremajaan Tanaman Kakao",
    "pagu": 152244710000,
-   "real": 149652382303
+   "real": 149680189303
   },
   {
    "KDKEG": "5888",
@@ -1943,7 +1943,7 @@
    "S03": "526312",
    "NAMA_AKUN": "Belanja Barang untuk Bantuan Lainnya yang Memiliki Karakteristik Bantuan Pemerintah",
    "pagu": 1104987477000,
-   "real": 1075165370210
+   "real": 1075394131210
   },
   {
    "S03": "532111",
@@ -1983,7 +1983,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 1631897501000,
-   "real": 1533822140347
+   "real": 1534050901347
   },
   {
    "KODE_SATKER": "238830",
@@ -2420,7 +2420,7 @@
    "NAMA_KRO": "Sarana Pengembangan Kawasan",
    "NAMA_RO": "Kawasan Kakao",
    "pagu": 155141712000,
-   "real": 148316076641
+   "real": 148544837641
   },
   {
    "KODE_SATKER": "238830",
@@ -3885,7 +3885,7 @@
    "NAMA_RO": "Kawasan Kakao",
    "NAMA_KOMPONEN": "Perluasan Tanaman Kakao",
    "pagu": 69066357000,
-   "real": 65000755043
+   "real": 65201709043
   },
   {
    "KODE_SATKER": "238830",
@@ -3896,7 +3896,7 @@
    "NAMA_RO": "Kawasan Kakao",
    "NAMA_KOMPONEN": "Peremajaan Tanaman Kakao",
    "pagu": 78750770000,
-   "real": 76265042303
+   "real": 76292849303
   },
   {
    "KODE_SATKER": "238830",
@@ -15986,7 +15986,7 @@
    "S15": "BZ",
    "NAMA_SUBKOMPONEN": "Perluasan Tanaman Kakao di Kab. Lima Puluh Kota 2064 Ha",
    "pagu": 2683200000,
-   "real": 2381135510
+   "real": 2582089510
   },
   {
    "KODE_SATKER": "238830",
@@ -16470,7 +16470,7 @@
    "S15": "CA",
    "NAMA_SUBKOMPONEN": "Peremajaan Tanaman Kakao di Kab. Lima Puluh Kota 226 Ha",
    "pagu": 293800000,
-   "real": 256893000
+   "real": 284700000
   },
   {
    "KODE_SATKER": "238830",
@@ -28329,7 +28329,7 @@
   {
    "S06": "A000000001",
    "pagu": 5756810248000,
-   "real": 5528303717738
+   "real": 5528532478738
   },
   {
    "S06": "D000000001",
@@ -28341,7 +28341,7 @@
   {
    "S08": "1",
    "pagu": 4420470191000,
-   "real": 4227699410588
+   "real": 4227928171588
   },
   {
    "S08": "2",
@@ -29148,7 +29148,7 @@
    "KDKEG": "5888",
    "NAMA_KEGIATAN": "Pengembangan Kawasan Tanaman Semusim dan Tahunan",
    "pagu": 927639082000,
-   "real": 908029384910
+   "real": 908258145910
   },
   {
    "S03": "526312",
@@ -29862,7 +29862,7 @@
    "NAMA_AKUN": "Belanja Barang untuk Bantuan Lainnya yang Memiliki Karakteristik Bantuan Pemerintah",
    "KDKEG": "5888",
    "pagu": 712700724000,
-   "real": 698173336910
+   "real": 698402097910
   },
   {
    "KODE_SATKER": "238830",
@@ -31838,7 +31838,7 @@
    "S05": "5888RAI",
    "S13": "007",
    "pagu": 113518127000,
-   "real": 111875300010
+   "real": 112104061010
   },
   {
    "KODE_SATKER": "238830",
