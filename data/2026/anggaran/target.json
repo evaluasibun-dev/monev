@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-31T20:53:00+07:00",
+ "data_per": "2026-12-31T22:07:00+07:00",
  "cfg": {
   "start": "2026-11-12",
   "end": "2026-12-31",
@@ -14,8 +14,8 @@
   {
    "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
    "short": "Dit. Tanaman Kelapa Sawit dan Aneka Palma",
-   "t1": 223499994921,
-   "t2": 197176208453
+   "t1": 180956877423,
+   "t2": 159643811161
   },
   {
    "unit": "Direktorat Pelindungan Perkebunan",
@@ -26,14 +26,14 @@
   {
    "unit": "Sekretariat Direktorat Jenderal Perkebunan",
    "short": "Sekretariat Ditjen Perkebunan",
-   "t1": 52746587856,
-   "t2": 52746587856
+   "t1": 47030057977,
+   "t2": 47030057977
   },
   {
    "unit": "Direktorat Tanaman Semusim dan Tahunan",
    "short": "Dit. Tanaman Semusim dan Tahunan",
-   "t1": 1672447487467,
-   "t2": 1474978693830
+   "t1": 1609825763239,
+   "t2": 1419750825870
   },
   {
    "unit": "Direktorat Hilirisasi Hasil Perkebunan",
@@ -44,32 +44,32 @@
   {
    "unit": "Direktorat Perbenihan Perkebunan",
    "short": "Dit. Perbenihan Perkebunan",
-   "t1": 2645480572560,
-   "t2": 2375533575360
+   "t1": 2516549960540,
+   "t2": 2259759148240
   },
   {
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
    "short": "BBPPTP Surabaya",
-   "t1": 745903590538,
-   "t2": 691043888330
+   "t1": 688507140183,
+   "t2": 637868830946
   },
   {
    "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
    "short": "BPTP Pontianak",
-   "t1": 11390393853,
-   "t2": 10053826350
+   "t1": 9485363178,
+   "t2": 8372335100
   },
   {
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
    "short": "BBPPTP Medan",
-   "t1": 298367285328,
-   "t2": 272853324152
+   "t1": 275374392885,
+   "t2": 251826598222
   },
   {
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "short": "BBPPTP Ambon",
-   "t1": 356520138615,
-   "t2": 323843190206
+   "t1": 303398708822,
+   "t2": 275590619232
   }
  ],
  "snaps": [
