@@ -23,7 +23,7 @@
     ["Realisasi SP2D", "Realisasi MyIntress", "Pembayaran hibah yang belum tercatat di MyIntress tidak ditambahkan; hanya mengurangi outstanding kontrak manual HIBAH."],
     ["Outstanding (OS)", "Nilai kontrak − pembayaran, semua kontrak aktif", "Termasuk kontrak selesai yang belum lunas; kontrak dikeluarkan tidak dihitung."],
     ["Sisa anggaran", "Pagu − Blokir − (Realisasi SP2D + OS)", "% sisa = 100% − % (SP2D + OS)."],
-    ["Capaian fisik", "Luas tanam desa (Hilirisasi) ÷ target fisik (SAT 3)", "Luas HOK tidak dihitung; persen nasional di luar tebu selama data tebu belum ada."],
+    ["Capaian fisik", "Luas tanam desa (Hilirisasi; ABT dari Laporan Harian Fisik ABT) ÷ target fisik (SAT 3)", "Luas HOK tidak dihitung; persen nasional di luar tebu selama data tebu belum ada."],
     ["Konversi ke hektar", "kelapa, jambu mete 110 · kopi, kakao 1.000 · pala 120 · lada 1.600 batang/ha · tebu 60.000 mata/ha", "Dipakai di laporan harian dan Narasi PM."],
     ["Status komoditas", "Luas tanam ÷ jadwal salur s.d. akhir bulan lalu", "≥ 75% sesuai jadwal · 30–75% perlu dipercepat · < 30% tertinggal jauh."]
   ];
@@ -34,7 +34,7 @@
     "Kode provinsi dan kabupaten/kota mengikuti Master Lokus; lokus tingkat provinsi tampil sebagai provinsi.",
     "Kelapa dalam, genjah, dan genjah khusus digabung menjadi Kelapa; arabika, robusta, dan liberika menjadi Kopi.",
     "Sub-komponen tebu (bongkar ratoon, perluasan, pembangunan KBD) tidak digabung.",
-    "Sumber dana Reguler dan ABT selalu dipisah; ABT belum punya realisasi fisik.",
+    "Sumber dana Reguler dan ABT selalu dipisah; realisasi fisik ABT dari Laporan Harian Fisik ABT.",
     "Target dan realisasi fisik mengikuti akun 526115.",
     "Baris SAT 3 yang lokusnya nama satker balai adalah lokasi DIPA satker tersebut."
   ];
@@ -76,7 +76,7 @@
   ];
 
   var BATAS = [
-    "Realisasi fisik Hilirisasi baru mencakup sumber dana Reguler.",
+    "Realisasi fisik Hilirisasi hanya mencakup sumber dana Reguler; realisasi fisik ABT dari Laporan Harian Fisik ABT.",
     "Data tanam tebu dan sebagian data satker Pusat belum dilaporkan di Sisbun.",
     "Target pada API publik Sisbun bisa sedikit berbeda dengan menu admin Sisbun; target resmi mengikuti SAT 3.",
     "Narasi otomatis hanya membaca angka; penyebab lapangan perlu ditambahkan saat verifikasi.",

@@ -47,8 +47,8 @@
     "Sumber: sheet 7_Gabungan_Anggaran_Fisik hasil integrasi SAKTI (anggaran), FA16 Segmen (SP2D), RAW SAT 3 (target fisik), dan Hilirisasi (luas tanam desa); diolah Setditjenbun.",
     "BANPER = bantuan pemerintah kepada masyarakat, akun 526. Anggaran terbayar = SP2D akun 526; Produksi Benih dan KBD Tebu tidak dimasukkan. Outstanding kontrak tidak termasuk.",
     "Anggaran di semua tingkat mengikuti RAW SAKTI; kode provinsi dan kabupaten mengikuti Master Lokus.",
-    "Reguler dan ABT selalu baris terpisah. ABT belum punya realisasi fisik di Hilirisasi.",
-    "Realisasi fisik = luas tanam desa (Hilirisasi) diagregasi ke kabupaten; luas HOK tidak dihitung. Target dan realisasi fisik mengikuti akun 526115.",
+    "Reguler dan ABT selalu baris terpisah. Realisasi fisik reguler dari Hilirisasi, ABT dari Laporan Harian Fisik ABT.",
+    "Realisasi fisik reguler = luas tanam desa (Hilirisasi) diagregasi ke kabupaten; luas HOK tidak dihitung. Target dan realisasi fisik mengikuti akun 526115.",
     "Jumlah fisik hanya menjumlah baris kawasan (hektar).",
     "Bencana = sumber dana ABT, serta kegiatan reguler di kabupaten terdampak bencana (Aceh, Sumatera Utara, Sumatera Barat). Rincian bencana hanya untuk nasional dan provinsi terdampak.",
     "Baris yang lokusnya tingkat provinsi (tanpa kabupaten) tampil sebagai \"Tingkat provinsi\"."
@@ -59,7 +59,7 @@
     "Pagu mengikuti RAW SAKTI dan SP2D mengikuti FA16 pada tanggal proses integrasi, sehingga bisa berbeda dengan menu Anggaran (FA16 dan MyIntress harian).",
     "Anggaran tanpa lokus provinsi/kabupaten (terutama pengadaan benih produksi kegiatan 5890 dan belanja pegawai/operasional) tetap dihitung di baris kegiatannya, tetapi tidak masuk tabel provinsi mana pun.",
     "Baris kawasan dan pendukung memakai label yang sama dengan BANPER, dipecah menjadi bagian akun 526 dan akun lain; kegiatan lain per RO.",
-    "Reguler dan ABT selalu baris terpisah. Fisik hanya ada di baris pembawa fisik (akun 526115) dan sama dengan BANPER; jumlah fisik hanya menjumlah baris kawasan (hektar).",
+    "Reguler dan ABT selalu baris terpisah; realisasi fisik ABT dari Laporan Harian Fisik ABT. Fisik hanya ada di baris pembawa fisik (akun 526115) dan sama dengan BANPER; jumlah fisik hanya menjumlah baris kawasan (hektar).",
     "Bencana = sumber dana ABT, serta kegiatan reguler di kabupaten terdampak bencana. Rincian bencana hanya untuk nasional dan provinsi terdampak.",
     "Baris yang lokusnya tingkat provinsi (tanpa kabupaten) tampil sebagai \"Tingkat provinsi\"."
   ];

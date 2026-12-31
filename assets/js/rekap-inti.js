@@ -14,14 +14,25 @@
     "524": "Belanja perjalanan dinas", "526": "Belanja barang fisik diserahkan kepada masyarakat/Pemda (BANPER)",
     "532": "Belanja modal peralatan dan mesin", "-": "Fisik tanpa anggaran di SAKTI" };
 
-  /** rekap.json / rekap-semua.json → daftar objek baris */
+  /** rekap.json / rekap-semua.json → daftar objek baris.
+      ikut_capaian = baris kawasan yang masuk hitungan capaian fisik: reguler selalu; ABT hanya bila file memuat realisasi tanam ABT
+      (hasil integrasi sejak 31 Des 2026; sebelumnya ABT belum punya realisasi fisik, jadi targetnya tidak ikut penyebut). */
   function baca(j) {
     var k = (j && j.kolom) || [];
-    return ((j && j.baris) || []).map(function (r) {
+    var rows = ((j && j.baris) || []).map(function (r) {
       var o = {}; k.forEach(function (n, i) { o[n] = r[i]; });
       if (o.terbayar == null && o.sp2d != null) o.terbayar = o.sp2d;
       return o;
     });
+    var abt = rows.some(function (r) { return r.grup <= 1 && r.sumber_dana === "ABT" && r.realisasi_fisik > 0; });
+    rows.forEach(function (r) { r.ikut_capaian = r.grup <= 1 && (r.sumber_dana === "REGULER" || (abt && r.sumber_dana === "ABT")); });
+    return rows;
+  }
+  /** Sumber dana yang masuk capaian fisik pada baris tersaring: "reguler" | "ABT" | "reguler + ABT" | "" (tidak ada) */
+  function dasarFisik(rows) {
+    var a = false, g = false;
+    rows.forEach(function (r) { if (r.ikut_capaian && (r.target || r.realisasi_fisik)) { if (r.sumber_dana === "ABT") a = true; else g = true; } });
+    return g && a ? "reguler + ABT" : a ? "ABT" : g ? "reguler" : "";
   }
   function semuaAkun(j) { return !!(j && j.jenis === "semua"); }
   function namaGrup(j, g) { return ((j && j.nama_grup) || NAMA_GRUP)[g] || ""; }
@@ -85,13 +96,15 @@
     return t;
   }
 
-  /** Kartu nasional: target reguler + ABT, realisasi dan capaian dari reguler (ABT belum punya realisasi fisik).
+  /** Kartu nasional: target = semua baris kawasan; target_cap / realisasi_cap = baris yang masuk capaian fisik (ikut_capaian);
+      target_reg / realisasi_reg = reguler saja (Pilih tahun: Capaian fisik (reguler)).
       pagu_tl / terbayar_tl = baris tanpa lokus provinsi (Semua akun). */
   function kartu(rows) {
-    var k = { target: 0, target_reg: 0, realisasi_reg: 0, pagu: 0, terbayar: 0, pagu_tl: 0, terbayar_tl: 0 };
+    var k = { target: 0, target_cap: 0, realisasi_cap: 0, target_reg: 0, realisasi_reg: 0, pagu: 0, terbayar: 0, pagu_tl: 0, terbayar_tl: 0 };
     rows.forEach(function (r) {
       k.pagu += r.pagu; k.terbayar += r.terbayar;
       if (!r.provinsi) { k.pagu_tl += r.pagu; k.terbayar_tl += r.terbayar; }
+      if (r.ikut_capaian) { k.target_cap += r.target; k.realisasi_cap += r.realisasi_fisik; }
       if (r.grup <= 1) { k.target += r.target; if (r.sumber_dana === "REGULER") { k.target_reg += r.target; k.realisasi_reg += r.realisasi_fisik; } }
     });
     var j = jumlah([], rows); k.jml_prov = j.jml_prov; k.jml_kab = j.jml_kab;
@@ -104,9 +117,10 @@
     rows.forEach(function (r) {
       if (!r.provinsi) return;
       var x = g[r.provinsi];
-      if (!x) { x = g[r.provinsi] = Object.assign(nol(), { nama: r.provinsi, kode: r.kode_prov, target_fisik: 0, realisasi_fisik: 0, target_reg: 0 }); d.push(x); }
+      if (!x) { x = g[r.provinsi] = Object.assign(nol(), { nama: r.provinsi, kode: r.kode_prov, target_fisik: 0, target_cap: 0, realisasi_cap: 0 }); d.push(x); }
       tambah(x, r);
-      if (r.grup <= 1) { x.target_fisik += r.target; if (r.sumber_dana === "REGULER") { x.target_reg += r.target; x.realisasi_fisik += r.realisasi_fisik; } }
+      if (r.grup <= 1) x.target_fisik += r.target;
+      if (r.ikut_capaian) { x.target_cap += r.target; x.realisasi_cap += r.realisasi_fisik; }
     });
     return d.filter(function (x) { return x.pagu || x.target; })
       .sort(function (a, b) { return (parseInt(a.kode, 10) || 999) - (parseInt(b.kode, 10) || 999) || (a.nama < b.nama ? -1 : 1); });
@@ -152,10 +166,10 @@
     var g = {};
     rows.forEach(function (r) {
       if (!r.komoditas || r.grup === 2) return;
-      var x = g[r.komoditas] || (g[r.komoditas] = { pagu: 0, terbayar: 0, pagu_kawasan: 0, terbayar_kawasan: 0, pagu_benih: 0, terbayar_benih: 0, target_abt: 0, pagu_abt: 0 });
+      var x = g[r.komoditas] || (g[r.komoditas] = { pagu: 0, terbayar: 0, pagu_kawasan: 0, terbayar_kawasan: 0, pagu_benih: 0, terbayar_benih: 0, target_abt: 0, realisasi_abt: 0, pagu_abt: 0 });
       x.pagu += r.pagu; x.terbayar += r.terbayar;
       if (r.grup <= 1) { x.pagu_kawasan += r.pagu; x.terbayar_kawasan += r.terbayar; } else { x.pagu_benih += r.pagu; x.terbayar_benih += r.terbayar; }
-      if (r.sumber_dana === "ABT") { x.target_abt += r.target; x.pagu_abt += r.pagu; }
+      if (r.sumber_dana === "ABT") { x.target_abt += r.target; x.realisasi_abt += r.realisasi_fisik; x.pagu_abt += r.pagu; }
     });
     return g;
   }
@@ -172,7 +186,7 @@
   }
 
   var api = { TANPA_KAB: TANPA_KAB, NAMA_GRUP: NAMA_GRUP, NAMA_AKUN: NAMA_AKUN, baca: baca, semuaAkun: semuaAkun, namaGrup: namaGrup,
-    saring: saring, perKegiatan: perKegiatan, jumlah: jumlah,
+    dasarFisik: dasarFisik, saring: saring, perKegiatan: perKegiatan, jumlah: jumlah,
     kartu: kartu, daftarProvinsi: daftarProvinsi, perKabupaten: perKabupaten, perKomoditas: perKomoditas,
     perJenisBelanja: perJenisBelanja, daftarKegiatan: daftarKegiatan, daftarKomoditas: daftarKomoditas, namaProvinsi: namaProvinsi };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

@@ -173,7 +173,7 @@
         barSatu(v ? v.p : 0, u[0] === "tanam" ? "bar-sp2d" : "bar-os") + '<span class="catatan">' + e(v ? v.teks : (u[0] === "uang" ? "hasil integrasi belum terbit" : "belum dilaporkan")) + "</span></div>";
     }).join("") + "</div>";
     var a = A[k], uangKet = a ? "Anggaran terbayar " + F().rupiahM(a.terbayar) + " dari " + F().rupiahM(a.pagu) + " (kawasan " + pct(a.terbayar_kawasan, a.pagu_kawasan) +
-      ", benih" + (k === "Tebu" ? " dan KBD" : "") + " " + pct(a.terbayar_benih, a.pagu_benih) + ")" + (a.pagu_abt ? "; termasuk ABT " + F().rupiahM(a.pagu_abt) + " untuk " + F().hektar(a.target_abt) + " yang belum punya realisasi fisik." : ".") : "";
+      ", benih" + (k === "Tebu" ? " dan KBD" : "") + " " + pct(a.terbayar_benih, a.pagu_benih) + ")" + (a.pagu_abt ? "; termasuk ABT " + F().rupiahM(a.pagu_abt) + " untuk " + F().hektar(a.target_abt) + (a.realisasi_abt > 0 ? ", sudah ditanam " + F().hektar(a.realisasi_abt) + "." : " yang belum punya realisasi fisik.") : ".") : "";
 
     var W = D.satker[k], siapa;
     if (!W || W.memuat) siapa = Monev.data.tampil.memuat(3);
@@ -638,14 +638,16 @@
       '<label class="centang"><input type="checkbox" data-bantuan-filter="nas.bencana"' + (N.bencana ? " checked" : "") + "> Rincian bencana</label>" +
       '<span class="sumber">Data per ' + e(F().tanggal(j.data_per)) + " · hasil integrasi " + (jenisSemua() ? "sheet 17" : "sheet 7") + "</span></div>" + penjelasJenis();
   }
+  /* sumber realisasi tanam menurut RekapInti.dasarFisik */
+  var SUMBER_FISIK = { "reguler": "reguler, dari Hilirisasi", "ABT": "ABT, dari Laporan Harian Fisik ABT", "reguler + ABT": "Hilirisasi + Laporan Harian Fisik ABT", "": "belum ada data" };
   function gambarNasional(el) {
     var j = RJ();
     if (!j) { kosongJenis(el, Monev.tahun.aktif()); return; }
     var sm = jenisSemua(), semua = R().baca(j), N = STATE.nas, rows = saringJenis(semua, N);
-    var k = R().kartu(rows);
+    var k = R().kartu(rows), dasar = R().dasarFisik(rows);
     var kartuFisik = kartuRekap("Target fisik", F().hektar(k.target), sm ? "sama dengan BANPER (akun 526115)" : N.sumber === "ABT" ? "ABT" : N.sumber === "REGULER" ? "reguler" : "reguler + ABT") +
-      kartuRekap("Realisasi tanam", F().hektar(k.realisasi_reg), "reguler, dari Hilirisasi") +
-      kartuRekap("Capaian fisik", pct(k.realisasi_reg, k.target_reg), "dari target reguler");
+      kartuRekap("Realisasi tanam", dasar ? F().hektar(k.realisasi_cap) : "–", SUMBER_FISIK[dasar]) +
+      kartuRekap("Capaian fisik", pct(k.realisasi_cap, k.target_cap), dasar ? "dari target " + dasar : "belum ada data");
     var kartuUang = sm
       ? kartuRekap("Pagu", F().rupiahM(k.pagu), "semua akun · RAW SAKTI") +
         kartuRekap("Realisasi SP2D", F().rupiahM(k.terbayar), pct(k.terbayar, k.pagu) + " dari pagu · semua akun") +
@@ -656,7 +658,7 @@
     var catatan = sm
       ? '<p class="catatan">Baris kawasan dan pendukung memakai label yang sama dengan BANPER, dipecah menjadi bagian akun 526 dan akun lain. Kegiatan lain ditampilkan per RO di bawah kelompoknya. Fisik hanya ada di baris pembawa fisik (akun 526115). Reguler dan ABT selalu baris terpisah.' +
         (N.bencana ? " Bencana = sumber dana ABT serta kegiatan reguler di kabupaten terdampak bencana." : "") + "</p>"
-      : '<p class="catatan">Reguler dan ABT selalu baris terpisah; ABT belum punya realisasi fisik di Hilirisasi. Sub-komponen tebu tidak digabung. Luas HOK tidak dihitung sebagai realisasi tanam. Jumlah fisik hanya menjumlah baris kawasan (ha).' +
+      : '<p class="catatan">Reguler dan ABT selalu baris terpisah; realisasi fisik reguler dari Hilirisasi, ABT dari Laporan Harian Fisik ABT. Sub-komponen tebu tidak digabung. Luas HOK tidak dihitung sebagai realisasi tanam. Jumlah fisik hanya menjumlah baris kawasan (ha).' +
         (N.bencana ? " Bencana = sumber dana ABT serta kegiatan reguler di kabupaten terdampak bencana." : "") + "</p>";
     var ekspor = sm
       ? '<div class="kotak-ekspor"><h3>PDF (A4 lanskap)</h3><p class="paragraf-kecil">Judul "Rekap Anggaran dan Fisik — Semua Akun": rekap nasional per kegiatan (dengan rincian bencana dan baris tanpa lokus), tabel per jenis belanja, lalu satu tabel per provinsi. Catatan sumber data di halaman terakhir.</p>' +
@@ -725,12 +727,12 @@
     var daftar = '<div class="wadah-tabel"><table class="tabel"><thead><tr><th scope="col">Provinsi</th><th scope="col" class="angka">Target (ha)</th><th scope="col" class="angka">Fisik</th><th scope="col" class="angka">' + (sm ? "SP2D" : "Anggaran") + "</th></tr></thead><tbody>" +
       prov.map(function (p) {
         return "<tr" + (p.nama === V.provinsi ? ' class="terpilih"' : "") + '><td><button type="button" class="tautan-sel" data-bantuan-buka-prov="' + e(p.nama) + '"' + (p.nama === V.provinsi ? ' aria-current="true"' : "") + ">" + e(namaProv(p.nama)) + "</button></td>" +
-          '<td class="angka">' + (p.target_fisik ? S().nf(p.target_fisik) : "–") + '</td><td class="angka">' + pct(p.realisasi_fisik, p.target_reg) + '</td><td class="angka">' + pct(p.terbayar, p.pagu) + "</td></tr>";
+          '<td class="angka">' + (p.target_fisik ? S().nf(p.target_fisik) : "–") + '</td><td class="angka">' + pct(p.realisasi_cap, p.target_cap) + '</td><td class="angka">' + pct(p.terbayar, p.pagu) + "</td></tr>";
       }).join("") +
       (sm && k.pagu_tl ? '<tr class="baris-sub"><td>Tanpa lokus · pagu ' + e(F().rupiahM(k.pagu_tl)) + '</td><td class="angka">–</td><td class="angka">–</td><td class="angka">' + pct(k.terbayar_tl, k.pagu_tl) + "</td></tr>" : "") +
       "</tbody></table></div>";
     var kiri = seksi("Semua provinsi", daftar + '<p class="catatan">' + (sm ? "Fisik sama dengan BANPER. SP2D = realisasi SP2D semua akun dibanding pagu semua akun. Tanpa lokus tidak punya rincian kabupaten."
-      : "Fisik = realisasi tanam dibanding target reguler. Anggaran = terbayar dibanding pagu bantuan.") + "</p>", { kanan: '<span class="seksi-keterangan">Klik nama provinsi untuk membuka rinciannya</span>' });
+      : "Fisik = realisasi tanam dibanding target " + (R().dasarFisik(dasar) || "fisik") + ". Anggaran = terbayar dibanding pagu bantuan.") + "</p>", { kanan: '<span class="seksi-keterangan">Klik nama provinsi untuk membuka rinciannya</span>' });
     var kanan = V.provinsi ? rincianProvinsi(dasar, V.provinsi, j) : seksi("Rincian provinsi", '<p class="paragraf-kecil">Tidak ada provinsi untuk pilihan ini.</p>');
     el.innerHTML = filter + banner + '<div class="grid-rekap-prov">' + kiri + kanan + "</div>" + '<p class="catatan" id="bantuan-pesan" role="status"></p>';
     // tabel kabupaten/kota dibagi per halaman supaya rincian setinggi daftar Semua provinsi
@@ -750,7 +752,7 @@
       }).join("") + "</tbody></table></div>" + Monev.bagiHalaman.pager();
     return '<section class="seksi seksi-rincian-prov"><div class="seksi-kepala"><div class="kolom-blok"><span class="label-kecil">RINCIAN PROVINSI</span><h2>' + e(namaProv(nama)) + "</h2></div>" +
       (ben ? chip("abt", "Provinsi terdampak bencana") : "") + "</div>" +
-      '<div class="grid-kartu grid-kartu-padat grid-kartu-empat">' + kartuRekap("Target fisik", F().hektar(k.target), "kawasan") + kartuRekap("Realisasi tanam", F().hektar(k.realisasi_reg), pct(k.realisasi_reg, k.target_reg) + " dari target reguler") +
+      '<div class="grid-kartu grid-kartu-padat grid-kartu-empat">' + kartuRekap("Target fisik", F().hektar(k.target), "kawasan") + kartuRekap("Realisasi tanam", R().dasarFisik(rows) ? F().hektar(k.realisasi_cap) : "–", R().dasarFisik(rows) ? pct(k.realisasi_cap, k.target_cap) + " dari target " + R().dasarFisik(rows) : "belum ada data") +
       (sm ? kartuRekap("Pagu", F().rupiahM(k.pagu), "semua akun berlokus provinsi ini") + kartuRekap("Realisasi SP2D", F().rupiahM(k.terbayar), pct(k.terbayar, k.pagu) + " dari pagu")
         : kartuRekap("Pagu", F().rupiahM(k.pagu), "akun 526: kawasan dan pendukung") + kartuRekap("Terbayar", F().rupiahM(k.terbayar), pct(k.terbayar, k.pagu) + " dari pagu")) + "</div>" +
       '<div class="seksi-kepala"><h3 class="subjudul">' + (sm ? "Per kegiatan" : "Per komoditas") + "</h3>" + tombolCSV("prov-kegiatan") + "</div>" + tabelKegiatan(rows, "provinsi", ben) +

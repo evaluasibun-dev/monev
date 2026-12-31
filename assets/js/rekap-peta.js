@@ -18,9 +18,9 @@
     if (m === "pagu") return p.pagu;
     if (m === "bayar") return p.terbayar;
     if (m === "pbayar") return p.pagu > 0 ? p.terbayar / p.pagu * 100 : null;
-    return p.target_reg > 0 ? p.realisasi_fisik / p.target_reg * 100 : null;
+    return p.target_cap > 0 ? p.realisasi_cap / p.target_cap * 100 : null;
   }
-  /* ikut diurutkan dan masuk sebaran: rupiah > 0; % terbayar pagu ≥ Rp 1 M; capaian fisik target reguler > 0 */
+  /* ikut diurutkan dan masuk sebaran: rupiah > 0; % terbayar pagu ≥ Rp 1 M; capaian fisik target (sumber dana yang punya realisasi) > 0 */
   function layak(p, m, v) {
     if (v == null) return false;
     if (m === "pbayar") return p.pagu >= PAGU_MIN_PERSEN;
@@ -69,14 +69,15 @@
     var maks = vals.length ? Math.max.apply(null, vals) : 0;
     var nonwil = { pagu: k.pagu_tl, terbayar: k.terbayar_tl,
       v: m === "pagu" ? k.pagu_tl : m === "bayar" ? k.terbayar_tl : m === "pbayar" ? (k.pagu_tl > 0 ? k.terbayar_tl / k.pagu_tl * 100 : null) : null };
-    return { metrik: m, nama: NAMA[sm ? "semua" : "banper"][m], persen: persen(m), urut: urut, batas: b, peta: peta,
+    var dasar = R.dasarFisik(rows);
+    return { dasar: dasar, metrik: m, nama: NAMA[sm ? "semua" : "banper"][m], persen: persen(m), urut: urut, batas: b, peta: peta,
       top: urutan.slice(0, 10), maks: maks, median: median(vals), sebaran: vals, kartu: k, nonwil: nonwil, daftar: daftar,
       tanpaData: peta.filter(function (x) { return !x.ada; }).map(function (x) { return x.nama; }),
-      catatan: catatan(k, daftar, m, sm, o.sumber, peta, R) };
+      catatan: catatan(k, daftar, m, sm, o.sumber, peta, R, dasar) };
   }
 
   /** Catatan data otomatis (aturan di mockup), paling banyak 6 butir: [jenis "info"|"warn", teks-bagian] */
-  function catatan(k, daftar, m, sm, sumber, peta, R) {
+  function catatan(k, daftar, m, sm, sumber, peta, R, dasar) {
     var F = fmt(), nm = function (n) { return R.namaProvinsi(n); };
     var daftarNama = function (a) { return a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " dan " + a[a.length - 1]; };
     var sebut = function (a, n) { return a.length <= n ? daftarNama(a) : a.slice(0, n).join(", ") + ", dan " + (a.length - n) + " lainnya"; };
@@ -84,7 +85,7 @@
     out.push(["info", bayar + " " + F.rasio(k.terbayar, k.pagu) + " (" + F.rupiahM(k.terbayar) + " dari " + F.rupiahM(k.pagu) + "); sisa " + F.rupiahM(k.pagu - k.terbayar) + "."]);
     var tl = k.pagu_tl > 0 ? ["info", F.rupiahM(k.pagu_tl) + " (" + F.rasio(k.pagu_tl, k.pagu) + " " + pg + ") tanpa lokus: tidak tergambar di peta dan tidak masuk urutan provinsi."] : null;
     if (sm && tl) out.push(tl);
-    if (sumber === "ABT" && m === "fisik") out.push(["info", "ABT belum punya realisasi fisik; peta capaian fisik kosong."]);
+    if (sumber === "ABT" && m === "fisik" && !dasar) out.push(["info", "Data ini belum memuat realisasi fisik ABT; peta capaian fisik kosong."]);
     else {
       var ok = daftar.filter(function (p) { return p.ok; }).sort(function (a, b) { return a.v - b.v; });
       var tulis = function (v) { return persen(m) ? F.persen(v) : F.rupiah(v); }, nmM = NAMA[sm ? "semua" : "banper"][m];
@@ -98,10 +99,8 @@
         .sort(function (a, b) { return a.terbayar / a.pagu - b.terbayar / b.pagu; });
       if (tert.length) out.push(["warn", tert.length + " provinsi berpagu besar " + (sm ? "realisasi SP2D-nya" : "terbayar") + " jauh di bawah nasional (" + F.persen(nas) + "): " +
         sebut(tert.map(function (p) { return nm(p.nama) + " (" + F.rasio(p.terbayar, p.pagu) + ")"; }), 3) + "."]);
-      if (sumber !== "ABT") {
-        var nol = daftar.filter(function (p) { return p.target_reg > 0 && !(p.realisasi_fisik > 0); }).sort(function (a, b) { return b.target_reg - a.target_reg; });
-        if (nol.length) out.push(["warn", nol.length + " provinsi punya target fisik reguler tetapi belum ada tanam: " + sebut(nol.map(function (p) { return nm(p.nama); }), 3) + "."]);
-      }
+      var nol = daftar.filter(function (p) { return p.target_cap > 0 && !(p.realisasi_cap > 0); }).sort(function (a, b) { return b.target_cap - a.target_cap; });
+      if (nol.length) out.push(["warn", nol.length + " provinsi punya target fisik " + dasar + " tetapi belum ada tanam: " + sebut(nol.map(function (p) { return nm(p.nama); }), 3) + "."]);
     }
     if (!sm && tl) out.push(tl);
     var kosong = peta.filter(function (x) { return !x.ada; }).map(function (x) { return nm(x.nama); });
@@ -120,7 +119,7 @@
     var tulisPanel = function (v) { return v == null ? "–" : H.persen ? F.persen(v) : F.ribuan(v); };
     var opsi = METRIK.map(function (m) { return '<option value="' + m + '"' + (m === H.metrik ? " selected" : "") + ">Metrik: " + e(NAMA[sm ? "semua" : "banper"][m]) + "</option>"; }).join("");
     var svg = '<svg class="peta" viewBox="' + P.VIEWBOX + '" role="img" aria-label="' + e("Peta " + H.nama.toLowerCase() + " per provinsi; makin gelap makin besar") + '">' + H.peta.map(function (x) {
-      var p = x.p, lab = nmP(x.nama) + ": " + (!p ? "tidak ada data" : H.metrik === "fisik" && p.v == null ? "tidak ada target fisik reguler" :
+      var p = x.p, lab = nmP(x.nama) + ": " + (!p ? "tidak ada data" : H.metrik === "fisik" && p.v == null ? "tidak ada target fisik " + H.dasar :
         H.nama + " " + tulis(p.v) + " · pagu " + F.rupiahM(p.pagu) + " · " + (sm ? "SP2D " : "terbayar ") + F.rupiahM(p.terbayar));
       return '<path class="peta-prov peta-' + x.kelas + (p ? "" : " peta-kosong") + '" d="' + P.GEO[x.kode] + '"' +
         (p ? ' data-bantuan-buka-prov="' + e(x.nama) + '" tabindex="0" role="button"' : "") + ' aria-label="' + e(lab) + '"><title>' + e(lab) + "</title></path>";
@@ -142,7 +141,7 @@
       '<div class="rp-bawah-peta">' + legenda + "<span>" + pilih + "</span></div>" +
       '<div class="rp-catatan"><h3 class="subjudul">Catatan data</h3>' + cat + "</div></section>";
 
-    var syarat = H.metrik === "pbayar" ? " (hanya provinsi berpagu ≥ Rp 1 M)" : H.metrik === "fisik" ? " (hanya provinsi bertarget fisik reguler)" : " (Rp)";
+    var syarat = H.metrik === "pbayar" ? " (hanya provinsi berpagu ≥ Rp 1 M)" : H.metrik === "fisik" ? " (hanya provinsi bertarget fisik " + H.dasar + ")" : " (Rp)";
     var top = H.top.length ? '<ol class="rp-top">' + H.top.map(function (p, i) {
       var w = H.maks > 0 ? Math.max(0, Math.min(100, p.v / H.maks * 100)) : 0;
       return '<li><button type="button" class="rp-baris" data-bantuan-buka-prov="' + e(p.nama) + '"><span class="rp-no">' + (i < 9 ? "0" : "") + (i + 1) + '</span><span class="rp-nm">' + e(nmP(p.nama)) +
@@ -177,10 +176,10 @@
   /** Baris CSV: semua provinsi berdata + Tanpa lokus */
   function csv(H, sm) {
     var kepala = ["Kode provinsi", "Provinsi", sm ? "Pagu (Rp)" : "Pagu bantuan (Rp)", sm ? "Realisasi SP2D (Rp)" : "Terbayar (Rp)", sm ? "% SP2D" : "% terbayar",
-      "Target fisik reguler (ha)", "Realisasi tanam (ha)", "Capaian fisik (%)"];
+      "Target fisik " + H.dasar + " (ha)", "Realisasi tanam (ha)", "Capaian fisik (%)"];
     var r1 = function (x) { return x == null ? "" : Math.round(x * 10) / 10; };
     var baris = H.daftar.map(function (p) {
-      return [p.kode || "", p.nama, p.pagu, p.terbayar, r1(p.pagu > 0 ? p.terbayar / p.pagu * 100 : null), p.target_reg, p.realisasi_fisik, r1(p.target_reg > 0 ? p.realisasi_fisik / p.target_reg * 100 : null)];
+      return [p.kode || "", p.nama, p.pagu, p.terbayar, r1(p.pagu > 0 ? p.terbayar / p.pagu * 100 : null), p.target_cap, p.realisasi_cap, r1(p.target_cap > 0 ? p.realisasi_cap / p.target_cap * 100 : null)];
     });
     if (H.nonwil.pagu > 0) baris.push(["", "Tanpa lokus", H.nonwil.pagu, H.nonwil.terbayar, r1(H.nonwil.terbayar / H.nonwil.pagu * 100), "", "", ""]);
     return { kepala: kepala, baris: baris };
