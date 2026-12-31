@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-31T11:39:00+07:00",
+ "data_per": "2026-12-31T11:47:00+07:00",
  "hari_ini": "2026-12-31",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -26202,7 +26202,7 @@
    "kegiatan": "Pengadaan Pupuk Organik",
    "kode_keg": "5888",
    "kro": "238830.139.526115.01805EC.5888RAI",
-   "komoditas": "",
+   "komoditas": "Kakao",
    "provinsi": "ACEH",
    "kab": "Aceh Tamiang",
    "nilai": 169999830,
@@ -26217,7 +26217,7 @@
    "aktif": true,
    "sumber": "MyIntress",
    "verifikasi": "TERVERIFIKASI",
-   "perlu_verifikasi": true,
+   "perlu_verifikasi": false,
    "baru": false
   },
   {
@@ -42198,12 +42198,6 @@
    "k": "10. Lokasi/komoditas kosong (akun bantuan)",
    "no": "EP-01M7YSP070VYSH97KR4A53TSAW",
    "d": "Kosong: Kab/Kota",
-   "tl": "Lengkapi lokus & komoditas sesuai CPCL"
-  },
-  {
-   "k": "10. Lokasi/komoditas kosong (akun bantuan)",
-   "no": "EP-01M8FVK8S5QG8BYH5R58736W1K",
-   "d": "Kosong: Komoditas",
    "tl": "Lengkapi lokus & komoditas sesuai CPCL"
   },
   {
