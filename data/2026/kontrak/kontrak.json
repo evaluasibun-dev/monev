@@ -1,7 +1,7 @@
 {
  "versi": 1,
  "ta": 2026,
- "data_per": "2026-12-31T11:59:00+07:00",
+ "data_per": "2026-12-31T12:07:00+07:00",
  "hari_ini": "2026-12-31",
  "batas_peringatan_hari": 30,
  "urutan_unit": [
@@ -39875,7 +39875,7 @@
    "uraian": "Pengadaan Bahan Pemeliharaan Kebun Induk di Provinsi Maluku",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Bahan Pemeliharaan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567717.061.526115.01805EC.5890RDK",
    "komoditas": "",
@@ -39901,7 +39901,7 @@
    "uraian": "Pengadaan Bahan Pemeliharaan Kebun Induk di Kabupaten Gorontalo Provinsi Gorontalo",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Bahan Pemeliharaan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567717.061.526115.01805EC.5890RDK",
    "komoditas": "",
@@ -39927,7 +39927,7 @@
    "uraian": "Pengadaan Bahan Pemeliharaan Kebun Induk di Provinsi Papua Barat",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Bahan Pemeliharaan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567717.061.526115.01805EC.5890RDK",
    "komoditas": "",
@@ -39953,7 +39953,7 @@
    "uraian": "Pengadaan Bahan Pemeliharaan Kebun Induk di Provinsi Sulawesi Tengah",
    "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
    "satker": "BBPPTP Ambon",
-   "kegiatan": "(belum diisi)",
+   "kegiatan": "Pengadaan Bahan Pemeliharaan Kebun Induk",
    "kode_keg": "5890",
    "kro": "567717.061.526115.01805EC.5890RDK",
    "komoditas": "",
@@ -40459,30 +40459,6 @@
    "no": "4333/PL.030/E.4/09/2026",
    "d": "KRO: 238830.139.526112.01805EC.1777RAI | COA: 526112,526115",
    "tl": "Periksa kembali KRO / akun kontrak"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "9685/PL.030/E.9/12/2026",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "9688/PL.030/E.9/12/2026",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "9689/PL.030/E.9/12/2026",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
-  },
-  {
-   "k": "08. Kegiatan kosong",
-   "no": "9691/PL.030/E.9/12/2026",
-   "d": "Kode keg: 5890",
-   "tl": "Isi nama kegiatan"
   },
   {
    "k": "08. Kegiatan kosong",
