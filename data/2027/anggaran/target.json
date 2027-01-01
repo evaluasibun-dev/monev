@@ -1,0 +1,74 @@
+{
+ "versi": 1,
+ "ta": 2027,
+ "data_per": "2027-01-01T11:22:00+07:00",
+ "cfg": {
+  "start": "2027-01-01",
+  "end": "2027-12-31",
+  "mode": "HARI KERJA",
+  "libur": []
+ },
+ "units": [
+  {
+   "unit": "Direktorat Tanaman Kelapa Sawit dan Aneka Palma",
+   "short": "Dit. Tanaman Kelapa Sawit dan Aneka Palma",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Direktorat Pelindungan Perkebunan",
+   "short": "Dit. Pelindungan Perkebunan",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Sekretariat Direktorat Jenderal Perkebunan",
+   "short": "Sekretariat Ditjen Perkebunan",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Direktorat Tanaman Semusim dan Tahunan",
+   "short": "Dit. Tanaman Semusim dan Tahunan",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Direktorat Hilirisasi Hasil Perkebunan",
+   "short": "Dit. Hilirisasi Hasil Perkebunan",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Direktorat Perbenihan Perkebunan",
+   "short": "Dit. Perbenihan Perkebunan",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Surabaya",
+   "short": "BBPPTP Surabaya",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Balai Pelindungan Tanaman Perkebunan (BPTP) Pontianak",
+   "short": "BPTP Pontianak",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Medan",
+   "short": "BBPPTP Medan",
+   "t1": 0,
+   "t2": 0
+  },
+  {
+   "unit": "Balai Besar Perbenihan dan Pelindungan Tanaman Perkebunan (BBP2TP) Ambon",
+   "short": "BBPPTP Ambon",
+   "t1": 0,
+   "t2": 0
+  }
+ ],
+ "snaps": []
+}
