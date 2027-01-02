@@ -25489,26 +25489,26 @@
     {
      "nama": "Direktorat Perbenihan Perkebunan",
      "pagu": 1166073123000,
-     "blokir": 0,
+     "blokir": 21767810000,
      "real": 0,
      "pct": 0,
      "os": 0,
      "realOs": 0,
      "pct2": 0,
-     "sisa": 1166073123000,
+     "sisa": 1144305313000,
      "kunci": "Direktorat Perbenihan Perkebunan"
     }
    ],
    "total": {
     "nama": "Jumlah",
     "pagu": 2395701054000,
-    "blokir": 0,
+    "blokir": 21767810000,
     "real": 4166385566,
     "pct": 0.17391091259251915,
     "os": 0,
     "realOs": 4166385566,
     "pct2": 0.17391091259251915,
-    "sisa": 2391534668434,
+    "sisa": 2369766858434,
     "total": true
    },
    "notes": []
